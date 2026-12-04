@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<base target="_blank">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 与美股晨报 · 2026年12月5日 周六</title>
+<style>
+  :root { --fg:#1f2328; --muted:#6b7280; --accent:#2563eb; --bg:#f7f7f5; --card:#ffffff; --up:#15803d; --down:#b91c1c; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif; line-height:1.85; font-size:17px; }
+  main { max-width:760px; margin:0 auto; padding:20px 18px 60px; }
+  header h1 { font-size:24px; margin:8px 0 4px; }
+  header .meta { color:var(--muted); font-size:14px; }
+  section { background:var(--card); border-radius:14px; padding:16px 18px; margin:16px 0; box-shadow:0 1px 2px rgba(0,0,0,.05); }
+  h2 { font-size:20px; margin:4px 0 10px; }
+  h3 { font-size:17px; margin:18px 0 4px; }
+  p { margin:6px 0; }
+  .src { font-size:13px; color:var(--muted); margin-top:2px; }
+  .src a { color:var(--accent); text-decoration:none; word-break:break-all; }
+  .tag { display:inline-block; font-size:12px; color:var(--accent); border:1px solid #c7d7fe; border-radius:999px; padding:0 8px; margin-bottom:4px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; margin:8px 0 4px; }
+  th, td { padding:6px 6px; border-bottom:1px solid #eef0f2; text-align:right; white-space:nowrap; }
+  th:first-child, td:first-child { text-align:left; white-space:normal; }
+  .up { color:var(--up); } .down { color:var(--down); }
+  .tablewrap { overflow-x:auto; }
+  footer { color:var(--muted); font-size:13px; margin-top:24px; }
+  .player { position:sticky; top:0; z-index:5; background:var(--bg); padding:12px 0; border-bottom:1px solid #e5e7eb; margin-bottom:8px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  .player .voice { display:inline-flex; border:1px solid #d1d5db; border-radius:10px; overflow:hidden; }
+  .player .voice button { padding:8px 16px; font-size:15px; border:0; background:var(--card); color:var(--fg); cursor:pointer; }
+  .player .voice button[aria-pressed="true"] { background:var(--accent); color:#fff; }
+  .player label { font-size:14px; color:var(--muted); display:inline-flex; align-items:center; gap:6px; }
+  .player select { font-size:15px; padding:6px 8px; border-radius:8px; border:1px solid #d1d5db; background:var(--card); }
+  .player audio { width:100%; height:44px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>AI 与美股晨报</h1>
+    <div class="meta">2026年12月5日 星期六 · 新加坡时间 7:00 整理 · 新闻截至 12月5日上午 · 美股为 12月4日（周五，美东时间）收盘</div>
+  </header>
+
+  <div class="player" id="player">
+    <div class="voice" role="group" aria-label="选择声音">
+      <button type="button" data-voice="female" aria-pressed="true">女声</button>
+      <button type="button" data-voice="male" aria-pressed="false">男声</button>
+    </div>
+    <label>倍速
+      <select id="speed">
+        <option value="0.8">0.8x</option>
+        <option value="1">1x</option>
+        <option value="1.25" selected>1.25x</option>
+        <option value="1.5">1.5x</option>
+      </select>
+    </label>
+    <audio id="audio" controls preload="none" src="/audio/2026-12-05-female.mp3">你的浏览器不支持音频播放。</audio>
+  </div>
+
+  <article id="briefing">
+  <section>
+    <p class="say">早上好，今天是十二月五日，星期六。先说三件最重要的事：第一，据华尔街日报报道，OpenAI 十一月底的年化收入停在五百亿美元左右，比内部目标低了将近两成，消息一出，AI 概念股集体下跌。第二，英伟达正式宣布无法按时提交季度报告，承认财务报告内部控制存在重大缺陷，股价大跌百分之七点八一。第三，周五公布的十一月非农就业意外减少六千人，纳斯达克指数全天下跌百分之二点三七。下面是十五条 AI 要闻和美股 AI 与科技板块的详细情况。</p>
+  </section>
+
+  <section>
+    <h2 class="say">AI 要闻之一：大模型与产品发布</h2>
+
+    <h3 class="say">阿里通义千问开源 Qwen4-35B-A3B，单个任务成本降到约六分之一</h3>
+    <p class="say">阿里的千问团队发布了开源模型 Qwen4-35B-A3B，总参数三百五十亿，但每次只激活三十亿，和旗舰模型 Qwen4-Max 用的是同一套架构，能处理最长一百万个 token 的输入，主打长时间运行的智能体任务。独立评测机构 Artificial Analysis 给它打了二十五分，是一千五百亿参数以下模型里最高的；完成一个任务的成本约零点五五美元，大约只有上一代 Qwen3.8-27B 的六分之一。模型权重用 Apache 2.0 许可公开，可以在本地用 Ollama、vLLM 等工具运行。对开发者来说，这意味着用很低的成本就能在自己的机器上跑一个能干长活的智能体模型。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/">alibabas-new-open-qwen-model</a></p>
+
+    <h3 class="say">Black Forest Labs 发布图像模型 FLUX 3.1，三秒出一张图</h3>
+    <p class="say">德国图像模型公司 Black Forest Labs 推出 FLUX 3.1 Image，生成或编辑一张一百万像素的图片只要三秒，一千六百万像素的大图也能在十五秒内完成。它分快速和高质量两种模式，每张图分别收一点五美分和三美分，支持用遮罩指定修改区域、指定精确色号和摆放物体的位置。公司称它在外部评测里比上一代排名高了十四位，也超过了谷歌的 Nano Banana 2.1。它主要瞄准广告客户，解决多张图片里人物和产品要保持一致的问题，说明图像生成正在从“好玩”走向可以直接用于商业生产。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/">black-forest-labs-launches-flux-3-1</a></p>
+  </section>
+
+  <section>
+    <h2 class="say">AI 要闻之二：大公司动态</h2>
+
+    <h3 class="say">华尔街日报：OpenAI 收入落后内部目标近两成，AI 板块应声大跌</h3>
+    <p class="say">据华尔街日报援引知情人士报道，OpenAI 十一月底的年化收入约五百亿美元，和两个月前差不多，比内部目标低了将近百分之二十，主要原因是最新模型 GPT-6.2 推出后反响平平，企业和个人需求增长放缓。另据金融时报本周报道，OpenAI 已把正在进行的这轮融资目标从三百亿美元下调到最多两百亿美元，估值目标降到一万二千五百亿美元。OpenAI 对 CNBC 表示，整体趋势依然强劲，企业业务的年化收入在三季度翻了一倍，广告业务也在快速增长。这条消息的分量在于，OpenAI 是很多 AI 基础设施公司最大的客户，周五 CoreWeave 跌了百分之十二，甲骨文、博通、AMD 等也大跌。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html">openai-revenue-target-wsj</a>；The Decoder · <a href="https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/">openai-falls-nearly-20-percent-short</a>；SiliconANGLE · <a href="https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/">nvidia-openai-earnings-revelations</a></p>
+
+    <h3 class="say">OpenAI 总裁布罗克曼发内部信：要像上市公司一样以收入为核心</h3>
+    <p class="say">CNBC 看到的一份内部备忘录显示，OpenAI 总裁格雷格·布罗克曼周四告诉员工，要为上市后“越来越多的审视”做好准备，公司最重要的经营指标将是营业收入，而不再是周活跃用户数。他写道，如果同样的营销和算力投入，在一个地区能带来更多用户、在另一个地区能带来更多未来收入，应该优先选后者；免费和低价版本不会取消，但会靠广告来增加收入、提高付费转化。ChatGPT 目前每周有超过十二亿用户，但大部分用的是免费版。OpenAI 今年六月已秘密提交上市申请，计划二零二七年上市，这封信说明它正在从追求规模转向证明赚钱能力。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html">openai-tells-employees-it-must-lean-into-the-pressures</a></p>
+
+    <h3 class="say">英伟达推迟提交季度报告，承认财务内控存在重大缺陷</h3>
+    <p class="say">英伟达周五在监管文件中宣布，将错过季度报告 10-Q 的提交期限，这是二零零六年以来第一次。文件披露，董事会从十一月八日起调查黄仁勋与新加坡公司 Megaspeed 一名前高管的关系是否违反美国法律和公司规定，同时调查黄仁勋与员工之间的关系、一名前执行副总裁与超微电脑前销售负责人的关系，以及是否违反出口管制。英伟达还承认，财务报告内部控制存在重大缺陷，管理层“没有树立适当的高层基调”，并在重新评估本周国会听证后的信息披露。季度报告通常在财报当天就发布，这次推迟加上内控问题，让投资者对公司治理的担忧明显升级。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html">nvidia-says-quarterly-earnings-filing-will-be-delayed</a></p>
+
+    <h3 class="say">黄仁勋将于十二月十日到众议院情报委员会闭门作证，特朗普力挺</h3>
+    <p class="say">众议院情报委员会主席克劳福德宣布，黄仁勋已同意在十二月十日出席该委员会的保密听证，这是他本周在参议院和众议院两场听证之后的又一轮问询。民主党众议员米克斯透露，黄仁勋持有的最高机密级安全许可直到上个月才终止，这个许可让他可以进入美国能源部的设施，议员们正在追查许可被撤销的原因。特朗普周五则表示，他看了听证，没看到“任何犯罪的东西”，希望国会尽快结束听证，让黄仁勋“回去工作”，还称不想失去这位“贝比·鲁斯”。不过在预测市场 Kalshi 上，交易者认为黄仁勋明年三月前离任的概率已升到约三分之一，听证前大约是两成。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html">jensen-huang-nvidia-testimony-congress-intelligence</a>；CNBC · <a href="https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html">trump-jensen-huang-nvidia-china</a>；CNBC · <a href="https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html">jensen-huang-security-clearance-meeks</a>；CNBC · <a href="https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html">odds-jensen-huang-departs-nvidia</a></p>
+
+    <h3 class="say">台积电在亚利桑那再追加一千亿美元投资，苹果和 AMD 掌门人到场</h3>
+    <p class="say">台积电周五在亚利桑那州凤凰城园区为第五座工厂举行开工仪式，宣布再追加一千亿美元投资，特朗普出席并讲话。这个园区从最初的一百二十亿美元投资扩大到超过两千六百五十亿美元，预计创造一万八千个直接就业岗位，还将建至少两座先进封装厂。台积电董事长魏哲家开玩笑说“我已经没有多余的晶圆可以分给客户了”，AMD 的苏姿丰上台时立刻“追讨”更多产能，并宣布 AMD 已出货数百万颗在亚利桑那制造的高端服务器处理器；苹果的库克说，今年这里将为苹果生产超过一亿颗芯片。这说明美国本土的先进芯片产能正在快速成形，但产能紧张仍是整个 AI 行业的瓶颈。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html">tsmc-arizona-groundbreaking</a></p>
+
+    <h3 class="say">Meta：Instagram 上未标注的逼真 AI 内容将不再被推荐</h3>
+    <p class="say">Meta 宣布，Instagram 上没有标注的逼真 AI 生成内容将被排除在推荐之外，标注要求也从视频和音频扩大到照片级图像；屡次违规的账号，整个主页都会被移出推荐。在 Facebook 上，“AI 创作者”标签改为“AI 生成主页”，对含有 AI 虚拟人物却不标注的主页限流。Meta 用 C2PA 等嵌在文件里的来源信息来识别 AI 内容，但也承认这套技术会误判。背景是 AI 网红和虚假信息在平台上越来越难辨认，这一举措可能成为社交平台治理 AI 内容的新标杆。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/">meta-blocks-unlabeled-ai-content</a></p>
+  </section>
+
+  <section>
+    <h2 class="say">AI 要闻之三：融资并购</h2>
+
+    <h3 class="say">Baseten 融资细节公布：三十亿美元 G 轮，估值三百亿美元</h3>
+    <p class="say">昨天我们提到 AI 推理平台 Baseten 融资三十亿美元，现在细节出来了：这轮 G 轮分两批完成，估值分别是二百六十亿和三百亿美元，由 Sands Capital 和 Altimeter Capital 领投，英伟达和谷歌旗下的 CapitalG 也参与了。距离上一轮融资只过了六个月。Baseten 自己不建数据中心，而是从二十多家云服务商租用算力，用自研的调度引擎把任务放到离用户最近的机房，并让敏感数据留在产生地。估值半年内大幅跃升，说明投资者认为 AI 推理正在成为算力需求增长最快的环节。</p>
+    <p class="src">来源：SiliconANGLE · <a href="https://siliconangle.com/2026/12/03/ai-cloud-provider-baseten-raises-3b-more-in-funding/">ai-cloud-provider-baseten-raises-3b-more-in-funding</a></p>
+
+    <h3 class="say">网络安全公司扎堆融资：Aikido 估值四十亿美元，Method 估值十四亿美元</h3>
+    <p class="say">本周，比利时应用安全公司 Aikido 融资三亿七千万美元，估值四十亿美元；网络攻防演练初创公司 Method Security 融资一亿四千万美元，估值十四亿美元。Aikido 用 AI 智能体自动判断哪些漏洞真正有风险，再自动生成补丁、测试并部署，公司称今年以来收入增长了五倍，有超过二十万个团队在用。Method 则帮大企业和政府机构先用 AI 攻击自己的网络，提前找出弱点。背景是 AI 让漏洞从公开到被利用的时间从几个月缩短到几个小时，安全行业正在用 AI 对抗 AI。</p>
+    <p class="src">来源：SiliconANGLE · <a href="https://siliconangle.com/2026/12/03/application-security-firm-aikido-raises-370m-at-4b-as-method-raises-140m-at-1-4b/">aikido-raises-370m-at-4b</a></p>
+
+    <h3 class="say">F5 以约七亿美元收购 AI 智能体安全公司 Zenity</h3>
+    <p class="say">西雅图的应用安全公司 F5 宣布，计划以约七亿美元收购初创公司 Zenity，另外还会发放股票留住 Zenity 员工。Zenity 的软件会跟踪企业使用和开发的每一个 AI 智能体，知道它能访问什么、本该做什么，一旦行为越界就会拦截。F5 同时把本财年收入增长预期上调到百分之九到十，交易预计在明年一到三月完成。F5 CEO 说，智能体拥有员工的权限，但“有权限不等于有正确的意图”，这笔收购说明“管住 AI 智能体”正在成为一个独立的安全市场。</p>
+    <p class="src">来源：GeekWire · <a href="https://www.geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook/">f5-to-buy-zenity</a></p>
+  </section>
+
+  <section>
+    <h2 class="say">AI 要闻之四：政策监管</h2>
+
+    <h3 class="say">加密警告新进展：起因是 OpenAI 和 Anthropic 未公开的研究，谷歌浏览器定下换证期限</h3>
+    <p class="say">据金融时报报道，本周美国国家安全局等机构发出的加密警告，真正的起因是 OpenAI 和 Anthropic 尚未公开的研究成果，而不是 Anthropic 周一发表的那篇论文；网站和网银常用的 RSA-2048 目前没有受影响，但其他正在使用的算法受到波及。纽约时报还报道，国家安全局曾要求两家公司暂停密码学研究，以后只能由小团队在与该局协调下进行。谷歌随后宣布，从二零二七年三月十五日起，Chrome 浏览器将不再信任使用 ECDSA P-256 密钥的根证书和中间证书，到期没换的网站会弹出整页警告。市场方面，比特币周五跌破五万美元，是两年来第一次。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/">confidential-anthropic-and-openai-research</a>；The Decoder · <a href="https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/">google-chrome-encryption-march-2027</a>；CNBC · <a href="https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html">bitcoin-price-today-quantum-fears</a></p>
+
+    <h3 class="say">DoorDash 遭“自动化 AI 工具”入侵，比尔·盖茨警告 AI 网络攻击潮将至</h3>
+    <p class="say">外卖平台 DoorDash 披露，黑客十一月用“自动化 AI 工具”侵入其系统，泄露了用户的姓名、邮箱、电话和送货地址，据彭博报道涉及美国、加拿大、澳大利亚和新西兰的用户，但银行卡信息和密码没有泄露。同一天，比尔·盖茨在接受经济学人采访时预计，五六年内 AI 写的代码会取代不安全的人工代码，但在那之前，银行、医院和关键基础设施会遭到难以完全防住的 AI 攻击，而且这类事件“每周都会上新闻”。盖茨认为开放权重模型风险最大，呼吁美中合作建立全球监管标准，还在致国会的公开信里把 AI 列为新一届国会百日议程的首位。这两件事放在一起看，AI 驱动的网络攻击已经从理论变成现实。</p>
+    <p class="src">来源：The Verge · <a href="https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach">doordash-november-cyberattack</a>；PYMNTS · <a href="https://www.pymnts.com/news/artificial-intelligence/2026/doordash-perplexity-okta-sound-alarm-ai-hackers/">doordash-perplexity-okta</a>；The Decoder · <a href="https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/">bill-gates-warns</a></p>
+
+    <h3 class="say">欧盟联合八家大企业推进芯片和工业 AI 项目，追赶中美</h3>
+    <p class="say">据报道，欧盟委员会主席冯德莱恩在巴黎的科技峰会上，与阿斯麦、空客、宝马、爱立信、Mistral、诺基亚、SAP 和西门子八家公司的 CEO 一起，背书了八个项目，目标是缩小欧洲在芯片、算力和工业 AI 上与美国和中国的差距。目前只公开了一个项目：由企业出资成立一家芯片设计公司，二零二八年前为汽车、航空航天、国防和机器人制造商交付首批设计。各项目的资金规模还没有公布，企业估计到二零三零至二零三五年，每年可为欧洲经济增加最多一千五百亿欧元产出。欧盟委员会将在明年三月考虑下一步，这说明欧洲正试图从“监管 AI”转向“发展 AI”。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/">eu-and-eight-major-corporations</a></p>
+  </section>
+
+  <section>
+    <h2 class="say">AI 要闻之五：研究进展</h2>
+
+    <h3 class="say">Hugging Face 开源报告：开源模型只落后闭源两到五个月，中国模型最受欢迎</h3>
+    <p class="say">Hugging Face 发布秋季开源现状报告，称开源模型在基准测试上只比闭源模型落后两到五个月，编程能力追得最快，但在科研类测试上，最好的开源模型得分只有 Claude Opus 5.5 的一半多一点。阿里的 Qwen3.8-27B 上线首月就拿到超过一万三千个点赞，创下平台纪录，八月发布至今已接近一万九千个，平台点赞最多的五个模型里有三个来自中国。报告还发现，九月新建的代码仓库里每七个就有一个是编程智能体创建的，Claude Code 创建得最多，其次是 Codex；机器人数据集从二零二二年的第四十位升到第二位。在下载量最高的约三千六百个模型里，英伟达芯片训练了百分之四十一点六，英伟达对 Hugging Face 一百二十九亿美元的收购目前正在接受美国司法部反垄断审查。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/">alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model</a></p>
+  </section>
+
+  <section>
+    <h2 class="say">美股 AI 与科技板块</h2>
+    <p class="say">先看指数。十二月四日周五，纳斯达克综合指数收在 24186.78 点，下跌百分之二点三七；标普五百指数收在 7297.07 点，下跌百分之一点四七；道琼斯指数下跌三百九十六点，跌幅百分之零点七七。</p>
+    <p class="say">市场为什么这样走：一是华尔街日报报道 OpenAI 收入落后目标，引发对 AI 基础设施投资回报的担忧，费城半导体相关的 iShares 半导体 ETF 下跌约百分之六；二是英伟达推迟提交季度报告。另外，十一月非农就业意外减少六千人，远低于市场预期的增加八万六千人，失业率反而降到百分之四。尽管如此，期货市场仍认为美联储下周三加息零点二五个百分点的概率超过九成。经合组织周五也警告，如果 AI 投资回报不及预期，金融市场重新定价可能拖累全球增长。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html">stock-market-today-live-updates</a>；CNBC · <a href="https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html">jobs-report-november-2026</a>；CNBC · <a href="https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html">oecd-growth-forecast-ai-sell-off</a>；行情：Yahoo Finance</p>
+
+    <div class="tablewrap">
+    <table>
+      <thead><tr><th>名称（代码）</th><th>收盘</th><th>涨跌幅</th></tr></thead>
+      <tbody>
+        <tr><td>纳斯达克综合指数（^IXIC）</td><td>24,186.78</td><td class="down">−2.37%</td></tr>
+        <tr><td>标普 500（^GSPC）</td><td>7,297.07</td><td class="down">−1.47%</td></tr>
+        <tr><td>英伟达（NVDA）</td><td>138.81</td><td class="down">−7.81%</td></tr>
+        <tr><td>微软（MSFT）</td><td>450.00</td><td class="down">−3.66%</td></tr>
+        <tr><td>苹果（AAPL）</td><td>345.87</td><td class="down">−0.28%</td></tr>
+        <tr><td>谷歌（GOOGL）</td><td>285.39</td><td class="down">−2.17%</td></tr>
+        <tr><td>Meta（META）</td><td>625.70</td><td class="down">−0.29%</td></tr>
+        <tr><td>亚马逊（AMZN）</td><td>254.52</td><td class="down">−1.65%</td></tr>
+        <tr><td>特斯拉（TSLA）</td><td>410.65</td><td class="down">−3.32%</td></tr>
+        <tr><td>博通（AVGO）</td><td>317.18</td><td class="down">−7.82%</td></tr>
+        <tr><td>AMD（AMD）</td><td>451.14</td><td class="down">−8.01%</td></tr>
+        <tr><td>台积电（TSM）</td><td>358.41</td><td class="down">−4.69%</td></tr>
+        <tr><td>甲骨文（ORCL）</td><td>97.52</td><td class="down">−9.44%</td></tr>
+        <tr><td>Salesforce（CRM）</td><td>180.23</td><td class="down">−1.45%</td></tr>
+        <tr><td>Palantir（PLTR）</td><td>177.92</td><td class="down">−2.12%</td></tr>
+        <tr><td>英特尔（INTC）</td><td>58.51</td><td class="down">−7.22%</td></tr>
+        <tr><td>Anthropic（ANT）</td><td>126.00</td><td class="up">+4.10%</td></tr>
+        <tr><td>SpaceX（SPCX）</td><td>132.01</td><td class="down">−4.85%</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="src">单位：美元（指数为点）。涨跌幅为 12月4日收盘相对 12月3日收盘。数据：Yahoo Finance。</p>
+
+    <h3 class="say">英伟达</h3>
+    <p class="say">英伟达收在 138.81 美元，大跌百分之七点八一。当天先是受 OpenAI 收入消息拖累，随后又有报道说它会错过季度报告期限，收盘后公司正式确认推迟提交，并披露董事会对黄仁勋和多名前高管的调查以及财务内控的重大缺陷；黄仁勋还将于十二月十日到众议院情报委员会闭门作证。</p>
+
+    <h3 class="say">微软</h3>
+    <p class="say">微软收在 450 美元，下跌百分之三点六六，随 AI 板块一起走低。过去二十四小时没有查到可以核实的重大公司公告。</p>
+
+    <h3 class="say">苹果</h3>
+    <p class="say">苹果收在 345.87 美元，小跌百分之零点二八，在科技股里表现相对抗跌。库克在台积电亚利桑那工厂的仪式上说，今年这座工厂将为苹果生产超过一亿颗先进芯片。</p>
+
+    <h3 class="say">谷歌</h3>
+    <p class="say">谷歌收在 285.39 美元，下跌百分之二点一七。谷歌宣布 Chrome 浏览器从二零二七年三月起不再信任部分旧式证书，推动网站换用抗量子加密。另据 The Motley Fool 测算，谷歌持有的约五点五五亿股 SpaceX 股票，自九月底以来市值缩水约六十一亿美元；谷歌还持有 Anthropic 约百分之十五的股份。</p>
+
+    <h3 class="say">Meta</h3>
+    <p class="say">Meta 收在 625.70 美元，小跌百分之零点二九。公司宣布 Instagram 上未标注的逼真 AI 内容将不再进入推荐。</p>
+
+    <h3 class="say">亚马逊</h3>
+    <p class="say">亚马逊收在 254.52 美元，下跌百分之一点六五。本周的云计算大会上，亚马逊云服务除了开放权重模型 Ergo，还推出了为 AI 智能体优化的新一代 Trainium 芯片，以及一个用“自动推理”约束智能体行为的服务 Greenlight。</p>
+
+    <h3 class="say">特斯拉</h3>
+    <p class="say">特斯拉收在 410.65 美元，下跌百分之三点三二，结束了前一天的持平走势。合并方面的最新情况是：董事长丹霍姆在周四的股东大会上明确说，“虽然有进展，但还没有达成协议，也不能保证一定会达成”，并表示不再进一步讨论；按规定，合并还需要双方股东批准，其中包括特斯拉全部流通股的多数同意。华尔街日报报道，投资者和顾问认为特斯拉股东可能需要百分之二十左右甚至更高的溢价才会投赞成票；预测市场 Kalshi 上，两家在二零二八年前签署合并协议的概率升到了百分之九十五的新高，但签约之后还有股东投票和监管审查。另一个难题是，SpaceX 是美国国防承包商，而特斯拉在中国有大型业务，此前有报道称双方高管讨论过分拆、出售甚至关闭中国业务的可能。业务方面，马斯克在股东大会上说，他有百分之九十九的把握，特斯拉的无人监督自动驾驶明年能在全球任何地方运行，但这只是他个人的预测，不是公司指引。</p>
+    <p class="src">来源：Gizmodo · <a href="https://gizmodo.com/tesla-chair-pumps-the-brakes-on-elon-musks-spacex-merger-hype-2000849149">tesla-chair-pumps-the-brakes</a>；The Motley Fool · <a href="https://www.fool.com/investing/2026/12/04/is-there-really-a-95-chance-tesla-and-spacex-merge-to-create-a-usd3-4-trillion-ai-giant/">95-chance-tesla-spacex-merge</a>；24/7 Wall St. · <a href="https://247wallst.com/investing/2026/12/04/elon-musk-is-99-confident-teslas-unsupervised-self-driving-will-work-everywhere-on-earth-next-year/">musk-99-confident-fsd</a></p>
+
+    <h3 class="say">SpaceX</h3>
+    <p class="say">SpaceX 在纳斯达克交易，代码 SPCX，周五收在 132.01 美元，下跌百分之四点八五，重新跌破一百三十五美元的上市发行价，主要受 AI 板块抛售和合并前景不明拖累。券商伯恩斯坦分析师哈内德当天给出跑赢大盘评级和二百六十八美元的目标价，理由是 SpaceX 的“Starmind”轨道数据中心计划，美国联邦通信委员会已批准它部署最多一百万颗卫星；他预计首个轨道数据中心二零二七年底发射，到二零三一年收入可达七千九百二十亿美元，但这依赖尚未大规模验证的技术。从业务结构看，SpaceX 三季度收入一百四十六亿美元，其中 AI 业务占百分之五十二，星链占约四成，发射服务只占约百分之八；据彭博报道，最大的单一客户是 Anthropic，贡献了约百分之三十四点五的收入，约五十亿美元，而且双方合同从二零二七年初起任何一方提前九十天通知就能终止。如果与特斯拉合并，SpaceX 股东的权益摊薄比例和换股价格仍是市场最关注的问题。</p>
+    <p class="src">来源：24/7 Wall St. · <a href="https://247wallst.com/investing/2026/12/04/bernsteins-douglas-harned-says-spacex-could-double-to-268-today-the-stock-is-down-5-back-below-its-135-ipo-price/">bernstein-spacex-268</a>；The Motley Fool · <a href="https://www.fool.com/investing/2026/12/04/spacex-not-really-rocket-company-anymore-where-money-comes-from-now/">spacex-where-money-comes-from</a>；行情：Yahoo Finance（SPCX，NasdaqGS）</p>
+
+    <h3 class="say">博通</h3>
+    <p class="say">博通收在 317.18 美元，大跌百分之七点八二，受 OpenAI 消息和芯片股集体抛售拖累。它将在下周三公布财报；CEO 陈福阳也出席了台积电亚利桑那工厂的开工仪式。</p>
+
+    <h3 class="say">AMD</h3>
+    <p class="say">AMD 收在 451.14 美元，大跌百分之八点零一，跌幅在名单里仅次于甲骨文。苏姿丰在台积电亚利桑那的仪式上宣布，AMD 已出货数百万颗在亚利桑那制造的高端 EPYC 服务器处理器。</p>
+
+    <h3 class="say">台积电</h3>
+    <p class="say">台积电美股收在 358.41 美元，下跌百分之四点六九。公司宣布为亚利桑那园区追加一千亿美元投资，园区总投资超过两千六百五十亿美元。</p>
+
+    <h3 class="say">甲骨文</h3>
+    <p class="say">甲骨文收在 97.52 美元，暴跌百分之九点四四，是今天名单里跌得最多的，也是二零二三年五月以来第一次收在一百美元以下，比去年九月三百二十八美元的历史最高收盘价低了约七成。原因是 OpenAI 是甲骨文 AI 数据中心最知名的客户，双方去年七月签了新增四点五吉瓦美国数据中心容量的协议，市场担心 OpenAI 收入放缓会影响付款能力；而甲骨文为建数据中心大举借钱，借款约一千二百五十亿美元，上个财季自由现金流为负五十亿美元。甲骨文将在十二月十四日公布财报，最值得看的是已签约未确认收入，八月底是六千六百四十亿美元。</p>
+
+    <h3 class="say">Salesforce</h3>
+    <p class="say">Salesforce 收在 180.23 美元，下跌百分之一点四五，过去二十四小时没有查到可以核实的重大消息。</p>
+
+    <h3 class="say">Palantir</h3>
+    <p class="say">Palantir 收在 177.92 美元，下跌百分之二点一二，过去二十四小时没有查到可以核实的重大消息。</p>
+
+    <h3 class="say">英特尔</h3>
+    <p class="say">英特尔收在 58.51 美元，大跌百分之七点二二。英特尔代工业务负责人纳加·钱德拉塞卡兰在台积电开工仪式前一天发文，强调美国本土知识产权的重要性；CNBC 指出，先进封装产能紧张，给英特尔争取客户留下了机会。</p>
+
+    <h3 class="say">Anthropic</h3>
+    <p class="say">Anthropic 是名单里唯一上涨的股票，收在 126 美元，上涨百分之四点一。在主要竞争对手 OpenAI 被曝收入不及预期、融资目标下调的同一天，Anthropic 逆势上涨。据彭博报道，Anthropic 也是 SpaceX 最大的单一客户，三季度贡献了 SpaceX 约百分之三十四点五的收入。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html">nvidia-10q-delay</a>；The Motley Fool · <a href="https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/">nvidia-sinks-8</a>；The Motley Fool · <a href="https://www.fool.com/investing/2026/12/04/oracle-stock-just-closed-below-usd100-for-the-first-time-since-2023-here-s-the-1-number-to-watch-during-earnings-on-dec-14/">oracle-below-100</a>；The Motley Fool · <a href="https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-oracle-falls-after-report-openai-revenue-stalled-near-usd50-billion/">oracle-falls</a>；The Motley Fool · <a href="https://www.fool.com/investing/2026/12/04/alphabet-s-spacex-stake-is-down-about-usd6-billion-since-sept-30-here-s-what-it-s-worth-now/">alphabet-spacex-stake</a>；CNBC · <a href="https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html">tsmc-arizona</a>；SiliconANGLE · <a href="https://siliconangle.com/2026/12/04/aws-reinvents-the-cloud-for-its-newest-customers-ai-agents/">aws-reinvents-the-cloud</a>；SiliconANGLE · <a href="https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/">tech-stocks-lower</a></p>
+  </section>
+
+  <section>
+    <h2 class="say">本周要关注</h2>
+    <p class="say">下周是今年最后一批重要的市场事件：周三，美联储公布利率决议，市场普遍预期加息零点二五个百分点，同一天博通和 Adobe 公布财报；紧接着美国会公布十一月消费者物价指数；周四，黄仁勋将到众议院情报委员会闭门作证。再往后，甲骨文十二月十四日公布财报，特斯拉和 SpaceX 能否就合并签约也值得继续留意。以上内容仅供参考，不构成投资建议。</p>
+  </section>
+  </article>
+
+  <footer>
+    资料来源：CNBC、The Decoder、SiliconANGLE、The Verge、PYMNTS、GeekWire、Gizmodo、The Motley Fool、24/7 Wall St. 等公开报道；行情来自 Yahoo Finance。Reuters、TechCrunch、Axios、TechRadar、Neowin 无法访问，仅见于这些来源的消息未收录。生成时间：2026年12月5日 7:00（新加坡时间）。
+  </footer>
+</main>
+<script id="player-js">
+(function () {
+  var audio = document.getElementById('audio');
+  var speed = document.getElementById('speed');
+  var btns = document.querySelectorAll('#player .voice button');
+  var src = { female: '/audio/2026-12-05-female.mp3', male: '/audio/2026-12-05-male.mp3' };
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b.getAttribute('aria-pressed') === 'true') return;
+      var wasPlaying = !audio.paused;
+      btns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      audio.src = src[b.dataset.voice];
+      audio.playbackRate = parseFloat(speed.value);
+      if (wasPlaying) audio.play();
+    });
+  });
+  speed.addEventListener('change', function () { audio.playbackRate = parseFloat(speed.value); });
+  audio.addEventListener('play', function () { audio.playbackRate = parseFloat(speed.value); });
+})();
+</script>
+</body>
+</html>
