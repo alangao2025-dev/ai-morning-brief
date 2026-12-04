@@ -11,19 +11,20 @@
   main { max-width:760px; margin:0 auto; padding:20px 18px 60px; }
   header h1 { font-size:24px; margin:8px 0 4px; }
   header .meta { color:var(--muted); font-size:14px; }
-  .controls { position:sticky; top:0; z-index:5; background:var(--bg); padding:12px 0; display:flex; gap:10px; flex-wrap:wrap; border-bottom:1px solid #e5e7eb; margin-bottom:8px; }
-  .controls button { flex:1 1 auto; min-width:90px; padding:10px 14px; font-size:16px; border-radius:10px; border:1px solid #d1d5db; background:var(--card); cursor:pointer; }
-  .controls button.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
-  .controls button:disabled { opacity:.5; cursor:default; }
-  #status { width:100%; font-size:13px; color:var(--muted); }
   section { background:var(--card); border-radius:14px; padding:16px 18px; margin:16px 0; box-shadow:0 1px 2px rgba(0,0,0,.05); }
   h2 { font-size:20px; margin:4px 0 10px; }
   h3 { font-size:17px; margin:16px 0 4px; }
   p { margin:6px 0; }
   .src { font-size:13px; color:var(--muted); margin-top:2px; }
   .src a { color:var(--accent); text-decoration:none; word-break:break-all; }
-  .reading { background:#fff7cc; border-radius:4px; }
   footer { color:var(--muted); font-size:13px; margin-top:24px; }
+  .player { position:sticky; top:0; z-index:5; background:var(--bg); padding:12px 0; border-bottom:1px solid #e5e7eb; margin-bottom:8px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  .player .voice { display:inline-flex; border:1px solid #d1d5db; border-radius:10px; overflow:hidden; }
+  .player .voice button { padding:8px 16px; font-size:15px; border:0; background:var(--card); color:var(--fg); cursor:pointer; }
+  .player .voice button[aria-pressed="true"] { background:var(--accent); color:#fff; }
+  .player label { font-size:14px; color:var(--muted); display:inline-flex; align-items:center; gap:6px; }
+  .player select { font-size:15px; padding:6px 8px; border-radius:8px; border:1px solid #d1d5db; background:var(--card); }
+  .player audio { width:100%; height:44px; }
 </style>
 </head>
 <body>
@@ -33,11 +34,21 @@
     <div class="meta">2026年12月4日 星期五 · 新加坡时间早上七点整理</div>
   </header>
 
-  <div class="controls">
-    <button id="btnPlay" class="primary" type="button">朗读</button>
-    <button id="btnPause" type="button" disabled>暂停/继续</button>
-    <button id="btnStop" type="button" disabled>停止</button>
-    <div id="status"></div>
+
+  <div class="player" id="player">
+    <div class="voice" role="group" aria-label="选择声音">
+      <button type="button" data-voice="female" aria-pressed="true">女声</button>
+      <button type="button" data-voice="male" aria-pressed="false">男声</button>
+    </div>
+    <label>倍速
+      <select id="speed">
+        <option value="0.8">0.8x</option>
+        <option value="1" selected>1x</option>
+        <option value="1.25">1.25x</option>
+        <option value="1.5">1.5x</option>
+      </select>
+    </label>
+    <audio id="audio" controls preload="none" src="audio/2026-12-04-female.mp3">你的浏览器不支持音频播放。</audio>
   </div>
 
   <article id="briefing">
@@ -102,101 +113,24 @@
   <footer>本简报根据公开报道整理，仅供参考，不构成投资建议。</footer>
 </main>
 
-<script>
+<script id="player-js">
 (function () {
-  var synth = window.speechSynthesis;
-  var btnPlay = document.getElementById('btnPlay');
-  var btnPause = document.getElementById('btnPause');
-  var btnStop = document.getElementById('btnStop');
-  var status = document.getElementById('status');
-  var queue = [], idx = 0, playing = false, paused = false, voice = null;
-
-  if (!synth || typeof SpeechSynthesisUtterance === 'undefined') {
-    btnPlay.disabled = true;
-    status.textContent = '当前浏览器不支持朗读功能，建议使用最新版 Chrome、Edge 或 Safari。';
-    return;
-  }
-
-  function pickVoice() {
-    var vs = synth.getVoices() || [];
-    voice = vs.find(function (v) { return /zh[-_]CN/i.test(v.lang); }) ||
-            vs.find(function (v) { return /^zh/i.test(v.lang); }) || null;
-  }
-  pickVoice();
-  if (typeof synth.onvoiceschanged !== 'undefined') synth.onvoiceschanged = pickVoice;
-
-  function splitText(text) {
-    var parts = text.replace(/\s+/g, ' ').match(/[^。！？；!?]+[。！？；!?]?/g) || [];
-    var out = [];
-    parts.forEach(function (p) {
-      p = p.trim();
-      if (!p) return;
-      while (p.length > 120) {
-        var cut = p.lastIndexOf('，', 120);
-        if (cut < 40) cut = 120;
-        out.push(p.slice(0, cut + 1));
-        p = p.slice(cut + 1);
-      }
-      if (p) out.push(p);
+  var audio = document.getElementById('audio');
+  var speed = document.getElementById('speed');
+  var btns = document.querySelectorAll('#player .voice button');
+  var src = { female: 'audio/2026-12-04-female.mp3', male: 'audio/2026-12-04-male.mp3' };
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b.getAttribute('aria-pressed') === 'true') return;
+      var wasPlaying = !audio.paused;
+      btns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      audio.src = src[b.dataset.voice];
+      audio.playbackRate = parseFloat(speed.value);
+      if (wasPlaying) audio.play();
     });
-    return out;
-  }
-
-  function buildQueue() {
-    var q = [];
-    document.querySelectorAll('#briefing .say').forEach(function (el) {
-      splitText(el.innerText || el.textContent).forEach(function (s) { q.push({ text: s, el: el }); });
-    });
-    return q;
-  }
-
-  function clearHighlight() {
-    document.querySelectorAll('.reading').forEach(function (e) { e.classList.remove('reading'); });
-  }
-
-  function speakNext() {
-    if (!playing) return;
-    if (idx >= queue.length) { finish('朗读完毕。'); return; }
-    var item = queue[idx];
-    clearHighlight();
-    item.el.classList.add('reading');
-    var u = new SpeechSynthesisUtterance(item.text);
-    u.lang = 'zh-CN';
-    if (voice) u.voice = voice;
-    u.rate = 1;
-    u.onend = function () { if (playing) { idx++; speakNext(); } };
-    u.onerror = function (e) {
-      if (!playing || e.error === 'interrupted' || e.error === 'canceled') return;
-      idx++; speakNext();
-    };
-    status.textContent = '正在朗读：第 ' + (idx + 1) + ' / ' + queue.length + ' 句';
-    synth.speak(u);
-  }
-
-  function finish(msg) {
-    playing = false; paused = false;
-    synth.cancel();
-    clearHighlight();
-    btnPause.disabled = true; btnStop.disabled = true;
-    btnPlay.disabled = false;
-    status.textContent = msg || '';
-  }
-
-  btnPlay.addEventListener('click', function () {
-    synth.cancel();
-    queue = buildQueue(); idx = 0; playing = true; paused = false;
-    btnPause.disabled = false; btnStop.disabled = false;
-    speakNext();
   });
-
-  btnPause.addEventListener('click', function () {
-    if (!playing) return;
-    if (!paused) { synth.pause(); paused = true; status.textContent = '已暂停'; }
-    else { synth.resume(); paused = false; status.textContent = '继续朗读'; }
-  });
-
-  btnStop.addEventListener('click', function () { finish('已停止。'); });
-  window.addEventListener('beforeunload', function () { synth.cancel(); });
+  speed.addEventListener('change', function () { audio.playbackRate = parseFloat(speed.value); });
+  audio.addEventListener('play', function () { audio.playbackRate = parseFloat(speed.value); });
 })();
 </script>
 </body>
