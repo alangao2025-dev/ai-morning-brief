@@ -77,7 +77,7 @@ var PRESELECT = null;
   }
   function show(d, push) {
     if (!d) { view.replaceWith(Object.assign(document.createElement('div'), { className: 'empty', textContent: '暂无晨报' })); return; }
-    view.src = '/issues/' + d + '.html';
+    view.src = '/issues/' + d;
     var l = label(d); cur.textContent = l.day + ' ' + l.wd; document.title = 'AI 与美股晨报 · ' + l.day + ' ' + l.wd;
     list.querySelectorAll('a').forEach(function (a) { if (a.dataset.date === d) { a.setAttribute('aria-current', 'page'); } else { a.removeAttribute('aria-current'); } });
     if (push) history.pushState({ d: d }, '', d === ISSUES[0].date ? '/' : '/' + d);
