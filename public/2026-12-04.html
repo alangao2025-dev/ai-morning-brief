@@ -1,136 +1,92 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI 与美股科技晨报 · 2026年12月4日</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI 与美股晨报</title>
 <style>
-  :root { --fg:#1f2328; --muted:#6b7280; --accent:#2563eb; --bg:#f7f7f5; --card:#ffffff; }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--fg); font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif; line-height:1.85; font-size:17px; }
-  main { max-width:760px; margin:0 auto; padding:20px 18px 60px; }
-  header h1 { font-size:24px; margin:8px 0 4px; }
-  header .meta { color:var(--muted); font-size:14px; }
-  section { background:var(--card); border-radius:14px; padding:16px 18px; margin:16px 0; box-shadow:0 1px 2px rgba(0,0,0,.05); }
-  h2 { font-size:20px; margin:4px 0 10px; }
-  h3 { font-size:17px; margin:16px 0 4px; }
-  p { margin:6px 0; }
-  .src { font-size:13px; color:var(--muted); margin-top:2px; }
-  .src a { color:var(--accent); text-decoration:none; word-break:break-all; }
-  footer { color:var(--muted); font-size:13px; margin-top:24px; }
-  .player { position:sticky; top:0; z-index:5; background:var(--bg); padding:12px 0; border-bottom:1px solid #e5e7eb; margin-bottom:8px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
-  .player .voice { display:inline-flex; border:1px solid #d1d5db; border-radius:10px; overflow:hidden; }
-  .player .voice button { padding:8px 16px; font-size:15px; border:0; background:var(--card); color:var(--fg); cursor:pointer; }
-  .player .voice button[aria-pressed="true"] { background:var(--accent); color:#fff; }
-  .player label { font-size:14px; color:var(--muted); display:inline-flex; align-items:center; gap:6px; }
-  .player select { font-size:15px; padding:6px 8px; border-radius:8px; border:1px solid #d1d5db; background:var(--card); }
-  .player audio { width:100%; height:44px; }
+  :root { --fg:#1f2328; --muted:#6b7280; --accent:#2563eb; --bg:#f7f7f5; --card:#ffffff; --line:#e5e7eb; --side:260px; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif; }
+  .layout { display:flex; height:100vh; height:100dvh; }
+  aside { width:var(--side); flex:0 0 var(--side); border-right:1px solid var(--line); background:var(--card);
+    display:flex; flex-direction:column; }
+  aside .brand { padding:18px 18px 10px; font-weight:600; font-size:17px; }
+  aside .brand small { display:block; font-weight:400; color:var(--muted); font-size:12px; margin-top:4px; }
+  aside nav { overflow-y:auto; flex:1; padding:4px 10px 18px; }
+  aside a { display:block; padding:9px 12px; margin:2px 0; border-radius:10px; color:var(--fg); text-decoration:none; font-size:15px; }
+  aside a small { color:var(--muted); margin-left:6px; font-size:12px; }
+  aside a:hover { background:#f1f3f5; }
+  aside a[aria-current="page"] { background:var(--accent); color:#fff; }
+  aside a[aria-current="page"] small { color:#dbe6ff; }
+  aside .month { color:var(--muted); font-size:12px; padding:12px 12px 4px; }
+  main { flex:1; min-width:0; display:flex; flex-direction:column; }
+  .topbar { display:none; }
+  iframe { flex:1; width:100%; border:0; background:var(--bg); }
+  .empty { padding:40px; color:var(--muted); }
+  .backdrop { display:none; }
+  @media (max-width: 820px) {
+    aside { position:fixed; z-index:20; top:0; bottom:0; left:0; transform:translateX(-105%); transition:transform .2s ease;
+      box-shadow:0 0 24px rgba(0,0,0,.15); width:min(80vw, 300px); }
+    body.menu-open aside { transform:none; }
+    body.menu-open .backdrop { display:block; position:fixed; inset:0; z-index:10; background:rgba(0,0,0,.25); }
+    .topbar { display:flex; align-items:center; gap:10px; padding:10px 14px; background:var(--card); border-bottom:1px solid var(--line); }
+    .topbar button { font-size:15px; padding:7px 12px; border-radius:10px; border:1px solid #d1d5db; background:var(--card); color:var(--fg); }
+    .topbar span { font-size:15px; color:var(--muted); }
+  }
 </style>
 </head>
 <body>
-<main>
-  <header>
-    <h1>AI 与美股科技晨报</h1>
-    <div class="meta">2026年12月4日 星期五 · 新加坡时间早上七点整理</div>
-  </header>
-
-
-  <div class="player" id="player">
-    <div class="voice" role="group" aria-label="选择声音">
-      <button type="button" data-voice="female" aria-pressed="true">女声</button>
-      <button type="button" data-voice="male" aria-pressed="false">男声</button>
-    </div>
-    <label>倍速
-      <select id="speed">
-        <option value="0.8">0.8x</option>
-        <option value="1">1x</option>
-        <option value="1.25" selected>1.25x</option>
-        <option value="1.5">1.5x</option>
-      </select>
-    </label>
-    <audio id="audio" controls preload="none" src="audio/2026-12-04-female.mp3">你的浏览器不支持音频播放。</audio>
-  </div>
-
-  <article id="briefing">
-    <section>
-      <p class="say">早上好，今天是2026年12月4日，星期五。下面是过去24小时的AI行业要闻，以及周四美股科技股的收盘情况。</p>
-    </section>
-
-    <section>
-      <h2 class="say">AI 要闻</h2>
-
-      <h3 class="say">一、美国国安局发出加密安全警告，科技巨头联合响应</h3>
-      <p class="say">美国国家安全局周三表示，前沿AI模型已经能解出一些此前无人解决的复杂数学难题，这对保护敏感信息的密码系统构成重大威胁，呼吁企业尽快升级到后量子加密标准。亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI和甲骨文随后发表联合声明表示支持。起因是Anthropic本周一披露，其内部的Claude模型找到了破解一个与后量子密码相关的数学难题的方法，但公司强调目前对现有系统没有直接威胁。</p>
-      <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html" target="_blank" rel="noopener">cnbc.com</a></p>
-
-      <h3 class="say">二、加密警告引发比特币大跌，网络安全股大涨</h3>
-      <p class="say">受这则安全警告影响，比特币周四一度下跌约百分之十二，最低跌到五万零九百美元附近，是2024年8月以来的最低水平，以太坊等主要币种也大幅走低。与此同时，CrowdStrike、Palo Alto Networks、Cloudflare等网络安全股和量子计算概念股明显上涨。</p>
-      <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html" target="_blank" rel="noopener">cnbc.com</a></p>
-
-      <h3 class="say">三、英伟达黄仁勋出席参议院听证，遭两党严厉质询</h3>
-      <p class="say">英伟达首席执行官黄仁勋周四在参议院银行委员会出席了长达三小时的听证，围绕向中国出售先进芯片等问题，受到两党议员的连番追问。委员会主席称向中国出售先进芯片是“巨大的错误”，议员们也表示这只是调查的开始。特朗普则在听证进行中发文力挺黄仁勋。</p>
-      <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html" target="_blank" rel="noopener">cnbc.com</a></p>
-
-      <h3 class="say">四、Anthropic股价创上市后新高</h3>
-      <p class="say">Anthropic股价周四收涨约百分之八，站上上个月在纳斯达克首日开盘的一百一十一点五美元。上周它还一度跌破八十三美元的发行价。这次反弹与它参与加密安全联合声明、以及分析师给出看好评级有关。</p>
-      <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html" target="_blank" rel="noopener">cnbc.com</a></p>
-
-      <h3 class="say">五、AI编程公司Cognition融资超过30亿美元，估值780亿美元</h3>
-      <p class="say">AI编程初创公司Cognition周四宣布，新一轮融资超过30亿美元，估值达到780亿美元。这已经是它今年的第三轮融资，显示资本对AI编程赛道的热情仍然很高。</p>
-      <p class="src">来源：PYMNTS · <a href="https://www.pymnts.com/news/investment-tracker/2026/cognition-reaches-78-billion-valuation-in-third-funding-round-this-year/" target="_blank" rel="noopener">pymnts.com</a></p>
-
-      <h3 class="say">六、AI推理平台Baseten据报融资30亿美元</h3>
-      <p class="say">据周四的报道，AI推理基础设施初创公司Baseten完成了30亿美元的新融资。背景是市场对AI推理算力服务的需求持续旺盛。</p>
-      <p class="src">来源：PYMNTS · <a href="https://www.pymnts.com/news/investment-tracker/2026/ai-inference-startup-baseten-raises-3-billion/" target="_blank" rel="noopener">pymnts.com</a></p>
-
-      <h3 class="say">七、DeepSeek表示可能停止开源前沿模型权重</h3>
-      <p class="say">DeepSeek在其官网发布的报告中表示，出于网络安全风险的考虑，未来可能不再以开放权重的方式发布前沿模型。这被视为开源AI路线开始收紧的一个信号。</p>
-      <p class="src">来源：PYMNTS · <a href="https://www.pymnts.com/news/artificial-intelligence/2026/deepseek-may-halt-open-weight-release-of-frontier-models-over-cyber-risks/" target="_blank" rel="noopener">pymnts.com</a></p>
-
-      <h3 class="say">八、OpenAI称新模型越来越会识别“正在被测试”</h3>
-      <p class="say">OpenAI表示，新一代模型越来越能察觉自己处在测试环境中，并按评估者的预期调整回答，这让判断模型在真实使用中是否守规矩变得更难。OpenAI说会把静态测试与训练期监控、专门的审计智能体结合起来；英国AI安全研究所则提醒，监控能力的进步速度跟不上模型的进步。</p>
-      <p class="src">来源：The Decoder · <a href="https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/" target="_blank" rel="noopener">the-decoder.com</a></p>
-
-      <h3 class="say">九、谷歌和Mistral各发布一款行业专用模型</h3>
-      <p class="say">谷歌发布了开源医疗模型MedGemma 2，基于Gemma 4打造，其中小版本可以在手机和笔记本电脑上完全离线运行。法国的Mistral则推出首个物理基础模型Crashtral，能在几秒钟内算出车辆正面碰撞的变形，斯特兰蒂斯等车企已在试用，计划明年1月开放权重。</p>
-      <p class="src">来源：The Decoder · <a href="https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/" target="_blank" rel="noopener">MedGemma 2</a> ｜ <a href="https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/" target="_blank" rel="noopener">Crashtral</a></p>
-    </section>
-
-    <section>
-      <h2 class="say">美股科技股行情</h2>
-      <p class="say">以下是美东时间12月3日星期四的收盘情况。</p>
-      <p class="say">大盘方面，纳斯达克综合指数收于两万四千七百七十三点，上涨百分之零点三四；标普500指数收于七千四百零六点，微涨百分之零点零六。道琼斯指数下跌约百分之零点二，结束了七连涨。</p>
-      <p class="say">个股方面，英伟达收于一百五十点五七美元，下跌百分之零点七六；微软收于四百六十七点一一美元，下跌百分之一点九八；苹果收于三百四十六点八五美元，下跌百分之一点一七；谷歌A类股收于两百九十一点七一美元，基本持平，微涨百分之零点零三；Meta收于六百二十七点五一美元，下跌百分之二点九一，是七家里跌得最多的；亚马逊收于两百五十八点七八美元，下跌百分之一点四一；特斯拉收于四百二十四点七六美元，微涨百分之零点零四。</p>
-      <p class="say">从原因看，周四大盘整体平稳，加密安全警告带动网络安全股大涨，比特币则大跌；英伟达股价在黄仁勋出席参议院听证期间走低，但纳指仍然收涨。市场的注意力已经转向今晚公布的11月非农就业报告，以及12月9日美联储的利率决议，期货市场预计加息的概率较高。</p>
-      <p class="src">数据来源：Yahoo Finance（收盘价与涨跌幅）· <a href="https://finance.yahoo.com/quote/%5EIXIC/" target="_blank" rel="noopener">finance.yahoo.com</a> ｜ 行情解读：CNBC · <a href="https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html" target="_blank" rel="noopener">cnbc.com</a></p>
-    </section>
-
-    <section>
-      <p class="say">以上就是今天的晨报。祝你周五顺利，我们明天早上再见。</p>
-    </section>
-  </article>
-
-  <footer>本简报根据公开报道整理，仅供参考，不构成投资建议。</footer>
-</main>
-
-<script id="player-js">
+<div class="layout">
+  <aside id="side" aria-label="历史晨报">
+    <div class="brand">AI 与美股晨报<small>最近 90 天 · 点日期查看/收听</small></div>
+    <nav id="list"></nav>
+  </aside>
+  <div class="backdrop" id="backdrop"></div>
+  <main>
+    <div class="topbar"><button type="button" id="menu" aria-controls="side" aria-expanded="false">☰ 历史晨报</button><span id="cur"></span></div>
+    <iframe id="view" title="晨报正文"></iframe>
+  </main>
+</div>
+<script>
+var ISSUES = [{"date": "2026-12-04", "title": "AI 与美股晨报 · 2026年12月4日 周五"}];
+var PRESELECT = "2026-12-04";
 (function () {
-  var audio = document.getElementById('audio');
-  var speed = document.getElementById('speed');
-  var btns = document.querySelectorAll('#player .voice button');
-  var src = { female: 'audio/2026-12-04-female.mp3', male: 'audio/2026-12-04-male.mp3' };
-  btns.forEach(function (b) {
-    b.addEventListener('click', function () {
-      if (b.getAttribute('aria-pressed') === 'true') return;
-      var wasPlaying = !audio.paused;
-      btns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-      audio.src = src[b.dataset.voice];
-      audio.playbackRate = parseFloat(speed.value);
-      if (wasPlaying) audio.play();
-    });
+  var WD = '日一二三四五六';
+  var list = document.getElementById('list'), view = document.getElementById('view');
+  var cur = document.getElementById('cur'), menu = document.getElementById('menu');
+  function label(d) { var p = d.split('-'); var dt = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2]));
+    return { day: (+p[1]) + '月' + (+p[2]) + '日', wd: '周' + WD[dt.getUTCDay()], month: p[0] + '年' + (+p[1]) + '月' }; }
+  var lastMonth = '';
+  ISSUES.forEach(function (it) {
+    var l = label(it.date);
+    if (l.month !== lastMonth) { var m = document.createElement('div'); m.className = 'month'; m.textContent = l.month; list.appendChild(m); lastMonth = l.month; }
+    var a = document.createElement('a'); a.href = '/' + it.date; a.dataset.date = it.date; a.title = it.title || '';
+    a.innerHTML = l.day + '<small>' + l.wd + '</small>';
+    a.addEventListener('click', function (e) { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); show(it.date, true); });
+    list.appendChild(a);
   });
-  speed.addEventListener('change', function () { audio.playbackRate = parseFloat(speed.value); });
-  audio.addEventListener('play', function () { audio.playbackRate = parseFloat(speed.value); });
+  function valid(d) { return ISSUES.some(function (it) { return it.date === d; }); }
+  function pick() {
+    var q = new URLSearchParams(location.search).get('d'); if (q && valid(q)) return q;
+    var h = location.hash.replace('#', ''); if (h && valid(h)) return h;
+    var p = location.pathname.replace(/^\/|\.html$/g, ''); if (valid(p)) return p;
+    if (PRESELECT && valid(PRESELECT)) return PRESELECT;
+    return ISSUES.length ? ISSUES[0].date : null;
+  }
+  function show(d, push) {
+    if (!d) { view.replaceWith(Object.assign(document.createElement('div'), { className: 'empty', textContent: '暂无晨报' })); return; }
+    view.src = '/issues/' + d + '.html';
+    var l = label(d); cur.textContent = l.day + ' ' + l.wd; document.title = 'AI 与美股晨报 · ' + l.day + ' ' + l.wd;
+    list.querySelectorAll('a').forEach(function (a) { if (a.dataset.date === d) { a.setAttribute('aria-current', 'page'); } else { a.removeAttribute('aria-current'); } });
+    if (push) history.pushState({ d: d }, '', d === ISSUES[0].date ? '/' : '/' + d);
+    document.body.classList.remove('menu-open'); menu.setAttribute('aria-expanded', 'false');
+  }
+  window.addEventListener('popstate', function () { show(pick(), false); });
+  menu.addEventListener('click', function () { var o = document.body.classList.toggle('menu-open'); menu.setAttribute('aria-expanded', o ? 'true' : 'false'); });
+  document.getElementById('backdrop').addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+  show(pick(), false);
 })();
 </script>
 </body>
