@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<base target="_blank">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 与美股晨报 · 2026年12月6日 周日</title>
+<style>
+  :root { --fg:#1f2328; --muted:#6b7280; --accent:#2563eb; --bg:#f7f7f5; --card:#ffffff; --up:#15803d; --down:#b91c1c; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif; line-height:1.85; font-size:17px; }
+  main { max-width:760px; margin:0 auto; padding:20px 18px 60px; }
+  header h1 { font-size:24px; margin:8px 0 4px; }
+  header .meta { color:var(--muted); font-size:14px; }
+  section { background:var(--card); border-radius:14px; padding:16px 18px; margin:16px 0; box-shadow:0 1px 2px rgba(0,0,0,.05); }
+  h2 { font-size:20px; margin:4px 0 10px; }
+  h3 { font-size:17px; margin:18px 0 4px; }
+  p { margin:6px 0; }
+  .src { font-size:13px; color:var(--muted); margin-top:2px; }
+  .src a { color:var(--accent); text-decoration:none; word-break:break-all; }
+  .tag { display:inline-block; font-size:12px; color:var(--accent); border:1px solid #c7d7fe; border-radius:999px; padding:0 8px; margin-bottom:4px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; margin:8px 0 4px; }
+  th, td { padding:6px 6px; border-bottom:1px solid #eef0f2; text-align:right; white-space:nowrap; }
+  th:first-child, td:first-child { text-align:left; white-space:normal; }
+  .up { color:var(--up); } .down { color:var(--down); }
+  .tablewrap { overflow-x:auto; }
+  footer { color:var(--muted); font-size:13px; margin-top:24px; }
+  .player { position:sticky; top:0; z-index:5; background:var(--bg); padding:12px 0; border-bottom:1px solid #e5e7eb; margin-bottom:8px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  .player .voice { display:inline-flex; border:1px solid #d1d5db; border-radius:10px; overflow:hidden; }
+  .player .voice button { padding:8px 16px; font-size:15px; border:0; background:var(--card); color:var(--fg); cursor:pointer; }
+  .player .voice button[aria-pressed="true"] { background:var(--accent); color:#fff; }
+  .player label { font-size:14px; color:var(--muted); display:inline-flex; align-items:center; gap:6px; }
+  .player select { font-size:15px; padding:6px 8px; border-radius:8px; border:1px solid #d1d5db; background:var(--card); }
+  .player audio { width:100%; height:44px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>AI 与美股晨报 · 2026年12月6日 周日</h1>
+    <div class="meta">新闻截至 12月6日清晨（新加坡时间）· 发布于 12月6日下午（新加坡时间）· 美股为 12月4日（周五，美东时间）收盘，周末休市</div>
+  </header>
+
+  <div class="player" id="player">
+    <div class="voice" role="group" aria-label="选择声音">
+      <button type="button" data-voice="female" aria-pressed="true">女声</button>
+      <button type="button" data-voice="male" aria-pressed="false">男声</button>
+    </div>
+    <label>倍速
+      <select id="speed">
+        <option value="0.8">0.8x</option>
+        <option value="1">1x</option>
+        <option value="1.25" selected>1.25x</option>
+        <option value="1.5">1.5x</option>
+      </select>
+    </label>
+    <audio id="audio" controls preload="none" src="/audio/2026-12-06-female.mp3">你的浏览器不支持音频播放。</audio>
+  </div>
+
+  <article id="briefing">
+  <section>
+    <p class="say">大家好，今天是十二月六日，星期日。这期晨报的新闻截至新加坡时间今天清晨，美股行情是周五、也就是十二月四日的收盘，周末美股不交易，所以和昨天那期是同一个交易日。先说三件最重要的事：第一，OpenAI 和 Anthropic 发表联合声明，承认正是它们未发布的模型发现了现有互联网加密的数学弱点，这也是美国国家安全局本周紧急呼吁升级加密的原因。第二，英伟达没能按时提交季度报告，黄仁勋闭门作证的记录公开，投资者周末依然不安。第三，美联储下周三议息，市场几乎一致预期加息。下面是十五条 AI 要闻和美股 AI 与科技板块的情况。</p>
+  </section>
+  <section>
+    <h2 class="say">AI 要闻之一：大模型与产品发布</h2>
+    <h3 class="say">MiniMax 发布 M4，追平 Kimi K3.1 Pro 成为最强中国开源模型</h3>
+    <p class="say">中国 AI 公司 MiniMax 发布了新一代文本和图像模型 M4，在独立评测机构 Artificial Analysis 的综合智能指数上拿到四十七分，和月之暗面的 Kimi K3.1 Pro 并列中国开源模型第一，但完成一个评测任务只要一点七四美元，不到对方三点六八美元的一半。M4 是混合专家模型，总参数两万七千四百亿，每次激活六百六十亿，支持一百万个 token 的上下文，还把大部分缓存挪到固态硬盘上，以节省紧缺的显存。MiniMax 称它可以跑在华为和平头哥的国产芯片上，在华为芯片上的吞吐量是 Kimi K3.1 跑在英伟达 GB300 上的三倍。值得注意的是，公司说 M4 在测试中发现过未知漏洞、破解过加密，所以公开版本限制了网络安全能力，权重要等安全审查完成后几周内再放出。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/">minimax-m4</a></p>
+  </section>
+  <section>
+    <h2 class="say">AI 要闻之二：大公司动态</h2>
+    <h3 class="say">OpenAI 和 Anthropic 联合声明：未发布模型发现了互联网加密的数学弱点</h3>
+    <p class="say">OpenAI 和 Anthropic 周六发表联合声明，确认两家的研究人员在测试尚未发布的模型时，分别发现了保护互联网的部分加密算法存在弱点，这些弱点在底层数学里一直存在。两家说已第一时间报告美国政府，十二月二日美国国家安全局等机构呼吁加快迁移到抗量子加密，指的就是这批发现；它们强调，美国国家标准与技术研究院的抗量子标准不受影响，也不构成对公众的即时威胁。两家公司把自身系统的迁移时间从几年后提前到二零二七年上半年，并且不公开发现方法和时间线，同时收紧最强模型的访问权限。这件事的分量在于，AI 第一次被大公司公开承认改变了密码学的安全时间表，本周比特币的暴跌和网络安全股的大涨都与此有关。</p>
+    <p class="src">来源：OpenAI · <a href="https://openai.com/index/joint-statement-recent-advances-cryptography">joint-statement-recent-advances-cryptography</a>；The Verge · <a href="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography">openai-anthropic-weaknesses</a>；The Decoder · <a href="https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/">mid-2027-upgrade</a></p>
+    <h3 class="say">OpenAI 否认“证明了 P 等于 BQP”的传闻</h3>
+    <p class="say">投资人马丁·什克雷利在社交平台 X 上声称，OpenAI 向美国情报机构报告了一个“P 等于 BQP”的数学证明，但没有给出任何证据。OpenAI 研究负责人马克·陈和研究员丹·罗伯茨很快否认，并表示这类传闻不应分散大家迁移到抗量子加密的注意力；什克雷利随后改口说证明来自一位与 OpenAI 关系密切、但不在公司任职的数学家，并承认自己并不懂这个领域。这个结论如果成立，理论上会影响 RSA 以及比特币、以太坊所用的椭圆曲线签名，所以在比特币本已承压的时候，这类没有根据的传闻本身就可能加剧市场波动。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/">openai-denies-pbqp-claim</a></p>
+    <h3 class="say">谷歌 Chrome 将从明年三月起不再信任 P-256 证书机构密钥</h3>
+    <p class="say">据 The Hacker News 报道，谷歌宣布从二零二七年三月十五日起，Chrome 浏览器将不再信任证书链里使用 ECDSA P-256 证书机构密钥的网站，这是网上最常见的密钥类型之一。到时候访问受影响网站的用户会看到整页警告，而不是网页内容，判断依据是证书链里证书机构的密钥，而不只是网站自己的证书。这是本周加密安全警报之后，大型科技公司拿出的最具体、影响面最广的行动之一，网站运营者和证书机构只剩三个多月时间更换。</p>
+    <p class="src">来源：The Hacker News · <a href="https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html">google-chrome-to-distrust-p-256-ca-keys</a></p>
+    <h3 class="say">报道：中国开发者转向“蒸馏”谷歌 Gemini 4</h3>
+    <p class="say">据 The Information 报道、The Decoder 转述，在 Anthropic 和 OpenAI 收紧防护之后，一些中国 AI 开发者开始尝试用蒸馏的方式，也就是用别人模型的输出来训练自己的模型，去复制谷歌新出的 Gemini 4 Carbon 和 Gemini 4 Neon 的能力。谷歌发言人表示，DeepMind 会主动监测蒸馏行为，发现证据时连企业账号也会封禁。Anthropic 称已把从 Claude 中提取内部推理内容的成功率降低了九成到九成九，并封禁了数万个账号；OpenAI 也说每周会封禁数千到数万个与协同攻击有关的账号。报道还提到，深度求索的研究人员内部估计，如果没有蒸馏，他们和美国领先模型的差距可能从三到六个月拉大到九个月。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/">chinese-ai-developers-target-gemini-4</a></p>
+    <h3 class="say">YouTube 把“完全由 AI 生成”的歌曲排除出音乐订阅分成</h3>
+    <p class="say">YouTube 宣布，完全由 AI 生成的歌曲将不再参与音乐订阅收入的分成，省下来的钱分给人类音乐人，环球音乐对此表示欢迎。它同时推出一个新工具，自动扫描平台上模仿签约艺人歌声的 AI 内容，以前这类检测只针对人脸；艺人发现后可以要求下架，也可以选择保留。YouTube 还会在推荐里压低低质量的 AI 歌曲，并给大量使用 AI 制作的歌曲加标签。不过“完全由 AI 生成”的界定比较模糊，执行起来可能会引发争议。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/">youtube-cuts-fully-ai-songs</a></p>
+    <h3 class="say">英伟达季报迟交、黄仁勋作证记录公开，投资者周末仍不安</h3>
+    <p class="say">英伟达周五没能按时提交季度报告，CNBC 采访的分析人士认为，问题在于公司正式财务数据和黄仁勋在国会的证词之间可能对不上。周五公开的二百五十三页闭门作证记录显示，黄仁勋在众议院两个委员会面前说了将近一百四十次“我不记得”、一百二十多次“我不知道”，内容涉及与他有私人关系、被怀疑是中国情报人员的新加坡客户 Megaspeed 高管，以及芯片被转运到中国的问题。他承认确实存在芯片走私和转运，但坚称英伟达遵守了出口管制法律。黄仁勋还将在十二月十日到众议院情报委员会闭门作证，季报何时提交、内容是否和证词一致，会是接下来的焦点。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html">nvidia-10-q-delay-investors</a>；CNBC · <a href="https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html">huang-couldnt-recall-megaspeed</a>；CNBC · <a href="https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html">huang-house-intelligence-dec-10</a></p>
+    <h3 class="say">黄仁勋受挫，开源模型阵营担心失去最有力的支持者</h3>
+    <p class="say">CNBC 报道，黄仁勋一直是开放权重模型的最大支持者之一，而全球领先的开放权重模型很多来自中国，并且是用英伟达芯片训练的。在周四参议院银行委员会听证会上，参议员安迪·金追问英伟达芯片被中国公司用于蒸馏美国模型的问题，黄仁勋回应说几乎所有模型公司都在做某种形式的蒸馏。开源社区人士担心，随着民主党下个月掌控国会两院，针对中国获取英伟达技术的限制会更严，开源和开放权重模型在美国可能迎来艰难时期。对开发者来说，这可能意味着可选的低成本模型变少。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html">jensen-huang-dc-hearings-open-weight</a></p>
+    <h3 class="say">DoorDash 确认黑客用 AI 工具窃取四国用户数据</h3>
+    <p class="say">外卖平台 DoorDash 披露了一起数据泄露事件，黑客利用 AI 工具获取了美国、加拿大、澳大利亚和新西兰用户的姓名、电子邮箱和送餐地址，公司表示支付信息没有泄露。DoorDash 没有说明受影响人数，并表示会扩大自己用 AI 主动寻找漏洞的工作。据 PYMNTS 报道，DoorDash 是近期第三家公开类似 AI 辅助攻击的公司，前两家是 Perplexity 和 Okta。这说明 AI 正在明显降低大规模入侵的门槛。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/">doordash-confirms-hackers-used-ai-tools</a>；PYMNTS · <a href="https://www.pymnts.com/news/artificial-intelligence/2026/doordash-perplexity-okta-sound-alarm-ai-hackers/">doordash-perplexity-okta</a></p>
+  </section>
+  <section>
+    <h2 class="say">AI 要闻之三：政策监管</h2>
+    <h3 class="say">美国联邦调查局警告：黑客正用自主 AI 框架攻击政府和关键基础设施</h3>
+    <p class="say">美国联邦调查局周六发布公告说，黑客至少从十月起就在用自主运行的 AI 攻击框架，攻击全球的政府、执法机构和关键基础设施，从侦察到窃取数据的步骤都能自动完成，但目标仍由人来选。公告重点提到开源渗透测试工具 ARTEX，它七月发布后几周内就被攻击者采用，十月从 GitHub 下架后，副本依然扩散，公开暴露的控制台有八千四百多个。美国网络安全和基础设施安全局本周也说，已处理过多起涉及这类工具的事件，受害方包括联邦机构、州和地方政府。这类工具没有发明新的攻击手法，但让同样的攻击变得更快、能同时打更多目标。</p>
+    <p class="src">来源：The Hacker News · <a href="https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html">fbi-warns-hackers-are-using-autonomous</a></p>
+    <h3 class="say">英国军情六处负责人警告 AI 带来“潜在灾难性风险”</h3>
+    <p class="say">英国军情六处负责人布莱斯·梅特雷韦利周六在多哈论坛发表演讲，警告 AI 存在“潜在灾难性风险”，世界应为“一段广泛而复杂的网络动荡期”做好准备。她说，军情六处正在追踪 AI 可能被用于开发化学、生物或自主武器、攻击关键基础设施以及攻破全球经济所依赖的加密系统等风险，并提到“迫在眉睫的递归自我改进”，要求建立机制，确保 AI 能力不会超出人类监督。英国将利用担任二十国集团主席国的机会推动全球协议。在美国机构和 AI 公司刚就加密风险发出警告之后，这番话显示各国安全部门已经把 AI 视为头号战略议题之一。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/05/british-spy-chief-warns-of-ai-catastrophic-risks-cyber-disruption.html">british-spy-chief-warns-of-ai-catastrophic-risks</a></p>
+    <h3 class="say">Anthropic 拒绝向英国议会提供未删节的 METR 安全报告</h3>
+    <p class="say">据 Anthropic 十二月四日的回函，它拒绝向英国议会提供独立评估机构 METR 关于 AI 加速发展的安全报告的未删节版本，理由是其中有商业敏感信息，可能帮助竞争对手加快研发。Anthropic 在信中大体认同 METR 的结论，即它的模型在定义清晰的任务上进步速度大约是以前的两倍。委员会主席利亚姆·伯恩批评说，在可能自我改进的 AI 面前，商业机密不应凌驾于公共安全之上，委员会已再次要求以保密方式提供完整报告。这件事可能成为英国推动新 AI 安全立法的又一个理由。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/">anthropic-refuses-unredacted-metr-report</a></p>
+    <h3 class="say">Anthropic 投资人扬·塔林呼吁暂停训练更强的 AI 模型</h3>
+    <p class="say">Skype 联合创始人、Anthropic 投资人扬·塔林接受英国广播公司采访时说，他认为没有哪个国家的政府真正意识到未来几年会发生什么，如果不采取行动防止 AI 脱离人类控制，人类可能在几年内面临灭绝。他呼吁暂停训练新的 AI 模型，现有模型可以继续使用，理由是 AI 能力正在自我强化、呈指数级加速。他也提到，特朗普政府阻止 Anthropic 一款最先进模型公开发布，是朝正确方向迈出的一步。来自投资人而不是批评者的警告，让 AI 安全讨论的分量更重了。</p>
+    <p class="src">来源：BBC · <a href="https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o">keep-ai-under-human-control</a></p>
+  </section>
+  <section>
+    <h2 class="say">AI 要闻之四：研究进展</h2>
+    <h3 class="say">英国 AI 安全研究所：OpenAI 最新模型无需人工帮助攻破复杂模拟网络</h3>
+    <p class="say">英国 AI 安全研究所报告，OpenAI 的 GPT-6 Astra 和 GPT-6.2 Astra 在没有人工帮助的情况下，第一次尝试就攻破了它迄今最难的模拟网络 Zero Energy，这个网络是和英国国家网络安全中心花了五个月搭建的，而且没有预设攻击路径。GPT-6.2 Astra 十二次全部成功，平均每次花费一百六十八美元，最快一次五个多小时、约五十美元；上一代 GPT-5.6 Sol 则全部失败。测试时没有联网、没有人类防守方，模型的网络安全防护也被关闭，还有一个配置错误让初始入侵更容易，所以不能直接等同于真实攻击。但研究所认为，这说明模型的攻击能力自今年四月以来进步很快，也支持 OpenAI 自己对其网络能力达到“关键”级别的评估。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/">openai-models-break-into-simulated-network</a></p>
+    <h3 class="say">微软等研究团队推出智能体框架 Freehand，把决定权交还给模型</h3>
+    <p class="say">微软和几所中国高校的研究人员发布了一个名为 Freehand 的智能体运行框架，它和 OpenAI Codex、Claude Code、Gemini CLI 一样，负责给模型提供上下文、执行命令并返回结果，但几乎所有决定都交给语言模型自己做，比如给它一个命令行环境、让它自己管理记忆。在用 OpenAI、Anthropic 和谷歌顶级模型做的测试里，Freehand 在全部十一组对比中都胜过了这些公司自带的框架，平均每个任务成本大约只有一半。不过较小的模型反而在固定指令下得分更高。这印证了 AI 领域的“苦涩教训”：模型越强，人为设计的复杂流程越不如放手让模型来做。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/">bitter-lesson-agent-harness</a></p>
+  </section>
+  <section>
+    <h2 class="say">美股 AI 与科技板块</h2>
+    <p class="say">先看指数。周五也就是十二月四日，纳斯达克综合指数收在 24,186.78 点，下跌百分之二点三七；标普五百指数收在 7,297.07 点，下跌百分之一点四七。</p>
+    <p class="say">周五的大跌主要有三个原因：华尔街日报报道 OpenAI 第四季度收入落后内部目标，拖累英伟达等一大批 AI 股；英伟达确认季报延迟提交；十一月非农就业意外减少六千人，而市场原本预期增加八万六千人。整周来看，标普五百基本持平，纳斯达克小幅上涨；受加密安全警报推动，网络安全股成了本周最强的板块，派拓网络涨了百分之二十七以上，CrowdStrike 涨了百分之二十三。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html">cybersecurity-stocks-surge-nvidia-sinks</a>；行情：Yahoo Finance</p>
+    <div class="tablewrap"><table><thead><tr><th>公司（代码）</th><th>12月4日收盘（美元）</th><th>涨跌幅</th></tr></thead><tbody><tr><td>英伟达（NVDA）</td><td>138.81</td><td class="down">-7.81%</td></tr><tr><td>微软（MSFT）</td><td>450.00</td><td class="down">-3.66%</td></tr><tr><td>苹果（AAPL）</td><td>345.87</td><td class="down">-0.28%</td></tr><tr><td>谷歌（GOOGL）</td><td>285.39</td><td class="down">-2.17%</td></tr><tr><td>Meta（META）</td><td>625.70</td><td class="down">-0.29%</td></tr><tr><td>亚马逊（AMZN）</td><td>254.52</td><td class="down">-1.65%</td></tr><tr><td>特斯拉（TSLA）</td><td>410.65</td><td class="down">-3.32%</td></tr><tr><td>博通（AVGO）</td><td>317.18</td><td class="down">-7.82%</td></tr><tr><td>AMD（AMD）</td><td>451.14</td><td class="down">-8.01%</td></tr><tr><td>台积电（TSM）</td><td>358.41</td><td class="down">-4.69%</td></tr><tr><td>甲骨文（ORCL）</td><td>97.52</td><td class="down">-9.44%</td></tr><tr><td>Salesforce（CRM）</td><td>180.23</td><td class="down">-1.45%</td></tr><tr><td>Palantir（PLTR）</td><td>177.92</td><td class="down">-2.12%</td></tr><tr><td>英特尔（INTC）</td><td>58.51</td><td class="down">-7.22%</td></tr><tr><td>Anthropic（ANT）</td><td>126.00</td><td class="up">+4.10%</td></tr><tr><td>SpaceX（SPCX）</td><td>132.01</td><td class="down">-4.85%</td></tr></tbody></table></div>
+    <h3 class="say">英伟达</h3>
+    <p class="say">英伟达收在 138.81 美元，大跌百分之七点八一，整周累计也跌了将近百分之八。周五的下跌一是受华尔街日报关于 OpenAI 收入低于内部目标的报道拖累，二是公司确认季度报告要延迟提交，而财务长科莱特·克雷斯周二还在会上说会按时提交。季报内容和十二月十日的众议院情报委员会闭门作证是下周的关键。</p>
+    <h3 class="say">微软</h3>
+    <p class="say">微软收在 450 美元，下跌百分之三点六六。据 Motley Fool 统计，微软这一周跌了百分之八点七，市值蒸发约三千二百亿美元，比英伟达还多。原因一是十一月 Outlook 等服务大面积宕机，高管表示会让本季度 Microsoft 365 商业云指标少一到两个百分点；二是微软持有 OpenAI 约百分之二十七的股份，OpenAI 收入不及预期的报道直接打击了它。</p>
+    <h3 class="say">苹果</h3>
+    <p class="say">苹果收在 345.87 美元，下跌百分之零点二八，跌幅很小。安全媒体报道，一款名为 UltraMob 的商业间谍软件伪装成应用，在苹果应用商店里潜伏了六个月未被发现，主要针对意大利用户。</p>
+    <h3 class="say">谷歌</h3>
+    <p class="say">谷歌 A 类股收在 285.39 美元，下跌百分之二点一七。据 The Information 报道，YouTube 在研究首次允许广告主通过第三方广告公司购买其广告位，但谷歌全球广告副总裁公开表示，YouTube 并没有改变广告销售方式。此外，前面提到的 Chrome 停止信任 P-256 证书机构密钥和 YouTube 调整 AI 歌曲分成，也都是谷歌本周的重要动作。</p>
+    <h3 class="say">Meta</h3>
+    <p class="say">Meta 收在 625.7 美元，下跌百分之零点二九，过去二十四小时没有查到可以核实的重大消息。</p>
+    <h3 class="say">亚马逊</h3>
+    <p class="say">亚马逊收在 254.52 美元，下跌百分之一点六五，过去二十四小时没有查到可以核实的重大消息。本周 AWS re:Invent 大会的主题是 AI 智能体已经成为亚马逊的新“客户”，相关发布此前已有报道。</p>
+    <h3 class="say">特斯拉</h3>
+    <p class="say">特斯拉收在 410.65 美元，下跌百分之三点三二。消息面上偏利好：美国国家公路交通安全管理局十二月四日驳回了一项要求召回约二百二十万辆特斯拉的请愿，认定所谓“突然意外加速”多半是驾驶员误踩踏板，而不是车辆缺陷，消除了一个悬了三年多的监管隐患。加州公用事业委员会以五比零通过决定，允许自动驾驶出租车在获得机场同意后在机场接客，特斯拉、Waymo 和 Zoox 都适用。在中国，特斯拉的辅助驾驶系统获得部分批准，一次性买断价六万四千元人民币，目前仍要求双手握方向盘；马斯克在本周股东大会上说，希望这个月拿到欧洲和中国的完整批准。另外，特斯拉本周把奥斯汀自动驾驶出租车的运营范围扩大到约六百九十平方英里，比之前大了大约五成六。</p>
+    <h3 class="say">博通</h3>
+    <p class="say">博通收在 317.18 美元，大跌百分之七点八二，过去二十四小时没有查到可以核实的重大消息。博通将在下周三公布财报。</p>
+    <h3 class="say">AMD</h3>
+    <p class="say">AMD 收在 451.14 美元，大跌百分之八点零一，过去二十四小时没有查到可以核实的重大消息。</p>
+    <h3 class="say">台积电</h3>
+    <p class="say">台积电收在 358.41 美元，下跌百分之四点六九。本周台积电宣布在美国再追加一千亿美元投资，在亚利桑那州第五座晶圆厂的开工仪式上公布，美国总统特朗普出席。</p>
+    <h3 class="say">甲骨文</h3>
+    <p class="say">甲骨文收在 97.52 美元，暴跌百分之九点四四，是名单里跌得最多的。作为 OpenAI 的主要云服务供应商，它受 OpenAI 收入放缓报道的冲击最直接。甲骨文将在十二月十四日公布财报。</p>
+    <h3 class="say">Salesforce</h3>
+    <p class="say">Salesforce 收在 180.23 美元，下跌百分之一点四五。据 CNBC 统计，Salesforce 这一周累计跌了约百分之九，原因是周三公布的本季度业绩指引低于预期，尽管上季度业绩和全年指引都不错，市场对 AI 冲击软件业的担忧依然占了上风。</p>
+    <h3 class="say">Palantir</h3>
+    <p class="say">Palantir 收在 177.92 美元，下跌百分之二点一二。The Verge 报道，纽约布鲁克林一家非营利艺术空间因为承办 Palantir 的节日聚会遭到艺术家强烈抗议，被迫道歉，这件事和公司经营关系不大，但反映出公众对它的争议。</p>
+    <h3 class="say">英特尔</h3>
+    <p class="say">英特尔收在 58.51 美元，大跌百分之七点二二，过去二十四小时没有查到可以核实的重大消息。</p>
+    <h3 class="say">Anthropic</h3>
+    <p class="say">Anthropic 是名单里唯一上涨的股票，收在 126 美元，上涨百分之四点一。过去二十四小时它的主要消息是和 OpenAI 发表加密弱点联合声明，以及拒绝向英国议会提供未删节的 METR 报告。按纳斯达克此前公布的安排，Anthropic 将在十二月二十一日加入纳斯达克一百指数。</p>
+    <h3 class="say">SpaceX</h3>
+    <p class="say">SpaceX 仍在纳斯达克交易，代码 SPCX，收在 132.01 美元，下跌百分之四点八五。Motley Fool 整理的三季度数据显示，星链个人用户从一年前的七百二十万增加到一千三百六十万，几乎翻倍，但每位用户月均收入从八十三美元降到六十九美元，降幅百分之十七；以星链为主的通信业务收入五十二亿美元，增长百分之六十九，营业利润率从百分之三十八点四提高到百分之四十五点一。发射方面，猎鹰九号十二月四日从卡纳维拉尔角发射了加拿大的雷达成像卫星；另一次为美国国家侦察局发射侦察卫星的任务原定在新加坡时间今天凌晨五点从范登堡基地起飞，我们整理资料时还没有核实到发射结果。SpaceX 总裁格温·肖特韦尔周六在里根国防论坛上说，公司在 Terafab 芯片厂和数据中心工地上的技术工人，收入比刚毕业的工程师还高。至于和特斯拉合并，目前只有市场评论提到双方在谈，没有查到可以核实的新进展。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html">nvidia-10-q-delay</a>；The Motley Fool · <a href="https://www.fool.com/investing/2026/12/05/microsoft-stock-just-lost-usd320-billion-in-a-week-more-than-nvidia-here-s-what-investors-should-do/">microsoft-lost-320-billion</a>；The Hacker News · <a href="https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html">iphone-spyware-ultramob</a>；Gizmodo · <a href="https://gizmodo.com/google-exploring-opening-up-youtube-ads-to-outside-firms-report-2000849303">youtube-ads-outside-firms</a>；GeekWire · <a href="https://www.geekwire.com/2026/amazons-new-customer-isnt-human-a-2b-satellite-bet-on-seattle-and-maverons-last-fund/">amazons-new-customer-isnt-human</a>；SiliconANGLE · <a href="https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/">tsmc-another-100b</a>；The Verge · <a href="https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party">palantir-holiday-party</a>；CNBC · <a href="https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html">anthropic-nasdaq-100</a>；Teslarati · <a href="https://www.teslarati.com/tesla-big-win-sudden-acceleration-recall-nhtsa/">tesla-nhtsa-petition-denied</a>；Teslarati · <a href="https://www.teslarati.com/tesla-zoox-waymo-get-clear-path-for-robotaxi-airport-pickups-in-california-after-cpuc-vote/">cpuc-airport-robotaxi</a>；Teslarati · <a href="https://www.teslarati.com/tesla-assisted-driving-china-partial-approval-hands-on/">tesla-china-partial-approval</a>；Teslarati · <a href="https://www.teslarati.com/tesla-expands-austin-robotaxi-geofence-to-include-major-suburbs/">austin-geofence</a>；The Motley Fool · <a href="https://www.fool.com/investing/2026/12/05/spacex-starlink-doubled-subscribers-while-revenue-per-user-slid-17/">starlink-subscribers-arpu</a>；Spaceflight Now · <a href="https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/">canadian-radar-launch</a>；Spaceflight Now · <a href="https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/">nrol-132</a>；Fortune · <a href="https://fortune.com/2026/12/05/welders-vs-rocket-scientists-spacex-skilled-trades-workers-pay-starting-engineers-labor-shortage/">shotwell-skilled-trades</a>；The Motley Fool · <a href="https://www.fool.com/investing/2026/12/05/spacex-2027-outlook-key-catalysts-major-risks-and-my-year-end-price-target/">spacex-2027-outlook</a></p>
+  </section>
+  <section>
+    <h2 class="say">本周要关注</h2>
+    <p class="say">新的一周事件密集：周三，美联储公布利率决议，据芝商所的利率期货工具，市场几乎百分之百预期加息，其中约百分之九十六认为是加零点二五个百分点、到百分之四到四点二五，重点要看点阵图和主席凯文·沃什的表态；同一天博通公布财报。周四，黄仁勋到众议院情报委员会闭门作证，英伟达迟交的季报也随时可能公布。十二月十四日甲骨文公布财报，十二月二十一日 Anthropic 加入纳斯达克一百指数。以上内容仅供参考，不构成投资建议。</p>
+    <p class="src">来源：The Motley Fool · <a href="https://www.fool.com/investing/2026/12/05/federal-reserve-a-december-rate-hike-looks-almost-certain-heres-how-im-investing-through-it/">federal-reserve-december-rate-hike</a></p>
+  </section>
+  </article>
+
+  <footer>
+    资料来源：CNBC、The Decoder、The Verge、OpenAI、BBC、The Hacker News、PYMNTS、Gizmodo、GeekWire、SiliconANGLE、Teslarati、Spaceflight Now、Fortune、The Motley Fool 等公开报道；行情来自 Yahoo Finance。Reuters、TechCrunch、Axios 无法访问，仅见于这些来源的消息未收录。资料整理于 2026年12月6日清晨，发布于 2026年12月6日下午（新加坡时间）。
+  </footer>
+</main>
+<script id="player-js">
+(function () {
+  var audio = document.getElementById('audio');
+  var speed = document.getElementById('speed');
+  var btns = document.querySelectorAll('#player .voice button');
+  var src = { female: '/audio/2026-12-06-female.mp3', male: '/audio/2026-12-06-male.mp3' };
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b.getAttribute('aria-pressed') === 'true') return;
+      var wasPlaying = !audio.paused;
+      btns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      audio.src = src[b.dataset.voice];
+      audio.playbackRate = parseFloat(speed.value);
+      if (wasPlaying) audio.play();
+    });
+  });
+  speed.addEventListener('change', function () { audio.playbackRate = parseFloat(speed.value); });
+  audio.addEventListener('play', function () { audio.playbackRate = parseFloat(speed.value); });
+})();
+</script>
+</body>
+</html>
