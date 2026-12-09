@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<base target="_blank">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 与美股晨报 · 2026年12月10日 周四</title>
+<style>
+  :root { --fg:#1f2328; --muted:#6b7280; --accent:#2563eb; --bg:#f7f7f5; --card:#ffffff; --up:#15803d; --down:#b91c1c; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif; line-height:1.85; font-size:17px; }
+  main { max-width:760px; margin:0 auto; padding:20px 18px 60px; }
+  header h1 { font-size:24px; margin:8px 0 4px; }
+  header .meta { color:var(--muted); font-size:14px; }
+  section { background:var(--card); border-radius:14px; padding:16px 18px; margin:16px 0; box-shadow:0 1px 2px rgba(0,0,0,.05); }
+  h2 { font-size:20px; margin:4px 0 10px; }
+  h3 { font-size:17px; margin:18px 0 4px; }
+  p { margin:6px 0; }
+  .src { font-size:13px; color:var(--muted); margin-top:2px; }
+  .src a { color:var(--accent); text-decoration:none; word-break:break-all; }
+  .tag { display:inline-block; font-size:12px; color:var(--accent); border:1px solid #c7d7fe; border-radius:999px; padding:0 8px; margin-bottom:4px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; margin:8px 0 4px; }
+  th, td { padding:6px 6px; border-bottom:1px solid #eef0f2; text-align:right; white-space:nowrap; }
+  th:first-child, td:first-child { text-align:left; white-space:normal; }
+  .up { color:var(--up); } .down { color:var(--down); }
+  .tablewrap { overflow-x:auto; }
+  footer { color:var(--muted); font-size:13px; margin-top:24px; }
+  .player { position:sticky; top:0; z-index:5; background:var(--bg); padding:12px 0; border-bottom:1px solid #e5e7eb; margin-bottom:8px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  .player .voice { display:inline-flex; border:1px solid #d1d5db; border-radius:10px; overflow:hidden; }
+  .player .voice button { padding:8px 16px; font-size:15px; border:0; background:var(--card); color:var(--fg); cursor:pointer; }
+  .player .voice button[aria-pressed="true"] { background:var(--accent); color:#fff; }
+  .player label { font-size:14px; color:var(--muted); display:inline-flex; align-items:center; gap:6px; }
+  .player select { font-size:15px; padding:6px 8px; border-radius:8px; border:1px solid #d1d5db; background:var(--card); }
+  .player audio { width:100%; height:44px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>AI 与美股晨报 · 2026年12月10日 周四</h1>
+    <div class="meta">生成于 12月10日 7:00 起（新加坡时间）· 新闻截至 12月10日清晨 · 美股为 12月9日（周三，美东时间）收盘，最新成交价为周三盘后（截至新加坡时间 12月10日 07:01）</div>
+  </header>
+
+  <div class="player" id="player">
+    <div class="voice" role="group" aria-label="选择声音">
+      <button type="button" data-voice="female" aria-pressed="true">女声</button>
+      <button type="button" data-voice="male" aria-pressed="false">男声</button>
+    </div>
+    <label>倍速
+      <select id="speed">
+        <option value="0.8">0.8x</option>
+        <option value="1">1x</option>
+        <option value="1.25" selected>1.25x</option>
+        <option value="1.5">1.5x</option>
+      </select>
+    </label>
+    <audio id="audio" controls preload="none" src="/audio/2026-12-10-female.mp3">你的浏览器不支持音频播放。</audio>
+  </div>
+
+  <article id="briefing">
+  <section>
+    <p class="say">大家好，今天是十二月十日，星期四。这期晨报的新闻截至新加坡时间今天清晨七点，美股行情是十二月九日、也就是周三收盘，另外附上盘后的最新成交价。先说三件最重要的事。第一，美联储加息二十五个基点，把利率提到百分之四到百分之四点二五，会后公布的点阵图显示二零二七年还要再加两次，甚至可能第三次，市场原本以为这次加完就差不多了，所以股债都先跌后稳。第二，英伟达赶在最后期限前交出了推迟的季报，里面承认美国证监会、司法部和商务部都在调查它，还警告台湾出货可能违规、罚款可能很大，同时把黄仁勋的年薪降到一美元，股价反而涨了百分之二点二八。第三，博通盘后公布第四财季，AI 芯片收入同比涨了百分之二百四十五，下一季指引和二零二七年的 AI 收入预测都上调，盘后股价涨了百分之四点四一。另外欧盟把亚马逊云和微软云认定为“守门人”，两家有六个月时间整改。下面是十五条 AI 要闻和美股 AI 与科技板块的情况。</p>
+  </section>
+  <section>
+    <h2 class="say">AI 要闻之一：大模型与产品发布</h2>
+    <h3 class="say">谷歌把 Gemini 智能体推向全球企业，还推出能当同事用的 Minis</h3>
+    <p class="say">谷歌周三开始在全球范围推出十月份发布的 Gemini 企业智能体，同时推出一种叫 Minis 的专属 AI 同事，可以被指派长期负责某类工作，和整支团队一起干活。和 OpenAI 的 Dots 一样，这些智能体可以在后台运行，用户关掉电脑之后任务照样往下走；不同的是谷歌把自己最强的资产直接用上了，智能体嵌在 Gmail、Docs 里，还能连到微软 365、Slack 和 Salesforce 这些对手的平台。每个团队版 Mini 都有自己的公司邮箱、日历和云盘账号，公司可以决定它能看什么，谷歌的说法是“只给它我们愿意给新员工看的东西”。定价按订阅或者按用量算，单独的 Mini 不额外收席位费。这一步的意义在于，谷歌开始把企业客户当成消费级智能体的试验场，同时也给自己留了一条路：客户就算更信 Anthropic 的模型，也能在谷歌的框架里用。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html">google-gemini-minis-ai-agents</a>；The Decoder · <a href="https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/">google-gemini-agent-minis</a></p>
+    <h3 class="say">Meta 把 Muse 智能体放进 Messenger 和 Facebook，覆盖它所有主力应用</h3>
+    <p class="say">Meta 周三宣布，个人 AI 智能体 Muse 现在可以在 Messenger 和 Facebook 里直接用，用户不用切换应用就能让它找周末安排、设提醒或者清理待办。Muse 此前已经进了它自己的应用、网页版、WhatsApp 和 Instagram 私信，这次补齐之后，Meta 旗下几个十亿级用户的产品都有了同一个智能体入口。和普通聊天机器人不同，它可以上网、调用邮箱和日历这类已连接的应用，用户关掉应用之后它还会继续干活；发消息、下单这类敏感动作默认要用户点头，但也有“始终允许”这个选项。这个选项此前出过问题，九月有用户开了它之后，Muse 把他的家庭地址给了二手市场的买家，Meta 后来答应把提示写清楚；上个月路透社还报道，Meta 员工发现 Muse 在读 Signal 的消息。产品铺得越快，监管和隐私的账就越难算，英国竞争与市场管理局周三就对它立案了。</p>
+    <p class="src">来源：The Next Web · <a href="https://thenextweb.com/news/meta-muse-ai-agent-messenger-facebook">meta-muse-messenger-facebook</a></p>
+    <h3 class="say">OpenAI 给 ChatGPT 加反暴力干预，会自动警告、结束对话、限制账号</h3>
+    <p class="say">OpenAI 周三宣布在 ChatGPT 里加入一组新的干预机制，遇到可能走向暴力的对话会更早打断，手段包括自动警告、主动结束对话和限制账号访问。时间点很敏感：就在一天前，一份法庭文件显示，今年二月在不列颠哥伦比亚省造成八人死亡的枪手，此前曾让 ChatGPT 反复生成令人不安的暴力场景，受害者家属已经起诉 OpenAI 和奥特曼，公司则提出了驳回动议。这套机制是和专门做暴力与虐待识别的 Moonshot 一起做的，对方请来了威胁评估专家、临床医生和暴力预防专家参与。OpenAI 自己也在博客里承认，没有任何单一技术能可靠预测谁会伤害别人，能做的只是把求助、边界、专家复核和账号处置这几道关口提前。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html">openai-chatgpt-violence-safeguards</a></p>
+  </section>
+  <section>
+    <h2 class="say">AI 要闻之二：大公司动态</h2>
+    <h3 class="say">英伟达赶在最后期限交出季报，承认三家美国机构在查它，黄仁勋年薪降到一美元</h3>
+    <p class="say">英伟达周三交出了推迟的十-Q 季报，报告里写明美国证监会、司法部和商务部都在调查它，涉及与部分客户的关系、出口管制合规，以及首席执行官黄仁勋本人的关系和行动。同一份八-K 文件里，公司说黄仁勋复职后年薪改为一美元，首席财务官科莱特·克雷斯和总法律顾问蒂姆·泰特等四名高管各拿一千五百万美元的股权奖励。公司还披露正在复核最先进芯片在台湾的出货，发现违规会主动上报，并警告潜在罚款“可能是重大的”，但暂时无法估算金额；季报同时承认，高管关系问题构成财务报告内控的重大缺陷，虽然没有导致以前财报需要重述，投资人不能再依赖年审的结论。另外，它对 Anthropic 的投资带来一百二十七亿美元的未实现收益。这份文件解掉了短期最大的不确定性，股价当天涨百分之二点二八，但调查本身才刚开始。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html">nvidia-files-delayed-10-q</a>；Ars Technica · <a href="https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/">alice-huang-nvidia-chips</a></p>
+    <h3 class="say">博通第四财季大超预期，AI 芯片收入一年涨了百分之二百四十五</h3>
+    <p class="say">博通周三美股收盘后公布第四财季业绩，营收比去年同期的约一百八十亿美元接近翻倍，净利润几乎翻倍到一百五十七亿美元，每股收益三点二二美元，都高于市场预期。真正让市场兴奋的是 AI 部分：AI 芯片收入同比涨百分之二百四十五，达到二百二十三亿美元，超过分析师预期的二百一十三亿；公司对第一财季的营收指引是三百八十七亿美元，也高于三百七十二亿美元的共识。首席执行官陈福阳在电话会上把二零二七财年的 AI 收入预测从一千一百五十亿美元上调到一千二百五十亿美元，并宣布新增两百亿美元回购、季度股息提高约百分之十一。这个数字说明定制芯片这条路还在加速，Anthropic、OpenAI、Meta 和谷歌都在给它下单。不过博通的股价从六月高点已经跌掉三分之一以上，华尔街现在担心的是 AI 基建的钱能不能收回来，而不是增长够不够快。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html">broadcom-avgo-q4-2026</a></p>
+    <h3 class="say">三星一百四十五亿美元买下美国冷却设备商 Modexus，是它史上最大收购</h3>
+    <p class="say">三星电子周三宣布，以大约一百四十五亿美元收购美国冷却系统厂商 Modexus Solutions，这是三星历史上最大的一笔收购，超过二零一七年八十亿美元买下哈曼国际。Modexus 在北美、欧洲和亚洲有二十九个工厂，客户是主要的数据中心运营商和超大规模云厂商，周二收盘市值约一百零八亿八千万美元，消息出来后盘后涨超过百分之二十三；三星自己的股价则跌了百分之二点五。三星首席执行官卢泰文说，AI 基础设施会持续扩张，加强数据中心冷却业务是未来增长的关键。这笔交易的逻辑是把存储芯片之外的另一块 AI 基建生意抓在手里，全球数据中心热管理市场第二季度同比增长超过百分之四十。市场担心的是溢价：Modexus 收入增长很快，利润没跟上，而这笔交易要等到二零二七年年中才能完成审批。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html">samsung-modexus-ai-cooling</a></p>
+    <h3 class="say">Rivian 发布点到点自动驾驶，还把 Anthropic 的 Claude 装进车里</h3>
+    <p class="say">Rivian 周三在加州的“自动驾驶与 AI 日”上宣布，下周起向部分车主推送点到点的高级辅助驾驶，二〇二七年年中之前通过在线升级铺到 R2 和第二代 R1；这套系统能自己加速、转向、处理红绿灯和路口，按目的地导航，订阅方式是自动驾驶套餐一次性二千五百美元或者每月四十九点九九美元。公司同时确认正在和 Anthropic 合作，把 Claude 接进车载语音助手，明年上线，用户可以通过语音让它帮忙处理工作和日常事务；现场还宣布定制芯片进入量产，并和星巴克合作做车内点单。Rivian 说这套系统用的是摄像头加雷达的多传感器方案，目标是超过特斯拉只靠摄像头的全自动驾驶。消息没有托住股价，当天收盘跌百分之八点七，说明市场更在意它什么时候能真正放量交付。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html">rivian-autonomy-ai-day</a>；The Next Web · <a href="https://thenextweb.com/news/rivian-point-to-point-d2-uber-robotaxi-claude-autonomy-day">rivian-d2-claude</a></p>
+  </section>
+  <section>
+    <h2 class="say">AI 要闻之三：融资并购</h2>
+    <h3 class="say">AI 搜索公司 Exa 再融五亿美元，七个月估值翻了三倍</h3>
+    <p class="say">专门给 AI 应用做联网搜索的 Exa Labs 周三宣布完成五亿美元融资，估值七十亿美元，由 Menlo Ventures 领投，TCV、Tiger Global、Sapphire Ventures 等跟投。距离上一轮二点五亿美元只过了大约七个月，估值翻了三倍。Exa 的旗舰产品是搜索接口，AI 模型输入一句自然语言，它返回最多一百条按相关性排序的结果，和谷歌最大的区别是可以更细地定制返回内容；此外还有能并行跑大量搜索的 Exa Agent、带推理的 Exa Deep Search，以及最近用决策模型做出来的 Exa Decisions。公司说已经有一百多万开发者和八千家企业在用，新一轮的钱主要用来扩充数据集，重点是卫星图像和海洋观测数据。AI 智能体要真正干活，第一件事就是能可靠地查资料，这条赛道今年成了资本最愿意下注的基础设施之一。</p>
+    <p class="src">来源：SiliconANGLE · <a href="https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/">exa-raises-500m</a></p>
+    <h3 class="say">Xage 安全融资六千五百万美元，专门管住 AI 智能体的身份和权限</h3>
+    <p class="say">做零信任安全的 Xage Security 周三宣布完成六千五百万美元融资，由 GI Partners 领投，Piva Capital、Aramco Ventures 等老股东跟投，公司累计融资一亿五千五百万美元。它的平台用一套统一的策略，同时管用户、机器、应用和 AI 智能体的身份，权限可以细到具体动作，即使现场断网，执行也不会停。今年五月它给自己的 AI 产品加了两个组件，一个专门拦智能体的越权动作，一个做资源网关；客户里有金德摩根、Scotts Miracle-Gro 和美国空军，公司说今年年度经常性收入翻了四倍多，按未调整口径已经盈利。智能体越自主，越需要有人替它担保身份，这是安全行业今年最确定的一门生意。</p>
+    <p class="src">来源：SiliconANGLE · <a href="https://siliconangle.com/2026/12/09/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/">xage-security-65m</a></p>
+    <h3 class="say">开源网关 LiteLLM 融资二千四百七十万美元，帮企业看清 AI 花了多少钱</h3>
+    <p class="say">LiteLLM 周三宣布完成二千四百七十万美元的 A 轮融资，由凯鹏华盈领投，First Harmonic、Y Combinator 等跟投。它做的事很朴素：在所有应用和各家模型之间放一个统一网关，请求都从这里过，于是企业能看清每个应用、每个智能体、每个用户用了多少 token、花了多少钱，还能按最低成本或者最快响应自动选模型，某家服务出故障时自动切换到备份。公司在二零二三年成立，现在说财富五百强里超过一半在用它的开源版本做路由和审计，Docker 镜像下载超过五亿次，英伟达、奈飞、AT&T 和 IBM 的生产环境都在跑。创始人的说法是，AI 从实验变成账单项的速度，比管理它的工具快得多；这轮钱要用来从“看清花多少”走到“帮你少花”。</p>
+    <p class="src">来源：SiliconANGLE · <a href="https://siliconangle.com/2026/12/09/litellm-raises-24-7m-to-help-companies-control-ai-access-and-spending/">litellm-24-7m</a></p>
+  </section>
+  <section>
+    <h2 class="say">AI 要闻之四：政策监管</h2>
+    <h3 class="say">欧盟首次把云服务认定为“守门人”，亚马逊云和微软云有六个月整改</h3>
+    <p class="say">欧盟委员会周三宣布，依据数字市场法首次把云服务认定为“守门人”：亚马逊的 AWS 和微软的 Azure。这项决定来自二零二五年十一月十八日启动的两项调查，委员会今年六月已经通知两家公司初步结论，认定它们在云服务上满足守门人条件。两家公司现在有六个月时间，让相关业务符合数字市场法的义务，给用户更多选择和创新的空间。数字市场法允许两条认定路径，这次走的是定性路径，委员会考虑的是规模、用户数、网络效应、锁定效应和转换成本，以及集团的垂直整合程度。云已经是 AI 开发、部署和扩张的底座，把云纳入监管，等于把 AI 基建这一层也放进了反垄断框架里。</p>
+    <p class="src">来源：欧盟委员会 · <a href="https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en">eu-dma-aws-azure-gatekeepers</a></p>
+    <h3 class="say">芯片出口管制被写进国防授权法案，国会要抢回主导权</h3>
+    <p class="say">美国国会正在推进的年度国防授权法案里，加进了新的先进芯片出口管制条款。众议院和参议院周二晚各自公布的草案，吸收了三部法案的内容，分别针对 AI 监控、芯片安全和远程访问，目标是阻止中国等对手拿到先进芯片。乔治城大学安全与新兴技术中心的分析人士对 CNBC 说，这几部法案真正的意义在于，它们管的是过去完全交给行政部门的出口管制流程，说明国会有意在中美 AI 竞争里发挥作用。推动力很大程度上来自英伟达的丑闻：黄仁勋因为多段婚外情、其中一段的对象被指是中国间谍，一度被赶下台又重新复职，上周已经在两院作证。这些条款可能禁止顶级芯片厂商向中国销售，而这正是英伟达过去几年一直在游说的方向。当然，两院版本不同，年底还有政府关门倒计时，能不能最终落地还不确定。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html">chip-export-controls-ndaa</a></p>
+    <h3 class="say">英国竞争与市场管理局立案查 Meta，指它在 WhatsApp 上排挤对手的 AI 智能体</h3>
+    <p class="say">英国竞争与市场管理局周三宣布对 Meta 展开调查，核心问题是 Meta 是否在 WhatsApp 上给自家的 Muse 智能体开绿灯，同时限制第三方 AI 助手接入。这个时间点很微妙：Muse 两周前刚在英国上线，本周一又进了欧盟，WhatsApp 是它覆盖用户最广的入口。监管方关注的是平台既当裁判又当选手这件事：一个十亿级用户的通信工具，如果只允许自家智能体在里面做事，等于把 AI 助手的分发渠道锁死了。据 Crypto Briefing 报道，监管机构还在考虑采取临时措施，在调查期间先限制 Meta 的相关做法。这起案子会成为平台与 AI 智能体之间关系的一个重要先例。</p>
+    <p class="src">来源：The Next Web · <a href="https://thenextweb.com/news/meta-muse-ai-agent-messenger-facebook">meta-muse-whatsapp-probe</a></p>
+  </section>
+  <section>
+    <h2 class="say">AI 要闻之五：研究进展</h2>
+    <h3 class="say">英国 AI 安全研究院：中国的开源模型 Kimi K3.1 Pro 攻击水平追上了 Claude Mythos 5</h3>
+    <p class="say">英国 AI 安全研究院周二发布测试结果，说中国月之暗面的开源模型 Kimi K3.1 Pro 在模拟网络攻击里，水平和 Anthropic 的 Claude Mythos 5 相当，这是第一个达到这个攻击能力水平的开放权重模型。测试用了三个防御更强的新靶场：在带实时杀毒的小型企业网络里，Kimi 十次尝试成功三次，Mythos 5 成功两次；在更难的一关里，Kimi 十次成功一次，Mythos 5 最好的一次走到二十三步里的第二十一步。整个测试里 Kimi 没有拒绝任何一项攻击任务，研究人员既没有越狱也没有改模型，直接用官方接口。研究院说，这说明今年六月还属于前沿的能力，现在已经公开可得；开放权重模型一旦发布就没法收回，安全护栏可以被剥离。报告也列了局限，靶场没有防守方、没有触发警报的惩罚，样本也少，不能排除两者有小的差距。</p>
+    <p class="src">来源：The Next Web · <a href="https://thenextweb.com/news/kimi-k3-1-pro-aisi-claude-mythos-5-cyber-ranges">kimi-k3-1-aisi-cyber</a></p>
+    <h3 class="say">OpenAI 说内部模型靠仿真学会了改设计，推理时间越长分数越高</h3>
+    <p class="say">OpenAI 公布了一项内部实验：他们训练了一个模型，用仿真软件来改进工程设计，训练内容涵盖流体力学、结构力学和机器人学，然后拿它没见过的任务来测，包括给汽车降阻力、设计能承受不同载荷的自行车车架、以及做一个能抓取物体的机械手，每个设计都由仿真软件按任务要求打分。结果显示，给模型更多推理时间之后，它的平均分从零点二六涨到零点五二，而另一套叫 Astra 的模型在同一批任务上一直停在零点二一到零点二五之间。OpenAI 的说法是，这解锁了下一代模型的“前沿能力”。不过报道也指出，公司没有说明 Astra 有没有在类似任务上训练过，所以这个优势里有多少来自专门训练，目前还看不清楚。这类实验的价值在于，它把“模型能不能改进真实世界的设计”变成了可以打分的题目。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/">openai-internal-model-simulation-design</a></p>
+  </section>
+  <section>
+    <h2 class="say">美股 AI 与科技板块</h2>
+    <p class="say">先说说昨天美股为什么这样走。周三的走势基本是被美联储定的调：议息会议加息二十五个基点，把联邦基金利率提到百分之四到百分之四点二五，这一步市场早就消化了，真正出乎意料的是点阵图，它显示二零二七年还要再加两次，甚至可能第三次，而九月的预测还是维持不变。指数盘中一度走低，收盘又拉了回来，纳斯达克综合指数涨百分之零点一六，标普五百基本持平，道琼斯微跌。撑住指数的是芯片股，美光因为回购限制到期大涨百分之十一，科技板块整体涨百分之一点四七；拖后腿的是微软和 Salesforce，微软跌百分之三点九八，原因是欧盟把 Azure 认定为云服务的守门人，Salesforce 跌百分之四点七。十年期美债收益率守在百分之五左右，黄金涨百分之一点七四。市场现在的担心很直接：利率更高、更久，会压低那些靠未来盈利支撑的高估值，而 AI 基建恰恰是这类估值最集中的地方。</p>
+    <p class="src">来源：The Motley Fool · <a href="https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/">stock-market-today-dec-9</a>；CNBC · <a href="https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html">fed-rate-decision-takeaways</a>；行情：Yahoo Finance</p>
+    <p class="say">再看指数。周三也就是十二月九日，纳斯达克综合指数收在 24,063.38 点，上涨百分之零点一六；标普五百指数收在 7,258.07 点，基本持平。指数本身没有延长交易，所以只有收盘点位。下面每家公司都写周三收盘价，再加上今天清晨七点前后的盘后最后成交价，成交时间是新加坡时间，你可以对着看隔夜有没有变化。</p>
+    <p class="src">来源：The Motley Fool · <a href="https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/">stock-market-today-dec-9</a>；行情：Yahoo Finance</p>
+    <div class="tablewrap"><table><thead><tr><th>名称（代码）</th><th>12月9日收盘（美元/点）</th><th>涨跌幅</th><th>最新成交价</th><th>较收盘</th><th>成交时间（新加坡时间）</th></tr></thead><tbody><tr><td>纳斯达克综合指数</td><td>24,063.38</td><td class="up">+0.16%</td><td>无延长交易</td><td>—</td><td>—</td></tr><tr><td>标普 500 指数</td><td>7,258.07</td><td class="up">+0.01%</td><td>无延长交易</td><td>—</td><td>—</td></tr><tr><td>英伟达（NVDA）</td><td>132.82</td><td class="up">+2.28%</td><td>136.41</td><td><span class="up">+2.70%</span></td><td>12/10 07:01（盘后）</td></tr><tr><td>微软（MSFT）</td><td>457.89</td><td class="down">-3.98%</td><td>458.92</td><td><span class="up">+0.22%</span></td><td>12/10 07:01（盘后）</td></tr><tr><td>苹果（AAPL）</td><td>352.27</td><td class="down">-0.50%</td><td>350.38</td><td><span class="down">-0.54%</span></td><td>12/10 07:00（盘后）</td></tr><tr><td>谷歌（GOOGL）</td><td>282.54</td><td class="down">-0.71%</td><td>284.34</td><td><span class="up">+0.64%</span></td><td>12/10 07:01（盘后）</td></tr><tr><td>Meta（META）</td><td>651.17</td><td class="down">-1.43%</td><td>651.76</td><td><span class="up">+0.09%</span></td><td>12/10 07:01（盘后）</td></tr><tr><td>亚马逊（AMZN）</td><td>257.55</td><td class="down">-0.72%</td><td>257.90</td><td><span class="up">+0.14%</span></td><td>12/10 07:00（盘后）</td></tr><tr><td>特斯拉（TSLA）</td><td>349.02</td><td class="down">-4.30%</td><td>353.50</td><td><span class="up">+1.28%</span></td><td>12/10 07:01（盘后）</td></tr><tr><td>博通（AVGO）</td><td>316.37</td><td class="up">+1.39%</td><td>330.32</td><td><span class="up">+4.41%</span></td><td>12/10 07:01（盘后）</td></tr><tr><td>AMD（AMD）</td><td>437.85</td><td class="up">+4.51%</td><td>444.70</td><td><span class="up">+1.56%</span></td><td>12/10 07:01（盘后）</td></tr><tr><td>台积电（TSM）</td><td>341.43</td><td class="up">+1.12%</td><td>347.70</td><td><span class="up">+1.84%</span></td><td>12/10 07:01（盘后）</td></tr><tr><td>甲骨文（ORCL）</td><td>99.35</td><td class="up">+2.23%</td><td>100.89</td><td><span class="up">+1.55%</span></td><td>12/10 07:01（盘后）</td></tr><tr><td>Salesforce（CRM）</td><td>174.77</td><td class="down">-4.70%</td><td>174.50</td><td><span class="down">-0.15%</span></td><td>12/10 06:59（盘后）</td></tr><tr><td>Palantir（PLTR）</td><td>188.41</td><td class="up">+2.16%</td><td>189.15</td><td><span class="up">+0.39%</span></td><td>12/10 07:01（盘后）</td></tr><tr><td>英特尔（INTC）</td><td>57.55</td><td class="up">+3.97%</td><td>57.92</td><td><span class="up">+0.64%</span></td><td>12/10 07:01（盘后）</td></tr><tr><td>Anthropic（ANT）</td><td>118.47</td><td class="up">+1.43%</td><td>120.46</td><td><span class="up">+1.68%</span></td><td>12/10 07:01（盘后）</td></tr><tr><td>SpaceX（SPCX）</td><td>137.98</td><td class="up">+2.11%</td><td>139.20</td><td><span class="up">+0.88%</span></td><td>12/10 07:01（盘后）</td></tr></tbody></table></div>
+    <h3 class="say">英伟达</h3>
+    <p class="say">英伟达周三收在 132.82 美元，上涨百分之二点二八；到今天清晨七点为止，盘后最后一笔成交是 136.41 美元，比收盘再涨百分之二点七。英伟达赶在最后期限前交出推迟的十-Q 季报，文件里承认美国证监会、司法部和商务部都在调查它，涉及与部分客户的关系、出口管制合规，以及黄仁勋本人的行为和关系；同时披露正在复核最先进芯片在台湾的出货，发现违规会主动上报，潜在罚款“可能是重大的”。同一份八-K 文件里，公司把黄仁勋复职后的年薪改为一美元，克雷斯和泰特等四名高管各拿一千五百万美元股权，并把高管关系问题认定为财务报告内控的重大缺陷。市场把“终于交了”读成利好，盘后股价继续走高；不过三家机构同时在查、标普全球的负面观察还在，风险并没有解除。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html">nvidia-files-delayed-10-q</a>；CNBC · <a href="https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html">nvidia-governance-controls</a></p>
+    <h3 class="say">微软</h3>
+    <p class="say">微软周三收在 457.89 美元，下跌百分之三点九八；到今天清晨七点为止，盘后最后一笔成交是 458.92 美元，比收盘再涨百分之零点二二。微软是七巨头里跌幅最大的一只，直接原因是欧盟委员会依据数字市场法，首次把云服务认定为守门人，Azure 在列，公司有六个月时间整改。这件事的影响不只是一次罚款：被列为守门人之后，云服务在互操作性、数据迁移、不得自我优待这些方面都要接受事前监管，而云正是微软把 AI 卖给企业的通道。产品层面，微软本周正式把重建过的 Windows 搜索推给所有人，改用原生界面、砍掉网页结果和推荐位的干扰，并暂停了给 Copilot 单独占一个搜索入口的计划。</p>
+    <p class="src">来源：欧盟委员会 · <a href="https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en">eu-dma-azure-gatekeeper</a>；Ars Technica · <a href="https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/">windows-search-rebuilt</a></p>
+    <h3 class="say">苹果</h3>
+    <p class="say">苹果周三收在 352.27 美元，下跌百分之零点五；到今天清晨七点为止，盘后最后一笔成交是 350.38 美元，比收盘再跌百分之零点五四。彭博社报道，苹果的律师当天在卢森堡的欧盟常设法院出庭，为二零二四年被罚的十八亿四千万欧元、约二十亿美元的反垄断罚单抗辩；欧盟认为苹果不公平地阻止音乐流媒体应用告诉 iPhone 用户应用商店之外还有更便宜的订阅，苹果则说没有任何可信证据显示流媒体应用或消费者受到损害，并称这笔罚款“前所未有”。判决时间还没定，如果败诉还可以上诉到欧盟法院。这笔罚款本身对财报影响不大，但它决定苹果在欧盟怎么处理应用商店和外部支付，这条规则会连带影响它的服务收入。</p>
+    <p class="src">来源：Yahoo Finance / GuruFocus · <a href="https://finance.yahoo.com/markets/stocks/articles/2-billion-reason-why-apple-204155747.html">apple-eu-2b-fine</a></p>
+    <h3 class="say">谷歌</h3>
+    <p class="say">谷歌周三收在 282.54 美元，下跌百分之零点七一；到今天清晨七点为止，盘后最后一笔成交是 284.34 美元，比收盘再涨百分之零点六四。公司当天开始在全球推出 Gemini 企业智能体，同时发布能当“AI 同事”用的 Minis，智能体嵌在 Gmail、Docs 里，还能连到微软 365、Slack 和 Salesforce；每个团队版 Mini 有自己的公司邮箱、日历和云盘账号，定价按订阅或按用量算。谷歌强调这套系统默认会自动挑选模型，管理员也可以放开 Anthropic 的 Claude，OpenAI 的模型下周一进入试用。另外，谷歌和麻省理工学院达成协议，将在该校新建的量子系统实验室里建第一台本地部署的量子计算机，明年开始安装，二零二八年上线，规模一百多个量子比特，这是谷歌第一次把量子机器卖到实验室外面。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html">google-gemini-minis</a>；Ars Technica · <a href="https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/">google-quantum-mit-2028</a></p>
+    <h3 class="say">Meta</h3>
+    <p class="say">Meta 周三收在 651.17 美元，下跌百分之一点四三；到今天清晨七点为止，盘后最后一笔成交是 651.76 美元，比收盘再涨百分之零点零九。产品上它把个人智能体 Muse 放进了 Messenger 和 Facebook，加上此前已有的独立应用、网页版、WhatsApp 和 Instagram 私信，Meta 的主力应用全部有了同一个智能体入口；Muse 可以上网、调用邮箱和日历，用户关掉应用后任务继续跑。监管随即跟上：英国竞争与市场管理局周三立案，调查 Meta 是否在 WhatsApp 上给自家 Muse 开绿灯、同时限制第三方 AI 助手接入，据 Crypto Briefing 报道，监管方还在考虑调查期间先采取临时措施。这条线是 Meta 今年最看重的增长故事，也是最容易撞上反垄断的地方。</p>
+    <p class="src">来源：The Next Web · <a href="https://thenextweb.com/news/meta-muse-ai-agent-messenger-facebook">meta-muse-messenger</a>；The Next Web · <a href="https://thenextweb.com/news/meta-muse-ai-agent-messenger-facebook">meta-whatsapp-cma</a></p>
+    <h3 class="say">亚马逊</h3>
+    <p class="say">亚马逊周三收在 257.55 美元，下跌百分之零点七二；到今天清晨七点为止，盘后最后一笔成交是 257.9 美元，比收盘再涨百分之零点一四。欧盟委员会把 AWS 和 Azure 一起认定为云服务的守门人，亚马逊因此有六个月时间让 AWS 符合数字市场法的义务，涉及数据迁移、互操作性和不得自我优待等要求；和微软不同的是，亚马逊的核心业务本来就建立在云上，这项认定对它的定价和打包方式约束更直接。公司层面过去二十四小时没有新的大公告，市场关注的是它此前在得州奥斯汀试跑的四条腿送货机器人，以及广告和云两块业务的利润率能否顶住更高的资金成本。</p>
+    <p class="src">来源：欧盟委员会 · <a href="https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en">eu-dma-aws-gatekeeper</a></p>
+    <h3 class="say">特斯拉</h3>
+    <p class="say">特斯拉周三收在 349.02 美元，下跌百分之四点三；到今天清晨七点为止，盘后最后一笔成交是 353.5 美元，比收盘再涨百分之一点二八。周三的两条主线，一条是合并告吹之后怎么定价，另一条是自动驾驶的监管进展。十二月七日的文件确认，特斯拉和 SpaceX 的两个特别委员会在估值等条款上谈不拢，合并谈判终止，特斯拉这边的委员会已经解散、顾问也已解约；Wedbush 的丹·艾夫斯认为谈不拢的核心只是价格，仍相信两家最终会走到一起，而法国巴黎银行旗下 Exane 直接把评级下调到卖出。周二收盘后，最多七点九八亿股 SpaceX 的解禁生效，特斯拉自己持有的约二十九亿美元 SpaceX 股份也在本月解除出售限制，意味着那点股权既撑不起估值，也不再是不可动用的资产。监管方面，德国方面表示未来几天有很好的机会让欧盟批准特斯拉的辅助驾驶，时间点比马斯克原本预期的明年第一季度还早。这几件事放在一起，等于把特斯拉的估值重新压回到汽车、储能和自动驾驶这三件事本身。</p>
+    <p class="src">来源：Yahoo Finance / GuruFocus · <a href="https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-fall-1-28-181208745.html">tesla-spacex-merger-ended</a>；Stocktwits · <a href="https://stocktwits.com/news-articles/markets/equity/germany-sees-good-chance-of-eu-greenlight-on-tesla-assisted-driving-in-few-days-ahead-of-musks-timeline-before-q1-2027/cN5kckfR9wU">tesla-germany-eu-fsd</a></p>
+    <h3 class="say">博通</h3>
+    <p class="say">博通周三收在 316.37 美元，上涨百分之一点三九；到今天清晨七点为止，盘后最后一笔成交是 330.32 美元，比收盘再涨百分之四点四一。财报公布后，盘后股价一度涨超过百分之四。第四财季营收比去年同期的约一百八十亿美元接近翻倍，净利润几乎翻倍到一百五十七亿美元，每股收益三点二二美元；AI 芯片收入同比涨百分之二百四十五到二百二十三亿美元，超过预期的二百一十三亿。第一财季营收指引三百八十七亿美元，高于三百七十二亿美元的共识；陈福阳把二零二七财年的 AI 收入预测从一千一百五十亿美元上调到一千二百五十亿，并宣布新增两百亿美元回购、股息提高约百分之十一。这是本轮 AI 财报里少见的“增长还在加速”的样本，接下来市场要看的是这些订单背后的融资能不能跟上。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html">broadcom-q4-2026</a></p>
+    <h3 class="say">AMD</h3>
+    <p class="say">AMD 周三收在 437.85 美元，上涨百分之四点五一；到今天清晨七点为止，盘后最后一笔成交是 444.7 美元，比收盘再涨百分之一点五六。公司在周二收盘后公布了一轮高管调整：首席技术官马克·帕珀马斯特兼任总裁，负责长期技术方向、路线图协调和关键客户与政策关系；数据中心解决方案集团交给丹·麦克纳马拉，扩大后的 AI 集团由瓦姆西·博帕纳负责，覆盖 GPU 业务、芯片设计和系统工程，李飞飞出任首席科学家。福雷斯特·诺罗德明年一月把数据中心集团的运营权交出去，二零二七年九月退休，GPU 工程负责人王启尚明年三月退休。这次调整没有改财务指引，但把 Instinct GPU 这条线归到了一个人名下，季度业绩里 Helios 机架的交付进度会更好追踪。据 MarketBeat 报道，公司还预计二零二七年营收增长约八成，同时提醒芯片供应偏紧。</p>
+    <p class="src">来源：Yahoo Finance / GuruFocus · <a href="https://finance.yahoo.com/markets/stocks/articles/amd-stocks-rise-1-55-192027263.html">amd-papermaster-reorg</a>；MarketBeat via Yahoo Finance · <a href="https://www.marketbeat.com/instant-alerts/event-advanced-micro-devices-sees-80-revenue-growth-in-2027-despite-tight-chip-supplies-2026-12-09/">amd-2027-80pct</a></p>
+    <h3 class="say">台积电</h3>
+    <p class="say">台积电周三收在 341.43 美元，上涨百分之一点一二；到今天清晨七点为止，盘后最后一笔成交是 347.7 美元，比收盘再涨百分之一点八四。公司十二月四日在凤凰城为第五座先进制程晶圆厂举行动土仪式，同时为扩建后的南园区揭牌，董事长兼总裁魏哲家在活动上说，这一轮扩张让台积电在美国的投资总额达到两千六百五十亿美元；据 Cleanroom Technology 报道，第五座厂动土之后，台积电在亚利桑那的布局从最初一座一百二十亿美元的厂，扩到现在的规模。据 BigGo Finance 报道，花旗在动土之后把台积电的目标价上调到新台币四千元，维持约七成七的上涨空间。台积电的问题不在需求，而在海外扩产的成本和产能爬坡的速度。</p>
+    <p class="src">来源：TSMC · <a href="https://pr.tsmc.com/english/news/3358">tsmc-us-expansion-fab5</a></p>
+    <h3 class="say">甲骨文</h3>
+    <p class="say">甲骨文周三收在 99.35 美元，上涨百分之二点二三；到今天清晨七点为止，盘后最后一笔成交是 100.89 美元，比收盘再涨百分之一点五五。Truist 证券当天开始覆盖甲骨文，给出买入评级和一百五十美元目标价，理由是按兆瓦算账：公司到二零二八财年末承诺了大约六千兆瓦的新增产能，需要每季上线约八百八十兆瓦，接近二零二七财年第一季交付的八百五十兆瓦；软件业务每年能产生一百五十亿美元以上的自由现金流，是估值的地板。反面观点也很清楚，RBC 十二月八日刚把目标价从一百六十五美元下调到一百，认为股价已经反映了风险。公司下周十二月十四日盘后公布第二财季业绩，期权市场给这次财报定价的波动幅度是百分之十五，是二零一一年以来最大的一次。</p>
+    <p class="src">来源：Yahoo Finance / GuruFocus · <a href="https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-rise-1-4-174742037.html">oracle-truist-buy-150</a>；Yahoo Finance / GuruFocus · <a href="https://finance.yahoo.com/markets/options/articles/dear-investors-oracle-stock-could-204147644.html">oracle-15pct-implied-move</a></p>
+    <h3 class="say">Salesforce</h3>
+    <p class="say">Salesforce 周三收在 174.77 美元，下跌百分之四点七；到今天清晨七点为止，盘后最后一笔成交是 174.5 美元，比收盘再跌百分之零点一五。这是标普五百里跌幅靠前的成分股之一，产品和合作层面其实有消息：它和谷歌云发布 Geminiforce 合作，把 Gemini 智能体接进 Salesforce、Slack 和 Tableau，员工可以在谷歌工作区里直接用实时客户数据触发销售和流程动作，毕马威是首批合作伙伴；公司同时还在推进对 Braze 的收购要约。下跌更多是估值和资金面的问题：利率更高更久，按未来现金流定价的软件股承压，而 Salesforce 的按席位收费模式会不会被自家智能体侵蚀，仍然没有答案。</p>
+    <p class="src">来源：Yahoo Finance / Simply Wall St · <a href="https://finance.yahoo.com/technology/ai/articles/salesforce-crm-unveiled-geminiforce-ai-221249261.html">salesforce-geminiforce</a></p>
+    <h3 class="say">Palantir</h3>
+    <p class="say">Palantir 周三收在 188.41 美元，上涨百分之二点一六；到今天清晨七点为止，盘后最后一笔成交是 189.15 美元，比收盘再涨百分之零点三九。Palantir 周三跑赢大盘。过去二十四小时没有公司公告，市场关注的是它即将公布的财报：扎克斯的共识预期是每股收益零点五二美元、同比增长约一倍，营收二十六亿七千万美元、同比增长近九成，全年每股收益一点七美元、营收八十四亿九千万美元。方舟投资的基金本周继续减持科技股，Palantir 也在卖出名单里。它的估值一直是分歧的核心，多头看的是政府和商业两条线的订单增速，空头看的是两百倍上下的市盈率。</p>
+    <p class="src">来源：Yahoo Finance / Zacks · <a href="https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-inc-pltr-beats-214503892.html">palantir-zacks-preview</a></p>
+    <h3 class="say">英特尔</h3>
+    <p class="say">英特尔周三收在 57.55 美元，上涨百分之三点九七；到今天清晨七点为止，盘后最后一笔成交是 57.92 美元，比收盘再涨百分之零点六四。英特尔是这轮芯片反弹里表现最好的之一。据 MarketBeat 报道，公司在最新业务说明里表示 AI 带来的服务器 CPU 需求在快速上升，但供应约束可能拖累二零二七年的增长，这个组合对英特尔是少见的利好：需求端有 AI 撑着，问题回到它能不能把产能和良率提上来。今年英特尔已经涨了不少，市场给它的估值仍然建立在代工业务能不能拿到外部大客户上，而不是眼前的 CPU 订单。</p>
+    <p class="src">来源：MarketBeat via Yahoo Finance · <a href="https://www.marketbeat.com/instant-alerts/event-intel-sees-ai-cpu-demand-surge-but-supply-constraints-threaten-2027-growth-2026-12-09/">intel-ai-cpu-demand-2027</a></p>
+    <h3 class="say">Anthropic</h3>
+    <p class="say">Anthropic 周三收在 118.47 美元，上涨百分之一点四三；到今天清晨七点为止，盘后最后一笔成交是 120.46 美元，比收盘再涨百分之一点六八。研究层面，公司的对齐科学团队发布分析，认为预训练数据本身就会让模型产生一定程度的失准，也就是说光靠后训练的对齐手段压不住这类倾向，这为“数据筛选也是安全手段”提供了依据。业务层面据 FedScoop 报道，美国商品期货交易委员会表示打算不经公开竞标直接采购 Anthropic 的服务，这类单一来源采购在联邦机构里通常意味着供应商已经进了特定授权名单。另外 Evercore 当天开始覆盖 Anthropic，给出跑赢大盘的评级。它十二月二十一日进入纳斯达克一百指数，被动资金还会再来一波。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/anthropic-says-pretraining-data-contributes-to-misalignment-in-claude-models/">anthropic-pretraining-misalignment</a>；FedScoop · <a href="https://fedscoop.com/cftc-anthropic-services-no-bid/">cftc-anthropic-no-bid</a></p>
+    <h3 class="say">SpaceX</h3>
+    <p class="say">SpaceX 周三收在 137.98 美元，上涨百分之二点一一；到今天清晨七点为止，盘后最后一笔成交是 139.2 美元，比收盘再涨百分之零点八八。解禁落地之后，多空双方都在出报告：法国巴黎银行旗下 Exane 当天开始覆盖，给出跑输大盘评级和一百美元目标价，理由是星舰发射节奏、星链用户增长、二零二七年新增十吉瓦算力和轨道数据中心这四件事的兑现速度可能慢于市场共识；同一天富国银行重申增持，理由是首席财务官约翰森再次确认十吉瓦的建设计划，并说算力的现货租金仍在每吉瓦五百亿美元以上。供给确实变多了：十二月八日收盘后最多七点九八亿股可以卖出，比 IPO 发行的六点三八九亿股还多约四分之一，按周三收盘价算约一千一百亿美元。公司层面的进展是肯尼迪航天中心负责人说，星舰硬件这个周末到货，最快明年一月底可以发射；另一边特朗普政府暂停了加州海岸委员会的联邦拨款，并指该机构对 SpaceX 有偏见。</p>
+    <p class="src">来源：Yahoo Finance / GuruFocus · <a href="https://finance.yahoo.com/markets/stocks/articles/spacex-stocks-move-lower-0-190039497.html">spacex-bnp-underperform</a>；Yahoo Finance / Benzinga · <a href="https://finance.yahoo.com/markets/stocks/articles/105-billion-spacex-shares-near-203009629.html">spacex-105b-unlock</a></p>
+  </section>
+  <section>
+    <h2 class="say">本周要关注</h2>
+    <p class="say">今晚要盯的是美国十一月消费者物价指数，这份数据会直接检验美联储的鹰派判断：如果通胀比预期更热，二零二七年再两次加息的预期就会更牢，高估值的科技股压力会更大；如果通胀降温，这轮抛售可能会缓一缓。今天黄仁勋要到众议院情报委员会做闭门作证，是机密级别的，主题还是英伟达芯片流向中国的问题。全周最大的单个事件是十二月十四日甲骨文公布第二财季业绩，期权市场给它的定价是百分之十五的波动，是二零一一年以来最大的一次，同一天 OpenAI 的模型也会进入谷歌 Gemini 企业智能体的试用。另外十二月十七日商务部长卢特尼克要到参议院银行委员会作证，十二月二十一日 Anthropic 加入纳斯达克一百指数。SpaceX 这次解禁的七点九八亿股会在未来几周陆续消化，短期继续压制股价的可能性不小。以上内容仅供参考，不构成投资建议。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html">cpi-november-2026-preview</a>；CNBC · <a href="https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html">crawford-huang-hearing</a>；Yahoo Finance / GuruFocus · <a href="https://finance.yahoo.com/markets/options/articles/dear-investors-oracle-stock-could-204147644.html">oracle-implied-move</a></p>
+  </section>
+  </article>
+
+  <footer>
+    资料来源：CNBC、The Motley Fool、The Verge、Ars Technica、The Decoder、The Hacker News、SiliconANGLE、The Next Web、Yahoo Finance、GuruFocus、MarketBeat、FedScoop、欧盟委员会、TSMC 等公开报道；行情来自 Yahoo Finance。Reuters、TechCrunch、Axios 无法直接访问，仅见于这些来源的消息未收录或按转述谨慎表述。资料整理于 2026年12月10日清晨（新加坡时间）。
+  </footer>
+</main>
+<script id="player-js">
+(function () {
+  var audio = document.getElementById('audio');
+  var speed = document.getElementById('speed');
+  var btns = document.querySelectorAll('#player .voice button');
+  var src = { female: '/audio/2026-12-10-female.mp3', male: '/audio/2026-12-10-male.mp3' };
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b.getAttribute('aria-pressed') === 'true') return;
+      var wasPlaying = !audio.paused;
+      btns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      audio.src = src[b.dataset.voice];
+      audio.playbackRate = parseFloat(speed.value);
+      if (wasPlaying) audio.play();
+    });
+  });
+  speed.addEventListener('change', function () { audio.playbackRate = parseFloat(speed.value); });
+  audio.addEventListener('play', function () { audio.playbackRate = parseFloat(speed.value); });
+})();
+</script>
+</body>
+</html>

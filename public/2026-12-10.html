@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI 与美股晨报</title>
+<style>
+  :root { --fg:#1f2328; --muted:#6b7280; --accent:#2563eb; --bg:#f7f7f5; --card:#ffffff; --line:#e5e7eb; --side:260px; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif; }
+  .layout { display:flex; height:100vh; height:100dvh; }
+  aside { width:var(--side); flex:0 0 var(--side); border-right:1px solid var(--line); background:var(--card);
+    display:flex; flex-direction:column; }
+  aside .brand { padding:18px 18px 10px; font-weight:600; font-size:17px; }
+  aside .brand small { display:block; font-weight:400; color:var(--muted); font-size:12px; margin-top:4px; }
+  aside nav { overflow-y:auto; flex:1; padding:4px 10px 18px; }
+  aside a { display:block; padding:9px 12px; margin:2px 0; border-radius:10px; color:var(--fg); text-decoration:none; font-size:15px; }
+  aside a small { color:var(--muted); margin-left:6px; font-size:12px; }
+  aside a:hover { background:#f1f3f5; }
+  aside a[aria-current="page"] { background:var(--accent); color:#fff; }
+  aside a[aria-current="page"] small { color:#dbe6ff; }
+  aside .month { color:var(--muted); font-size:12px; padding:12px 12px 4px; }
+  main { flex:1; min-width:0; display:flex; flex-direction:column; }
+  .topbar { display:none; }
+  iframe { flex:1; width:100%; border:0; background:var(--bg); }
+  .empty { padding:40px; color:var(--muted); }
+  .backdrop { display:none; }
+  @media (max-width: 820px) {
+    aside { position:fixed; z-index:20; top:0; bottom:0; left:0; transform:translateX(-105%); transition:transform .2s ease;
+      box-shadow:0 0 24px rgba(0,0,0,.15); width:min(80vw, 300px); }
+    body.menu-open aside { transform:none; }
+    body.menu-open .backdrop { display:block; position:fixed; inset:0; z-index:10; background:rgba(0,0,0,.25); }
+    .topbar { display:flex; align-items:center; gap:10px; padding:10px 14px; background:var(--card); border-bottom:1px solid var(--line); }
+    .topbar button { font-size:15px; padding:7px 12px; border-radius:10px; border:1px solid #d1d5db; background:var(--card); color:var(--fg); }
+    .topbar span { font-size:15px; color:var(--muted); }
+  }
+</style>
+</head>
+<body>
+<div class="layout">
+  <aside id="side" aria-label="历史晨报">
+    <div class="brand">AI 与美股晨报<small>最近 90 天 · 点日期查看/收听</small></div>
+    <nav id="list"></nav>
+  </aside>
+  <div class="backdrop" id="backdrop"></div>
+  <main>
+    <div class="topbar"><button type="button" id="menu" aria-controls="side" aria-expanded="false">☰ 历史晨报</button><span id="cur"></span></div>
+    <iframe id="view" title="晨报正文"></iframe>
+  </main>
+</div>
+<script>
+var ISSUES = [{"date": "2026-12-10", "title": "AI 与美股晨报 · 2026年12月10日 周四"}, {"date": "2026-12-09", "title": "AI 与美股晨报 · 2026年12月9日 周三"}, {"date": "2026-12-08", "title": "AI 与美股晨报 · 2026年12月8日 周二"}, {"date": "2026-12-07", "title": "AI 与美股晨报 · 2026年12月7日 周一"}, {"date": "2026-12-06", "title": "AI 与美股晨报 · 2026年12月6日 周日"}, {"date": "2026-12-05", "title": "AI 与美股晨报 · 2026年12月5日 周六"}, {"date": "2026-12-04", "title": "AI 与美股晨报 · 2026年12月4日 周五"}];
+var PRESELECT = "2026-12-10";
+(function () {
+  var WD = '日一二三四五六';
+  var list = document.getElementById('list'), view = document.getElementById('view');
+  var cur = document.getElementById('cur'), menu = document.getElementById('menu');
+  function label(d) { var p = d.split('-'); var dt = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2]));
+    return { day: (+p[1]) + '月' + (+p[2]) + '日', wd: '周' + WD[dt.getUTCDay()], month: p[0] + '年' + (+p[1]) + '月' }; }
+  var lastMonth = '';
+  ISSUES.forEach(function (it) {
+    var l = label(it.date);
+    if (l.month !== lastMonth) { var m = document.createElement('div'); m.className = 'month'; m.textContent = l.month; list.appendChild(m); lastMonth = l.month; }
+    var a = document.createElement('a'); a.href = '/' + it.date; a.dataset.date = it.date; a.title = it.title || '';
+    a.innerHTML = l.day + '<small>' + l.wd + '</small>';
+    a.addEventListener('click', function (e) { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); show(it.date, true); });
+    list.appendChild(a);
+  });
+  function valid(d) { return ISSUES.some(function (it) { return it.date === d; }); }
+  function pick() {
+    var q = new URLSearchParams(location.search).get('d'); if (q && valid(q)) return q;
+    var h = location.hash.replace('#', ''); if (h && valid(h)) return h;
+    var p = location.pathname.replace(/^\/|\.html$/g, ''); if (valid(p)) return p;
+    if (PRESELECT && valid(PRESELECT)) return PRESELECT;
+    return ISSUES.length ? ISSUES[0].date : null;
+  }
+  function show(d, push) {
+    if (!d) { view.replaceWith(Object.assign(document.createElement('div'), { className: 'empty', textContent: '暂无晨报' })); return; }
+    view.src = '/issues/' + d;
+    var l = label(d); cur.textContent = l.day + ' ' + l.wd; document.title = 'AI 与美股晨报 · ' + l.day + ' ' + l.wd;
+    list.querySelectorAll('a').forEach(function (a) { if (a.dataset.date === d) { a.setAttribute('aria-current', 'page'); } else { a.removeAttribute('aria-current'); } });
+    if (push) history.pushState({ d: d }, '', d === ISSUES[0].date ? '/' : '/' + d);
+    document.body.classList.remove('menu-open'); menu.setAttribute('aria-expanded', 'false');
+  }
+  window.addEventListener('popstate', function () { show(pick(), false); });
+  menu.addEventListener('click', function () { var o = document.body.classList.toggle('menu-open'); menu.setAttribute('aria-expanded', o ? 'true' : 'false'); });
+  document.getElementById('backdrop').addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+  show(pick(), false);
+})();
+</script>
+</body>
+</html>
