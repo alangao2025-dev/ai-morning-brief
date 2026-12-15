@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<base target="_blank">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 与美股晨报 · 2026年12月15日 周二</title>
+<style>
+  :root { --fg:#1f2328; --muted:#6b7280; --accent:#2563eb; --bg:#f7f7f5; --card:#ffffff; --up:#15803d; --down:#b91c1c; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif; line-height:1.85; font-size:17px; }
+  main { max-width:760px; margin:0 auto; padding:20px 18px 60px; }
+  header h1 { font-size:24px; margin:8px 0 4px; }
+  header .meta { color:var(--muted); font-size:14px; }
+  section { background:var(--card); border-radius:14px; padding:16px 18px; margin:16px 0; box-shadow:0 1px 2px rgba(0,0,0,.05); }
+  h2 { font-size:20px; margin:4px 0 10px; }
+  h3 { font-size:17px; margin:18px 0 4px; }
+  p { margin:6px 0; }
+  .src { font-size:13px; color:var(--muted); margin-top:2px; }
+  .src a { color:var(--accent); text-decoration:none; word-break:break-all; }
+  .tag { display:inline-block; font-size:12px; color:var(--accent); border:1px solid #c7d7fe; border-radius:999px; padding:0 8px; margin-bottom:4px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; margin:8px 0 4px; }
+  th, td { padding:6px 6px; border-bottom:1px solid #eef0f2; text-align:right; white-space:nowrap; }
+  th:first-child, td:first-child { text-align:left; white-space:normal; }
+  .up { color:var(--up); } .down { color:var(--down); }
+  .tablewrap { overflow-x:auto; }
+  footer { color:var(--muted); font-size:13px; margin-top:24px; }
+  .player { position:sticky; top:0; z-index:5; background:var(--bg); padding:12px 0; border-bottom:1px solid #e5e7eb; margin-bottom:8px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  .player .voice { display:inline-flex; border:1px solid #d1d5db; border-radius:10px; overflow:hidden; }
+  .player .voice button { padding:8px 16px; font-size:15px; border:0; background:var(--card); color:var(--fg); cursor:pointer; }
+  .player .voice button[aria-pressed="true"] { background:var(--accent); color:#fff; }
+  .player label { font-size:14px; color:var(--muted); display:inline-flex; align-items:center; gap:6px; }
+  .player select { font-size:15px; padding:6px 8px; border-radius:8px; border:1px solid #d1d5db; background:var(--card); }
+  .player audio { width:100%; height:44px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>AI 与美股晨报 · 2026年12月15日 周二</h1>
+    <div class="meta">本期于下午补发（12月15日 16:00 生成，新加坡时间）· 新闻截至 12月15日 15:00（新加坡时间）· 美股为 12月14日（周一，美东时间）收盘，最新成交价为周一盘后（截至新加坡时间 12月15日 08:59）</div>
+  </header>
+
+  <div class="player" id="player">
+    <div class="voice" role="group" aria-label="选择声音">
+      <button type="button" data-voice="female" aria-pressed="true">女声</button>
+      <button type="button" data-voice="male" aria-pressed="false">男声</button>
+    </div>
+    <label>倍速
+      <select id="speed">
+        <option value="0.8">0.8x</option>
+        <option value="1">1x</option>
+        <option value="1.25" selected>1.25x</option>
+        <option value="1.5">1.5x</option>
+      </select>
+    </label>
+    <audio id="audio" controls preload="none" src="/audio/2026-12-15-female.mp3">你的浏览器不支持音频播放。</audio>
+  </div>
+
+  <article id="briefing">
+  <section>
+    <p class="say">大家好，今天是十二月十五日，星期二。这期晨报是下午补发的，新闻截至新加坡时间今天下午三点，美股行情是十二月十四日、也就是周一收盘，另外附上盘后的最新成交价。先说三件最重要的事。第一，OpenAI 发布 Skydive，让 ChatGPT 通过实时视频看你的屏幕、直接替你操作电脑，官方说比上一代电脑操作快十倍以上；同一天谷歌把 Gemini 改成会自己找事做的智能体，DeepSeek 也更新了开源模型。第二，英伟达通知中国客户，暂停四款符合美国出口管制的 AI 芯片出货；同时《金融时报》披露它给亚马逊三百六十四天账期、给 Meta 九十天，市场担心这是需求见顶的信号，英伟达周一股价跌百分之三点零七，收在二零二五年五月以来的最低点。第三，甲骨文在盘后交出财报，云收入同比涨八成、下个季度指引高于预期，但剩余履约义务环比下降、单季自由现金流是负两百四十四亿美元，AI 基建靠烧钱换增长这笔账还没算平。下面是十五条 AI 要闻，以及美股 AI 与科技板块的情况。</p>
+  </section>
+  <section>
+    <h2 class="say">AI 要闻之一：大模型与产品发布</h2>
+    <h3 class="say">OpenAI 发布 Skydive，ChatGPT 可以看着屏幕直接替你操作电脑</h3>
+    <p class="say">OpenAI 周一发布 Skydive，一个让 ChatGPT 用语音或文字指令直接操作电脑的界面：它能看懂屏幕上有什么，移动指针、点击、输入，还会在应用之间切换，用户可以盯着每一步、随时接手或改变方向。官方说它比之前的电脑操作功能快十倍以上，衡量“看到屏幕新信息到点下去”的反应速度，标准模式快十七倍，最快模式快二十六倍，在桌面任务的 OSWorld 2.1 基准上，每个任务从十一分钟降到大约两分钟。提速的关键是把流程推倒重来：以前模型要先截图、分析、动手、再截图确认，现在改成把整个桌面当作实时视频流进模型，语音也以很碎的音频片段同步进来。首批开放给全球的 Business Premium 用户，以及欧洲经济区、瑞士、英国以外地区的 Pro 订阅用户，先支持苹果 Mac 桌面版，Windows 和欧洲地区的 Pro 稍后跟进。安全上，发消息、删文件这类敏感动作会先暂停几秒让用户确认，媒体数据不保存，但如果自动安全检查报警，公司会留下命令日志、屏幕文字摘要和动作记录。这一步的意义在于，智能体从“在浏览器里点几个网页”升级到“接管整台电脑”，效率是真的上了一个台阶，但把鼠标和键盘交给模型，风险和责任划分也跟着上一个台阶。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/">openai-skydive-live-video</a>；SiliconANGLE · <a href="https://siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/">openai-skydive-mac</a></p>
+    <h3 class="say">谷歌把 Gemini 改成会主动找事做的智能体，还带来 Gemini 4 Live</h3>
+    <p class="say">谷歌周一开始推送新版 Gemini 智能体，核心变化是把零散的问题、长期计划和后台任务放进同一段对话里，不再一次任务开一个新窗口，助手记得你上次说到哪儿，还能自己动手，比如你问完博物馆几点开门，顺手让它把票买好，然后接着聊下一件事。它每天早上会给一份个性化简报，列出优先事项、日程冲突、收件箱和日历里重要的事；白天一般不打扰，除非有账单到期、两个约撞在一起或者有紧急邮件。支撑这些的是“个人智能”能力，用户勾选之后它可以读 Gmail、日历、云盘、相册和保存的登录凭据，后台网页任务跑在谷歌云隔离的虚拟机里，关键步骤比如发消息、完成付款必须用户确认。首发在美国、加拿大、澳大利亚和韩国，覆盖安卓、iOS、Mac、Windows 和网页，明年年初扩到更多国家。同一天，基于 Gemini 4 Live 模型的语音视频模式向全球七十多种语言开放，你可以举着摄像头让它看着现场办事，任务开始之后就算挂断对话、锁屏或者去开会，它也会继续跑完。三大助手今年都在往“主动型智能体”这条路上挤，比拼的已经不是回答得多好，而是谁敢把权限放开、谁的审批设计更让人放心。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/">gemini-agent-gemini-4-live</a>；CNBC · <a href="https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html">google-gemini-agent-redesign</a></p>
+    <h3 class="say">DeepSeek 更新 V4.1-Flash，靠并行调用工具把智能体跑快</h3>
+    <p class="say">DeepSeek 周一发布 V4.1-Flash-1214，继续走开源权重路线，代码和权重都用 MIT 协议放在 Hugging Face 和 ModelScope 上，网页、应用和 API 同步上线。这次的主线是速度：模型可以同时调用多个工具，而不是一个一个排队，中间步骤和等待时间都能省下来，总输出长度和上一版差不多。在代理式编程的 DeepSWE 测试和长任务 Terminal-Bench 上，它用更少时间拿到了更好成绩；公司还说它长时间控制电脑的能力明显增强，在合适的智能体框架和权限下可以读屏幕、后台操作电脑、把复杂任务做完。DeepSeek 自己承认，整体水平大约和比自己大很多倍的开源模型持平，但和同级别的闭源模型仍有差距，而且这次更新来得偏晚，OpenAI 和 Anthropic 已经在准备下一代中端模型。开源模型追赶的节奏在放慢，这背后有没有美国出口限制的影响，现在还是个开放问题。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/">deepseek-v4-1-flash-1214</a></p>
+    <h3 class="say">字节跳动的 Seed3D 3.0 能生成 4K 几何、8K 贴图的三维模型</h3>
+    <p class="say">字节跳动周一发布 Seed3D 3.0，可以生成最高 4K 几何精度、8K 贴图的三维物体，面向工业设计、物理仿真这类生产流程。用户可以选五档细节，从最初的概念稿一直做到能直接三维打印的模型，还能用一到六张参考图控制形状、配色和花纹，模型会一并生成对光线反应真实的材质。它会把复杂物体拆成若干部件，每个部件表面都是封闭的，可以单独编辑再严丝合缝地装回去，这样智能体就能往上加质量、摩擦和关节，直接产出可以给机器人试跑的仿真模型。在字节内部找一百二十名专业人员做的测试里，它的几何和贴图两项都超过了对比的模型；官方也承认它在人脸、很小的文字和低面数模型上还不行。即梦上已经可以试，火山引擎的 API 还没有公布时间和价格。三维内容一直是生成式 AI 最难啃的一块，因为它既要好看，还要在物理上说得通。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/">bytedance-seed3d-3-0</a></p>
+  </section>
+  <section>
+    <h2 class="say">AI 要闻之二：大公司动态</h2>
+    <h3 class="say">英伟达通知中国客户暂停四款合规 AI 芯片出货</h3>
+    <p class="say">据 CNBC 周二报道，英伟达已通知中国客户，暂停几款符合美国出口管制的 AI 芯片出货，涉及四款产品，包括 L20、RTX Pro 5000 和 RTX Pro 6000D，同时取消了原定十二月对新一代 RTX Pro 5500 的小批量发货。这些芯片主要用来跑 AI 模型，在更先进的硬件买不到的情况下，也有中国公司拿它们训练小模型。RTX Pro 5500 原本预计二零二七年第一季度开始商业交付，据路透社十月报道，字节跳动、阿里巴巴和腾讯一共订了三百多万张，标价合计超过三百五十亿美元。英伟达没有回应置评请求，知情人士也没说暂停的原因和会持续多久。这一步等于推翻了它二零二二年以来的一贯策略：卖符合规定的降规格产品，尽量保住中国市场。中国和香港客户的收入上一季已经升到一百一十亿五千万美元，去年同期是二十九亿七千万美元，这块收入越高，断供的代价就越大；而这次断供又恰好发生在黄仁勋与 Alice Huang 的关系被国会追着问的时候。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html">nvidia-halts-china-shipments</a></p>
+    <h3 class="say">英伟达给亚马逊三百六十四天账期、给 Meta 九十天，营收质量被摆上台面</h3>
+    <p class="say">《金融时报》周二披露，英伟达为了维持需求、同时减轻客户建数据中心的资金压力，给大客户放宽了付款条件：根据今年早些时候签的合同，亚马逊拿到的账期是三百六十四天，Meta 是九十天，都远长于它通常要求货到不久就付款的标准做法。这些安排让英伟达得以把相关芯片销售记进二零二六年的收入，代价是应收账款翻了一倍多，应收账款周转天数从一月的五十一天升到十月的六十四天。报道的时机很敏感：亚马逊和 Meta 一边在找替代供应商、一边在自研芯片，投资者本来就在追问 AI 资本开支到底能不能收回。卖出去不等于收到钱，账期一拉长，收入的质量就要打折看，这也是这轮 AI 行情里越来越难回避的问题。</p>
+    <p class="src">来源：Yahoo Finance / Investing.com 转述 Financial Times · <a href="https://finance.yahoo.com/technology/ai/articles/nvidia-offers-amazon-one-payment-062739572.html">nvidia-amazon-payment-window</a></p>
+    <h3 class="say">甲骨文云收入涨八成、指引超预期，但剩余履约义务环比下降</h3>
+    <p class="say">甲骨文周一盘后公布二零二七财年第二财季业绩，收入同比增长百分之三十八，云收入涨百分之八十到一百四十三亿美元，其中云基础设施涨百分之一百四十六，都高于市场预期；调整后每股收益里还包含把 Ampere 股权卖给软银带来的二十七亿美元税前收益，净利润则从去年同期的六十一亿四千万美元降到四十九亿六千万美元。公司给本季度的指引是收入增长百分之三十六到四十，中值约二百三十七亿美元，高于分析师平均预期的二百三十三亿五千万，云收入指引也高于预期，本季度新签的云基础设施合同来自谷歌、Meta 等客户，合计四百二十亿美元。问题在另外两个数字：剩余履约义务六千三百八十亿美元，比上季度下降约百分之四，也低于分析师预期的六千九百一十八亿；本季自由现金流是负二百四十四亿美元，债务已经接近一千三百五十亿美元。管理层说除了再融资不打算在本财年结束前到二零三零年之间再融资，下半年自由现金流会改善到负五十亿美元左右。首席执行官还透露，已经向 Meta 交付超过十万块 GPU，微软没有续约的那批集群在六个半小时内以高出原价百分之十二的价格转卖给了新客户。收入是真的在涨，但把未来几年的合同提前变成今天的资本开支，这条路能不能一直走下去，才是股价今年跌掉近三成的原因。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html">oracle-q2-fy27-earnings</a>；SiliconANGLE · <a href="https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/">oracle-cloud-80-percent</a></p>
+    <h3 class="say">Anthropic 在悉尼签下十五年数据中心租约，总投资约七亿美元</h3>
+    <p class="say">澳大利亚的麦格理科技周二宣布，与 Anthropic 签了一份十五年的数据中心合同，把悉尼的 IC3 Superwest 园区租给这家 AI 实验室，涵盖麦格理园区内三座数据中心，总投资大约十一亿澳元，折合七亿零九百万美元。三期全部建成后，这份合同预计每年贡献最多两亿三千万澳元的核心收益；消息出来当天，麦格理科技股价盘中一度涨百分之二十六，远超几乎持平的澳洲大盘。这是 Anthropic 在亚太扩张的一部分，路透社同日还报道它在澳大利亚另签了一份十五年的数据中心租约，金额十九亿美元。模型公司过去主要向云厂商租算力，现在开始直接锁定长期机房，说明它们对未来的训练和推理需求有相当确定的判断，也说明优质电力和机位正在变成比芯片更难抢的资源。</p>
+    <p class="src">来源：Yahoo Finance / Investing.com · <a href="https://finance.yahoo.com/technology/ai/articles/macquarie-tech-signs-709-mln-035746642.html">macquarie-anthropic-datacenter</a></p>
+  </section>
+  <section>
+    <h2 class="say">AI 要闻之三：融资并购</h2>
+    <h3 class="say">Perplexity 完成新融资，英伟达“大量参与”，估值三百五十亿美元</h3>
+    <p class="say">Perplexity 首席执行官斯里尼瓦斯周一向外界公布，公司刚完成一轮融资，英伟达“大量参与”，估值达到三百五十亿美元，他没有透露融资金额，也没说英伟达拿了多少股份。上一轮是二零二五年九月，两亿美元、估值两百亿，一年多时间估值涨了七成半。和估值一起公布的经营数字更值得看：收入同比增长四点五倍，烧钱速度下降百分之四十七，毛利率提升十九个百分点，超过一半收入是按用量计费，百分之四十八的收入来自企业客户，包括一百家财富五百强里的五十二家，全年处理超过一千万亿个 token，其中百分之七十四消耗在它的 Computer 和 Teammates 两个自主执行任务的产品上。Perplexity 自己不做基础模型，用的是别人的模型再做后训练，核心搜索基于 Meta 的 Llama，也基于 DeepSeek 做过去审查版本。英伟达投它，逻辑上是给自己的开源模型体系锁定一个大用户；对 Perplexity 来说，从聊天式搜索转向企业自主智能体，是它这两年最成功的一次转身。</p>
+    <p class="src">来源：SiliconANGLE · <a href="https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/">perplexity-35b-nvidia</a></p>
+    <h3 class="say">ClickHouse 融资五亿美元，估值翻到两百五十亿</h3>
+    <p class="say">开源分析型数据库公司 ClickHouse 周一宣布完成五亿美元 E 轮融资，由高盛领投，QRT、Archerman Capital 等十家老股东跟投，估值从上一轮的两百亿升到两百五十亿，这是它两年内第三笔九位数融资。它的技术特点是把同一列的数据在硬盘上放在相邻位置，做大范围计算的查询比传统行式数据库快得多，还支持投影和跳数索引这类专用加速结构，写入时跳过一些通常要做的计算、存下来再做压缩。公司除了主数据库，还开源了精简版的 chDB 和几个方便开发智能体、监控基础设施的工具，商业产品是一对托管服务：无服务器的 ClickHouse Cloud 和基于 PostgreSQL 的托管版，付费用户超过五千家，客户里有思科和 Lyft。上个月它还推出了用数据库收集分析网络可疑活动、并用智能体自动做部分调查的 ClickHouse Security。AI 应用越多，底下的实时分析需求越硬，这类基础设施公司就成了这轮融资里最不受情绪影响的一批。</p>
+    <p class="src">来源：SiliconANGLE · <a href="https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/">clickhouse-500m-25b</a></p>
+  </section>
+  <section>
+    <h2 class="say">AI 要闻之四：政策监管</h2>
+    <h3 class="say">G20 在迈阿密开场，AI 监管成了最分裂的一张牌</h3>
+    <p class="say">二十国集团峰会本周在佛罗里达迈阿密特朗普的高尔夫俱乐部开场，官方议程是网络安全和人工智能，但第一天就暴露出明显分歧：多位领导人在会前的科技企业首席执行官见面会上呼吁给 AI 加上更硬的安全护栏，而东道主美国的立场是放松监管。据美联社报道，“给 AI 立护栏”这个议题上，各国领导人反而先形成了一点早期共识，但整场峰会在 AI 治理、贸易和乌克兰问题上都是分裂的。芬兰总统在会上警告说，AI 可能带来一场“灾难性事件”；加拿大方面也在推动 AI 安全议题。同一场峰会里，俄罗斯总统普京通过视频出席、乌克兰总统泽连斯基没有受邀，进一步冲淡了 AI 议题的分量。对产业来说，这种分裂意味着短期内不会出现统一的国际规则，各家只能按最严的市场逐条对齐，合规成本继续往上走。</p>
+    <p class="src">来源：Euronews · <a href="https://www.euronews.com/2026/12/14/europe-tonight-g20-leaders-clash-over-ai-regulation-and-putins-virtual-presence-at-trumps-">g20-ai-regulation-clash</a>；AP via Google News（标题：The need for AI guardrails brings some early consensus among world leaders at the G20 summit）</p>
+    <h3 class="say">英国监管机构要求 Meta 在调查期间继续向第三方 AI 助手开放 WhatsApp</h3>
+    <p class="say">英国竞争与市场管理局周一表示，在对 Meta 立案调查期间，Meta 必须让第三方 AI 助手继续接入 WhatsApp，不能一边接受调查一边把竞争对手挡在门外。这件事的背景是 Meta 十月在 WhatsApp 里上线自家智能体 Muse，同时对第三方 AI 助手的接入设了限制，英国监管机构随即立案，判断这是否构成滥用市场支配地位。这类“临时措施”在欧洲竞争法里分量很重：它不需要等到最终裁决，就能先冻结现状，防止调查期间市场格局被彻底改写。对 Meta 来说，Muse 在欧盟二十七国的免费榜上冲得很快，用户涨得越快，监管要求它保持开放的压力也越大；对做智能体的公司来说，能不能进入 WhatsApp 这种十亿级入口，几乎决定了产品有没有机会。</p>
+    <p class="src">来源：Yahoo Finance / MT Newswires · <a href="https://finance.yahoo.com/technology/ai/articles/meta-platforms-must-keep-whatsapp-223951911.html">meta-whatsapp-cma-open</a></p>
+    <h3 class="say">韩国推出免费的国产 AI 服务，向全民开放</h3>
+    <p class="say">韩国科学技术信息通信部周二正式推出“AI for All”，一个由政府支持、完全基于国产模型的免费 AI 服务，由 SK 电讯、KT 和 Kakao 三家一起承建，通过应用、网站开放，部分场景还能用电话、短信、聊天工具和电视接入。科技部长官裴庆勋说，这些助手要在人生的每个阶段帮忙，比如订位、预约、申请公共福利。韩国是全球付费 AI 服务最大的市场之一，九月有二千四百七十万人用过 ChatGPT 应用，接近全国一半人口；部长称这套国产服务的能力达到国外付费服务的九成左右，但没有说明测试方法。第三方评测机构 Artificial Analysis 给这些模型的智能指数只有八到十一分，而 Anthropic 的领先模型是六十五分。政府计划二零二七年投入约一亿八千九百万美元，主要用于采购 GPU，并从十二月十五日到三十日开放公测，收集准确性、偏见和安全方面的反馈。用国产模型做全民入口，是一次主权 AI 的实打实试验，真正要回答的问题是：便宜和可用之外，它能不能留住用户。</p>
+    <p class="src">来源：The Decoder 转述路透社 · <a href="https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/">south-korea-ai-for-all</a></p>
+  </section>
+  <section>
+    <h2 class="say">AI 要闻之五：研究进展</h2>
+    <h3 class="say">Anthropic 用内部版 Claude 找到的四十一个数论证明，被独立数学家全部验证</h3>
+    <p class="say">《科学美国人》周一报道，麻省理工学院数学家安德鲁·萨瑟兰已经用 Lean 证明助手逐条验证了四十一个数学命题，确认全部成立。这批结果最早由 Anthropic 的员工莱文特·阿尔珀格在十二月七日于社交平台公布，他说是用公司内部版本的 Claude 加上另一位匿名人类研究者一起做出来的，其中不少是数论里最要紧的公开问题。萨瑟兰先在十二月十二日收到他用 Lean 写的证明，当天下午完成核验，并把验证细节和证明文件一起公开在自己的网站上，理由是“别人可以独立确认”。过程中还出现了公开的摩擦：阿尔珀格先宣布结论却没附证明，同一天 OpenAI 的数学团队发布了有重叠的结果，抢在前面；哈佛数学家劳伦·威廉姆斯评价说，这看起来像“两个十几岁的男孩在互相攀比”。不管争议如何，数学是少数能用机器自动检查对错的领域，这让“AI 做出新定理”第一次可以被严格核实，而不只是听厂商自己说。</p>
+    <p class="src">来源：Scientific American · <a href="https://www.sciam.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/">anthropic-math-proofs-verified</a></p>
+    <h3 class="say">AI 公司收紧密码学研究，密码学家警告这会反噬网络安全</h3>
+    <p class="say">在美国监管部门压力下，OpenAI 和 Anthropic 开始限制模型在密码学研究上的能力。事情的起点是几家实验室传出可能在破解常用加密上有突破，美国国家安全局十二月二日据此要求尽快切换到后量子密码，纽约时报的报道把椭圆曲线列为可能的薄弱环节，但国安局自己没公布任何技术细节；随后两家公司确认了漏洞存在，却把方法按住不说，还加了新的安全过滤。Anthropic 修改了使用条款，禁止用 Claude 开发新的破解常用加密的方法、或者去解背后的数学问题，连通过审核的安全研究人员也不例外，公司自己也承认这可能波及正当的数论和复杂度理论研究。密码学家保罗·格拉布斯撰文批评说，在密码学里攻击和防御本来就难分开，安全证明常常要靠构造攻击来论证，过滤器分不清这两者，会连带卡住做防护的研究；他更担心长期后果：没有模型加持的独立研究者会在发表、拿经费、招学生上全面落后，最后变成政府单方面的知识优势。他还提到，已有两百八十多位密码学家联名要求两家公司放宽限制。安全对齐走到这一步，问题已经不只是模型该不该说，而是谁有资格用模型生产知识。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/">cryptography-research-restrictions</a>；The Next Web（标题：Over 280 cryptographers ask Anthropic and OpenAI to lift AI research limits）</p>
+  </section>
+  <section>
+    <h2 class="say">美股 AI 与科技板块</h2>
+    <p class="say">先说周一美股为什么又跌。三件事压在一起：一是对 AI 基建融资的担心没散，英伟达投资的算力公司 Nscale 上周暂停项目的影响还在，本周又传出它推迟上市、正在和谷歌、英伟达谈新的安排；二是市场对明年加息的预期还在升温，周二早上还要公布十一月的生产者价格指数，没人愿意在这之前加仓；三是甲骨文要在盘后交财报，它是这轮 AI 基建最激进的举债者之一，很多人选择先减仓再看结果。Nuveen 首席投资官萨伊拉·马利克对 CNBC 说，现在市场是“逢涨就卖”的心态，早上略微高开，很快就翻绿，加上年底假期流动性低，很难走出趋势。亚太市场跟着下跌，韩国综合指数跌百分之三点三二，日经跌百分之零点六九，香港恒生跌百分之一点零八。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html">stock-market-today-dec-14</a>；AP via Google News（标题：S&amp;P 500 drops 1.2% after an early gain for US stocks quickly evaporates）；行情：Yahoo Finance</p>
+    <p class="say">再看指数。周一也就是十二月十四日，纳斯达克综合指数收在 23,308.75 点，下跌百分之一点一八；标普五百指数收在 6,984.58 点，下跌百分之一点一五；道琼斯工业平均指数跌了将近五百点，跌幅约百分之一，银行股和科技股一起走弱。指数本身没有延长交易，所以只有收盘点位。下面每家公司都写周一收盘价，再加上今天早上九点前后的盘后最后成交价，成交时间是新加坡时间，你可以对着看隔夜有没有变化。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html">stock-market-today-dec-14</a>；行情：Yahoo Finance（新加坡时间 12月15日 08:45–08:59 取价）</p>
+    <div class="tablewrap"><table><thead><tr><th>名称（代码）</th><th>12月14日收盘（美元/点）</th><th>涨跌幅</th><th>最新成交价</th><th>较收盘</th><th>成交时间（新加坡时间）</th></tr></thead><tbody><tr><td>纳斯达克综合指数</td><td>23,308.75</td><td class="down">-1.18%</td><td>无延长交易</td><td>—</td><td>—</td></tr><tr><td>标普 500 指数</td><td>6,984.58</td><td class="down">-1.15%</td><td>无延长交易</td><td>—</td><td>—</td></tr><tr><td>英伟达（NVDA）</td><td>123.62</td><td class="down">-3.07%</td><td>123.79</td><td><span class="up">+0.14%</span></td><td>12/15 08:59（盘后）</td></tr><tr><td>微软（MSFT）</td><td>428.19</td><td class="down">-2.66%</td><td>429.33</td><td><span class="up">+0.27%</span></td><td>12/15 08:59（盘后）</td></tr><tr><td>苹果（AAPL）</td><td>332.67</td><td class="down">-1.77%</td><td>333.03</td><td><span class="up">+0.11%</span></td><td>12/15 08:59（盘后）</td></tr><tr><td>谷歌（GOOGL）</td><td>266.59</td><td class="down">-0.84%</td><td>267.75</td><td><span class="up">+0.44%</span></td><td>12/15 08:59（盘后）</td></tr><tr><td>Meta（META）</td><td>659.14</td><td class="down">-4.10%</td><td>662.00</td><td><span class="up">+0.43%</span></td><td>12/15 08:59（盘后）</td></tr><tr><td>亚马逊（AMZN）</td><td>253.28</td><td class="up">+0.35%</td><td>253.80</td><td><span class="up">+0.21%</span></td><td>12/15 08:59（盘后）</td></tr><tr><td>特斯拉（TSLA）</td><td>362.57</td><td class="up">+3.84%</td><td>363.30</td><td><span class="up">+0.20%</span></td><td>12/15 08:59（盘后）</td></tr><tr><td>博通（AVGO）</td><td>348.12</td><td class="down">-0.76%</td><td>352.08</td><td><span class="up">+1.14%</span></td><td>12/15 08:59（盘后）</td></tr><tr><td>AMD（AMD）</td><td>408.50</td><td class="down">-2.80%</td><td>411.14</td><td><span class="up">+0.65%</span></td><td>12/15 08:59（盘后）</td></tr><tr><td>台积电（TSM）</td><td>323.20</td><td class="down">-2.35%</td><td>324.15</td><td><span class="up">+0.29%</span></td><td>12/15 08:59（盘后）</td></tr><tr><td>甲骨文（ORCL）</td><td>98.60</td><td class="up">+1.46%</td><td>99.95</td><td><span class="up">+1.37%</span></td><td>12/15 08:59（盘后）</td></tr><tr><td>Salesforce（CRM）</td><td>164.50</td><td class="down">-0.03%</td><td>165.08</td><td><span class="up">+0.35%</span></td><td>12/15 08:59（盘后）</td></tr><tr><td>Palantir（PLTR）</td><td>175.89</td><td class="down">-2.19%</td><td>177.26</td><td><span class="up">+0.78%</span></td><td>12/15 08:45（盘后）</td></tr><tr><td>英特尔（INTC）</td><td>51.86</td><td class="down">-5.11%</td><td>52.12</td><td><span class="up">+0.51%</span></td><td>12/15 08:58（盘后）</td></tr><tr><td>Anthropic（ANT）</td><td>123.21</td><td class="up">+1.29%</td><td>125.43</td><td><span class="up">+1.80%</span></td><td>12/15 08:59（盘后）</td></tr><tr><td>SpaceX（SPCX）</td><td>146.95</td><td class="up">+1.51%</td><td>145.70</td><td><span class="down">-0.85%</span></td><td>12/15 08:59（盘后）</td></tr></tbody></table></div>
+  </section>
+  <section>
+    <h3 class="say">英伟达</h3>
+    <p class="say">英伟达周一收在 123.62 美元，下跌百分之三点零七，是二零二五年五月以来的最低收盘价，十一月二十三日宣布黄仁勋重新出任首席执行官以来涨的那百分之三十一，已经全部跌回去了；到今天早上九点，盘后最后一笔成交是 123.79 美元，比收盘微涨百分之零点一四。消息面有三条叠在一起：一是 CNBC 周二报道它已通知中国客户暂停四款合规 AI 芯片的出货；二是《金融时报》披露它给亚马逊三百六十四天账期、给 Meta 九十天，应收账款周转天数从五十一升到六十四天；三是《纽约时报》报道，国家情报总监克拉顿和副总统国安顾问西姆斯曾在董事会犹豫时出面，向董事会保证黄仁勋不构成国家安全威胁。分析师也在下调预期，StoneX 的阿克雷把目标价从二百七十美元砍到二百，仍维持买入，伦敦证交所集团跟踪的五十二位分析师给买入或强烈买入，中位目标价二百三十美元。三条消息说的是同一件事：卖得出去、收得回钱、卖得合规，这三件事同时在变难。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html">nvidia-stock-lowest-since-may-2025</a>；CNBC · <a href="https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html">nvidia-halts-china-shipments</a>；Yahoo Finance / Investing.com 转述 Financial Times · <a href="https://finance.yahoo.com/technology/ai/articles/nvidia-offers-amazon-one-payment-062739572.html">nvidia-payment-terms</a></p>
+    <h3 class="say">微软</h3>
+    <p class="say">微软周一收在 428.19 美元，下跌百分之二点六六；到今天早上九点，盘后最后一笔成交是 429.33 美元，比收盘涨百分之零点二七。过去二十四小时最要紧的是云服务的可靠性：Ars Technica 报道，Azure 从十二月十三日十七点二十分到十四日四点三十分中断超过十一小时，起因是管理存储服务器的 RDAgent 出现内存损坏，故障沿着依赖链条扩散，恢复工具和权限问题又拖慢了自动化，印度最大航空公司靛蓝航空因此取消数百个航班，约五万一千名旅客受影响。这距十一月十二日微软 365 全球故障、公司内部发出“红色警戒”备忘录才一个月，当时定的目标是重大事故一小时内恢复。同期微软总裁布拉德·史密斯在多个场合呼吁国会加快 AI 立法，公司股价已从历史高点回落两成。对微软来说，AI 订阅卖得再好，云一旦不稳，客户谈判时的筹码就会少一块。</p>
+    <p class="src">来源：Ars Technica · <a href="https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/">azure-11-hour-outage</a>；NBC News / Semafor（标题：Microsoft president calls for AI regulation from Congress）；行情：Yahoo Finance</p>
+    <h3 class="say">苹果</h3>
+    <p class="say">苹果周一收在 332.67 美元，下跌百分之一点七七；到今天早上九点，盘后最后一笔成交是 333.03 美元，比收盘涨百分之零点一一。产品上有一条明确的坏消息：原定当天随新系统上线的两项 Apple Watch 智能功能 Siri Recap 和 Live Rewind 推迟发布，苹果说还要继续打磨并回应社区反馈，没有给新时间表；这两项功能九月发布时是新手表的重要卖点，用表上麦克风把一天对话做成摘要、把过去十五秒的对话转成文字，全部在本地处理，但“一直在听”的形态已经引起隐私方面的质疑。另一条消息是苹果首席执行官特努斯在采访中说，AI“极其重要”，但公司不会为了技术而推技术。苹果这轮 AI 的策略一直是慢半步、把体验做稳，代价是每次延期都会被拿来和对手比较。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html">apple-watch-ai-delay</a>；Yahoo Finance（标题：Apple CEO John Ternus calls AI 'profoundly important'，未读全文）</p>
+    <h3 class="say">谷歌</h3>
+    <p class="say">谷歌周一收在 266.59 美元，下跌百分之零点八四；到今天早上九点，盘后最后一笔成交是 267.75 美元，比收盘涨百分之零点四四。产品上是今年最大的一次改版：Gemini 应用上线智能体标签页，把问答、计划和后台任务合并到一段连续对话里，每天早上给个性化简报，关键操作要用户确认，首发美国、加拿大、澳大利亚和韩国；同时基于 Gemini 4 Live 的实时语音视频能力向全球七十多种语言开放。另一条与它有关的是 Nscale：这家上周暂停为 Anthropic 建数据中心的算力公司推迟了上市，据报道正在和谷歌、英伟达谈新的安排。谷歌自己既是模型提供方，又是算力买方，还是甲骨文的客户和供应商，这轮 AI 基建的每一处松动都会牵到它。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/">gemini-agent-rollout</a>；CNBC · <a href="https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html">gemini-agent-redesign</a>；Stocktwits（标题：Nscale Reportedly Eyes Arrangements With Google, Nvidia After Delaying IPO，未读全文）</p>
+    <h3 class="say">Meta</h3>
+    <p class="say">Meta 周一收在 659.14 美元，大跌百分之四点一，是这批公司里跌幅最大的之一；到今天早上九点，盘后最后一笔成交是 662.00 美元，比收盘涨百分之零点四三。消息面三条都和监管与数据有关：英国竞争与市场管理局要求它在调查期间必须继续向第三方 AI 助手开放 WhatsApp，不能一边被查一边把对手挡在门外；法院新解封的文件显示，它为训练 Muse-Spark 搞的“Project Vellum”两个月内买空了全球新扫描仪供应，计划扫描最多两千万本书，还直接切书脊销毁原书；另外它和英伟达的芯片合同拿到九十天账期，说明它也在争取更宽松的付款条件。Muse 的用户增长很快，但增长越快，监管对它“既当平台又当选手”的追问就越紧。</p>
+    <p class="src">来源：Yahoo Finance / MT Newswires · <a href="https://finance.yahoo.com/technology/ai/articles/meta-platforms-must-keep-whatsapp-223951911.html">meta-whatsapp-cma</a>；The Decoder / Politico · <a href="https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/">meta-project-vellum</a>；Yahoo Finance / FT · <a href="https://finance.yahoo.com/technology/ai/articles/nvidia-offers-amazon-one-payment-062739572.html">meta-90-day-terms</a></p>
+    <h3 class="say">亚马逊</h3>
+    <p class="say">亚马逊周一收在 253.28 美元，上涨百分之零点三五，是这批公司里少数上涨的；到今天早上九点，盘后最后一笔成交是 253.80 美元，比收盘再涨百分之零点二一。《金融时报》披露，根据今年早些时候签的合同，英伟达给了亚马逊三百六十四天的付款窗口，钱可以等到一年后再付，条件是这笔销售仍然记在英伟达二零二六年的收入里。这条消息对亚马逊是利好也是提醒：一方面它拿到了极宽松的资金条件，另一方面也说明它作为最大买方之一，正在同时用自研芯片、找替代供应商和拉长账期三种办法压低对英伟达的依赖。亚马逊的 Leo 卫星互联网、AWS 的算力扩张和自研 Trainium 芯片是同一盘棋，钱花在哪里、向谁买，都会影响上游的定价权。</p>
+    <p class="src">来源：Yahoo Finance / Investing.com 转述 Financial Times · <a href="https://finance.yahoo.com/technology/ai/articles/nvidia-offers-amazon-one-payment-062739572.html">amazon-364-day-terms</a></p>
+    <h3 class="say">特斯拉</h3>
+    <p class="say">特斯拉周一收在 362.57 美元，大涨百分之三点八四，是这批公司里涨幅最大的；到今天早上九点，盘后最后一笔成交是 363.30 美元，比收盘再涨百分之零点二。这波反弹的起点是上周特斯拉和 SpaceX 的合并谈判破裂：消息出来后特斯拉一周跌了大约百分之十一，市值蒸发以千亿美元计，周一算是跌多了之后的修复，有分析师把这轮下跌形容成“合并溢价被挤掉”。基本面上被反复提起的是全自动驾驶订阅数，目前大约一百七十四万份，多头认为这是软件收入的地基；空头则认为，失去合并故事之后，估值只能靠自动驾驶和机器人自己证明。另外得州民主党人据报道正在盯着特斯拉的税收优惠和 SpaceX 的相关安排，州一级的政策风险也在累积。对特斯拉来说，未来一年最关键的变量不再是车卖多少，而是自动驾驶能不能真正变成可持续收费的产品。</p>
+    <p class="src">来源：24/7 Wall St. · <a href="https://247wallst.com/investing/2026/12/14/that-elon-guy-is-really-difficult-to-deal-with-says-elon-musk-tesla-just-gained-5-a-week-after-spacex-merger-talks-collapsed/">tesla-rebound-merger-collapse</a>；Yahoo Finance（标题：‘All These Things Are Up for Review’: Texas Democrats Reportedly Take Aim at Elon Musk’s Tesla Tax Breaks）；行情：Yahoo Finance</p>
+    <h3 class="say">博通</h3>
+    <p class="say">博通周一收在 348.12 美元，下跌百分之零点七六；到今天早上九点，盘后最后一笔成交是 352.08 美元，比收盘涨百分之一点一四，是盘后涨幅最大的几只之一。它上周涨了大约百分之十一，市场关注的是定制 AI 芯片这条线：野村证券预计它的定制芯片出货量大约会翻倍，理由是大客户在英伟达之外寻找第二条供应路线。博通不做通用 GPU，靠的是给超大客户做专用加速芯片和交换芯片，这类订单一旦签下来周期长、可见度高，所以在英伟达被质疑“需求能不能持续”的时候，它反而被当成相对确定的一方。同一赛道里，AMD 的走势和它形成了鲜明对比，这个反差本身就在说明资金在往哪里挪。</p>
+    <p class="src">来源：24/7 Wall St.（标题：Broadcom Is Up 11% in a Week, and Nomura Sees Custom AI Chip Shipments Roughly Doubling）；Yahoo Finance（标题：AMD just delivered a massive AI demand signal, not unlike Broadcom）；行情：Yahoo Finance</p>
+    <h3 class="say">AMD</h3>
+    <p class="say">AMD 周一收在 408.50 美元，下跌百分之二点八，已经是一个月里跌了大约两成半的延续；到今天早上九点，盘后最后一笔成交是 411.14 美元，比收盘涨百分之零点六五。有意思的是资金动向和股价方向相反：凯西·伍德的方舟基金上周买入约一千一百万美元的 AMD，同时卖出英伟达，这个调仓被解读为在 AI 芯片内部做再平衡。公司层面过去二十四小时没有新的正式公告，市场讨论集中在它的 MI 系列加速卡能不能在明年真正拿走英伟达的一部分份额。AMD 的问题是它必须在英伟达的生态和价格之间找到位置，而这两样东西现在都在动。</p>
+    <p class="src">来源：24/7 Wall St.（标题：Cathie Wood’s ARK Bought $11 Million of AMD Last Week While Selling NVIDIA）；Yahoo Finance（标题：AMD just delivered a massive AI demand signal, not unlike Broadcom）；行情：Yahoo Finance</p>
+    <h3 class="say">台积电</h3>
+    <p class="say">台积电周一收在 323.20 美元，下跌百分之二点三五；到今天早上九点，盘后最后一笔成交是 324.15 美元，比收盘涨百分之零点二九。它的基本面数据是这批公司里最扎实的：十一月营收同比增长百分之六十三点五，全球晶圆代工市场份额升到创纪录的百分之七十四。这两项数据说明先进制程的需求还在，而且订单在往它这里集中；但股价仍然跟着板块跌，因为市场担心的是两三年后的资本开支能不能收回，而不是这个月出货多少。台积电处在一个特殊位置：不管下游是英伟达、AMD 还是博通赢，芯片最后大概率都要在它的厂里生产，所以它既是 AI 景气度的受益者，也是这轮“AI 是不是过热”争论里最直接的温度计。</p>
+    <p class="src">来源：Yahoo Finance（标题：TSMC Stocks Rise 1.08% After Record November Revenue Jumps 63.5%）；intellinews（标题：Taiwan's TSMC reaches record 74% global foundry market share）；行情：Yahoo Finance</p>
+    <h3 class="say">甲骨文</h3>
+    <p class="say">甲骨文周一收在 98.60 美元，上涨百分之一点四六，是财报前少数上涨的；到今天早上九点，盘后最后一笔成交是 99.95 美元，比收盘再涨百分之一点三七，说明市场对盘后那份财报的第一反应是正面的。十二月十四日盘后它确实公布了二零二七财年第二财季业绩：收入增长百分之三十八，云收入涨百分之八十到一百四十三亿美元，云基础设施涨百分之一百四十六，本季指引和云收入指引都高于预期，还宣布向 Meta 交付超过十万块 GPU、和谷歌互换 TPU 与 GPU。但剩余履约义务从上季度的六千六百四十亿降到六千三百八十亿，低于分析师预期，本季自由现金流是负二百四十四亿美元，债务接近一千三百五十亿美元。股价今年以来跌了近三成，第四季度单独跌了百分之二十八，市场给的判断很清楚：增长是真的，但用借来的钱换增长，得先证明能收到现金。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html">oracle-q2-fy27</a>；SiliconANGLE · <a href="https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/">oracle-cloud-plus-80</a></p>
+    <h3 class="say">Salesforce</h3>
+    <p class="say">Salesforce 周一收在 164.50 美元，几乎持平，微跌百分之零点零三；到今天早上九点，盘后最后一笔成交是 165.08 美元，比收盘涨百分之零点三五。公司层面过去二十四小时没有新的正式公告，市场的讨论集中在估值上：多家机构指出它已经跌回二零一九年的价格区间，是同组公司里最便宜的一只，问题在于这个便宜是机会还是陷阱。企业软件是 AI 智能体最直接要改造的场景，客户关系管理、客服、销售流程都是可以自动化的环节，但这也意味着按坐席收费的商业模式会被侵蚀。Salesforce 这一年反复在讲智能体平台的故事，股价却一直在证明市场还没被说服。</p>
+    <p class="src">来源：MarketBeat（标题：Salesforce Is Back at 2019 Prices—But Its Business Is Telling a Different Story）；Yahoo Finance（标题：Salesforce Is Now the Cheapest Stock in Its Peer Group）；行情：Yahoo Finance</p>
+    <h3 class="say">Palantir</h3>
+    <p class="say">Palantir 周一收在 175.89 美元，下跌百分之二点一九；到今天早上八点四十五分，盘后最后一笔成交是 177.26 美元，比收盘涨百分之零点七八。过去二十四小时的公开消息里，一条是国会通过的临时拨款法案让它成为早期受益者之一，政府和国防相关的预算没有断；另一条是媒体报道五角大楼在无人机集群控制的项目上引入了 SpaceX、Palantir 和 Anduril 等公司，用一套软件同时指挥多架无人机。这类订单对 Palantir 的意义不在金额，而在示范效应：它的平台一旦成为军方操作无人系统的默认界面，后续的扩展就很难被替换。同时凯西·伍德的基金上周在减持 Palantir 和 Cloudflare，短线资金和长线订单的方向并不一致。</p>
+    <p class="src">来源：Yahoo Finance（标题：Palantir Among Early Winners From Congress' Stop-Gap Funding Bill）；Barchart（标题：Cathie Wood Is Pulling Millions From Palantir and Cloudflare Stocks）；SOFREP（标题：Pentagon Taps SpaceX, Palantir and Anduril to Control Entire Drone Fleets，未读全文）</p>
+    <h3 class="say">英特尔</h3>
+    <p class="say">英特尔周一收在 51.86 美元，大跌百分之五点一一，是这批公司里跌幅最大的；到今天早上八点五十八分，盘后最后一笔成交是 52.12 美元，比收盘涨百分之零点五一。跌的直接触发是分析师下调评级，市场报道提到有投行调低了对它的预期，过去一个月它已经跌了约百分之十六，把今年那波大涨回吐了一部分。英特尔的处境始终是一道选择题：代工业务要投入巨额资本开支，客户却还在观望；x86 服务器芯片的份额在被 AMD 和自研芯片两头挤。它在 AI 算力这条主线上不是主角，所以每次板块回调，它往往跌得比主角更狠。</p>
+    <p class="src">来源：MarketBeat（标题：Intel (NASDAQ:INTC) Stock Price Down 5.1% After Analyst Downgrade）；247wallst（标题：Intel Is Down 4% Today and 16% Over the Past Month）；行情：Yahoo Finance</p>
+    <h3 class="say">Anthropic</h3>
+    <p class="say">Anthropic 十一月在纳斯达克上市，代码 ANT，周一收在 123.21 美元，上涨百分之一点二九；到今天早上九点，盘后最后一笔成交是 125.43 美元，比收盘涨百分之一点八，是盘后表现最强的一只。过去二十四小时它的消息最多：一是麻省理工学院的数学家萨瑟兰用 Lean 逐条验证了它内部版 Claude 参与找到的四十一个数论证明，确认全部成立；二是麦格理科技宣布与它签下十五年悉尼数据中心租约，总投资约七亿零九百万美元，路透社同日还报道它在澳大利亚另签了一份十九亿美元的租约；三是华尔街多家机构给出买入评级，股价在锁定期解禁前反而走高，同时市场也在担心解禁带来的抛压，有机构预测它二零二七年仍将亏损两百亿美元。一家还没盈利的公司，靠“模型能力被独立验证”和“锁定了长期算力”这两件事撑住估值，这既是它现在的优势，也是它最脆弱的地方。</p>
+    <p class="src">来源：Scientific American · <a href="https://www.sciam.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/">anthropic-41-proofs-verified</a>；Yahoo Finance / Investing.com · <a href="https://finance.yahoo.com/technology/ai/articles/macquarie-tech-signs-709-mln-035746642.html">anthropic-sydney-lease</a>；Investopedia（标题：Anthropic Stock Jumps to Record Levels Amid Flurry of Wall Street Analysts’ Reports）；行情：Yahoo Finance</p>
+    <h3 class="say">SpaceX</h3>
+    <p class="say">SpaceX 今年六月在纳斯达克上市，代码 SPCX，周一收在 146.95 美元，上涨百分之一点五一；到今天早上九点，盘后最后一笔成交是 145.70 美元，比收盘跌百分之零点八五，是盘后少数下跌的。最要紧的日程是星舰第十六次试飞：公司周一宣布最早十二月二十日星期日发射，得州当地时间下午三点开窗，窗口七十五分钟，二十一日和二十二日还有备份机会。这次任务和上一次基本一样，但做了针对性修改：上一次超重助推器因为返航点火时燃料不够，自动中止后改在海面自毁，这次把主发动机关机提前一秒，也就是起飞后两分十八秒关机，并增加返航和着陆的燃料余量；载荷从二十六颗星链 V3 减到二十四颗，减重换回收成功率。马斯克自己说，满推力时三十三台猛禽每秒烧掉二十五吨推进剂，一秒的差别就够决定能不能夹住助推器。另外，SpaceX 与特斯拉的合并谈判上周破裂后，它的股价已经基本收复失地，而亚马逊向 Relativity Space 追加七十多次发射的订单，也提醒它低轨发射这块的竞争在变强。</p>
+    <p class="src">来源：Ars Technica · <a href="https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/">starship-flight-16</a>；Yahoo Finance（标题：SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal）；行情：Yahoo Finance</p>
+  </section>
+  <section>
+    <h2 class="say">本周要关注</h2>
+    <p class="say">今天最要紧的数据是北京时间今晚九点半公布的十一月生产者价格指数，市场会用它来判断下周美联储例会的语气，任何一项高于预期都可能把“明年还要加息”的预期再推高。公司层面，甲骨文这份财报之后，接下来要看的是它的自由现金流能不能按管理层说的在下半年收窄到负五十亿美元，以及剩余履约义务会不会继续环比下滑；这直接关系到整个 AI 基建融资链条的信心。日历上，星舰第十六次试飞最早十二月二十日星期日进行，主发动机关机提前一秒、载荷减到二十四颗星链卫星，能不能第一次完整回收超重助推器是本轮测试的核心看点。政策上，G20 迈阿密的讨论还在继续，各国在 AI 护栏上的表态、以及中美贸易休战在明年一月十日到期后会不会延长，都值得盯；英国对 Meta 的 WhatsApp 开放要求则是欧洲竞争监管的一个测试样本，结果会影响所有想把智能体塞进超级应用的公司。产业侧还有一条线索：英伟达暂停对华合规芯片出货、以及给大客户超长账期的做法，会不会引发更多客户要求同样的条件，是判断这轮 AI 硬件周期走到哪一步的关键。最后提醒一句，以上内容仅供参考，不构成投资建议。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html">ppi-preview</a>；CNBC · <a href="https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html">oracle-cash-flow</a>；Ars Technica · <a href="https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/">starship-flight-16-window</a>；CNBC · <a href="https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html">g20-trade-truce</a></p>
+  </section>
+  </article>
+
+  <footer>
+    资料来源：CNBC、The Decoder、SiliconANGLE、Ars Technica、Scientific American、Euronews、MarketBeat、24/7 Wall St.、Barchart、Investopedia、Yahoo Finance（含 Financial Times、路透社、AP 的转述）等公开报道；行情来自 Yahoo Finance。付费墙或无法直接访问的来源（Financial Times、Politico、AP、Axios、Reuters 原文、TechCrunch）仅按可访问来源的转述谨慎表述，未补细节。资料整理于 2026年12月15日下午（新加坡时间），本期为定时任务暂停后的补发。
+  </footer>
+</main>
+<script id="player-js">
+(function () {
+  var audio = document.getElementById('audio');
+  var speed = document.getElementById('speed');
+  var btns = document.querySelectorAll('#player .voice button');
+  var src = { female: '/audio/2026-12-15-female.mp3', male: '/audio/2026-12-15-male.mp3' };
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b.getAttribute('aria-pressed') === 'true') return;
+      var wasPlaying = !audio.paused;
+      btns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      audio.src = src[b.dataset.voice];
+      audio.playbackRate = parseFloat(speed.value);
+      if (wasPlaying) audio.play();
+    });
+  });
+  speed.addEventListener('change', function () { audio.playbackRate = parseFloat(speed.value); });
+  audio.addEventListener('play', function () { audio.playbackRate = parseFloat(speed.value); });
+})();
+</script>
+</body>
+</html>
