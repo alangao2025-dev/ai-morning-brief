@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<base target="_blank">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 与美股晨报 · 2026年12月29日 周二</title>
+<style>
+  :root { --fg:#1f2328; --muted:#6b7280; --accent:#2563eb; --bg:#f7f7f5; --card:#ffffff; --up:#15803d; --down:#b91c1c; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif; line-height:1.85; font-size:17px; }
+  main { max-width:760px; margin:0 auto; padding:20px 18px 60px; }
+  header h1 { font-size:24px; margin:8px 0 4px; }
+  header .meta { color:var(--muted); font-size:14px; }
+  section { background:var(--card); border-radius:14px; padding:16px 18px; margin:16px 0; box-shadow:0 1px 2px rgba(0,0,0,.05); }
+  h2 { font-size:20px; margin:4px 0 10px; }
+  h3 { font-size:17px; margin:18px 0 4px; }
+  p { margin:6px 0; }
+  .src { font-size:13px; color:var(--muted); margin-top:2px; }
+  .src a { color:var(--accent); text-decoration:none; word-break:break-all; }
+  table { width:100%; border-collapse:collapse; font-size:14px; margin:8px 0 4px; }
+  th, td { padding:6px 6px; border-bottom:1px solid #eef0f2; text-align:right; white-space:nowrap; }
+  th:first-child, td:first-child { text-align:left; white-space:normal; }
+  .tablewrap { overflow-x:auto; }
+  footer { color:var(--muted); font-size:13px; margin-top:24px; }
+  .player { position:sticky; top:0; z-index:5; background:var(--bg); padding:12px 0; border-bottom:1px solid #e5e7eb; margin-bottom:8px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  .player .voice { display:inline-flex; border:1px solid #d1d5db; border-radius:10px; overflow:hidden; }
+  .player .voice button { padding:8px 16px; font-size:15px; border:0; background:var(--card); color:var(--fg); cursor:pointer; }
+  .player .voice button[aria-pressed="true"] { background:var(--accent); color:#fff; }
+  .player label { font-size:14px; color:var(--muted); display:inline-flex; align-items:center; gap:6px; }
+  .player select { font-size:15px; padding:6px 8px; border-radius:8px; border:1px solid #d1d5db; background:var(--card); }
+  .player audio { width:100%; height:44px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>AI 与美股晨报 · 2026年12月29日 周二</h1>
+    <div class="meta">生成于 12月29日 07:11（新加坡时间）· 新闻截至 12月29日 07:01 · 美股为 12月28日（周一，纽约时间）收盘；最新成交价及成交时间见股价表</div>
+  </header>
+
+  <div class="player" id="player">
+    <div class="voice" role="group" aria-label="选择声音">
+      <button type="button" data-voice="female" aria-pressed="true">女声</button>
+      <button type="button" data-voice="male" aria-pressed="false">男声</button>
+    </div>
+    <label>倍速
+      <select id="speed">
+        <option value="0.8">0.8x</option>
+        <option value="1">1x</option>
+        <option value="1.25" selected>1.25x</option>
+        <option value="1.5">1.5x</option>
+      </select>
+    </label>
+    <audio id="audio" controls preload="none" src="/audio/2026-12-29-female.mp3">你的浏览器不支持音频播放。</audio>
+  </div>
+
+  <article id="briefing">
+  <section>
+    <p class="say">大家好，今天是2026年12月29日，星期二。这期晨报的新闻截至新加坡时间今天早上七点过后，股价是纽约时间12月28日星期一的收盘价。先说三件事。第一，新加坡起诉英伟达前客户，涉及576台服务器。第二，据报道 OpenAI 第四季度业绩没有达到内部目标。第三，美国国防部把长鑫存储移出了涉军企业清单。下面是14条人工智能要闻，以及美股人工智能与科技板块的情况。</p>
+  </section>
+
+  <section>
+    <h2 class="say">AI 要闻：大模型与产品发布</h2>
+    <h3 class="say">谷歌明年1月起禁止未经许可的智能代理访问广告管理平台</h3>
+    <p class="say">谷歌宣布调整政策，从2027年1月起，人工智能代理和自主浏览器要访问它的广告管理平台 Google Ad Manager，必须先得到谷歌的明确许可。这项规定同样适用于另外几个广告平台，但不包括谷歌广告 Google Ads。这意味着想让代理代为操作这些广告后台的团队，需要先拿到许可。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/">原文链接</a></p>
+    <h3 class="say">购物代理上门：亚马逊与助手公司 Instinct 合作</h3>
+    <p class="say">亚马逊上周宣布，与人工智能助手初创公司 Instinct 合作，这家公司主要通过短信与消费者打交道。据报道，亚马逊还在探索让 Meta 和 OpenAI 的代理接入自己的零售生态。第三方购物代理可能迫使零售商重新计算获客、广告和支付这几笔账。</p>
+    <p class="src">来源：PYMNTS · <a href="https://www.pymnts.com/news/retail/2026/amazon-and-walmart-prepare-for-a-world-where-shopping-starts-somewhere-else/">原文链接</a></p>
+  </section>
+
+  <section>
+    <h2 class="say">AI 要闻：大公司动态</h2>
+    <h3 class="say">报道：OpenAI 第四季业绩未达内部目标</h3>
+    <p class="say">据英国《金融时报》报道，OpenAI 第四季度业绩低于内部目标，上个季度消耗现金135亿美元，这些数字未经公司证实。报道还称，公司目标是在2027年上半年上市，并寻求以1.25万亿美元估值融资最多200亿美元，但认购不够踊跃。公司此前曾表示，第三季度末账上资金超过1300亿美元。</p>
+    <p class="src">来源：TIKR · <a href="https://www.tikr.com/blog/bad-news-for-oracle-openai-must-go-public-next-year-and-it-reportedly-just-missed-its-q4-target?ref=yahoofinance&amp;tlnk=yf-261228-v2pjhpjq&amp;.tsrc=rss">原文链接</a>；Yahoo Finance · <a href="https://finance.yahoo.com/technology/article/anthropic-stock-has-been-soaring-while-openai-has-a-20-billion-problem-154436873.html?.tsrc=rss">原文链接</a></p>
+    <h3 class="say">研究员在法庭指称 OpenAI 和 Anthropic 降低安全标准</h3>
+    <p class="say">据路透社报道，七名现任或前任研究员向法院提交宣誓陈述，称 OpenAI 和 Anthropic 为了推出新产品而降低了安全标准。这些是诉讼中的指控，尚未经法院认定。Anthropic 发言人不同意相关说法，并表示认同人工智能需要有力的政府监督。</p>
+    <p class="src">来源：PYMNTS / 路透社 · <a href="https://www.pymnts.com/news/artificial-intelligence/2026/court-filings-expose-internal-clashes-over-ai-safety-at-openai-and-anthropic/">原文链接</a></p>
+    <h3 class="say">Anthropic 停用桌面应用里未事先说明的设备验证功能</h3>
+    <p class="say">有用户拆解发现，Claude 桌面版里一个设备验证模块会执行153项系统查询，生成含136个字段的报告，这是用户自己的测试结果。Anthropic 现已停用这项功能。公司员工 Addy Osmani 回应称，它只在部分账号上启用，用来识别批量账号和违规转售，不读取聊天内容。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/">原文链接</a></p>
+    <h3 class="say">亚马逊最高800亿美元借款可用，做空机构称出借方是英伟达</h3>
+    <p class="say">从周五起，亚马逊可以动用最高800亿美元的借款购买人工智能设备，额度可用到2028年9月，每笔分五年偿还，部分设备作抵押。做空机构 Culper 称出借方就是英伟达，但两家公司都没有证实，而且这家机构正在做空英伟达。亚马逊的长期债务今年已从约660亿美元升到1730亿美元。</p>
+    <p class="src">来源：Investing.com / Yahoo Finance · <a href="https://finance.yahoo.com/technology/ai/articles/risky-business-amazon-purported-80b-224232958.html?.tsrc=rss">原文链接</a></p>
+    <h3 class="say">纳德拉长文：人工智能时代要让当下的人过得更好</h3>
+    <p class="say">微软首席执行官纳德拉周日发表长文，借文艺复兴的历史提醒，技术进步不一定让所有人受益。他坦言自己对这一时刻的看法每天都在变，有时也怀疑能否真让人们过得更好。他呼吁把改善当下人们的生活作为目标，并强调人类要保持控制。</p>
+    <p class="src">来源：Yahoo Finance · <a href="https://finance.yahoo.com/technology/ai/articles/microsoft-satya-nadella-warns-ai-161108459.html?.tsrc=rss">原文链接</a></p>
+    <h3 class="say">摩根士丹利用智能代理追查账目差异</h3>
+    <p class="say">据 Anthropic 发布的案例研究，摩根士丹利与它共同开发了一个调查对账差异的代理，上线首月处理了1.8万笔，这是厂商自述。开发用时不到五个月，代理负责查原因、提建议，仍由人员把关。这家银行正把代理扩展到服务350多家对冲基金客户的基金行政业务，不过研究没有给出节省的成本或准确率。</p>
+    <p class="src">来源：PYMNTS · <a href="https://www.pymnts.com/news/artificial-intelligence/2026/morgan-stanley-puts-ai-work-when-numbers-do-not-add-up/">原文链接</a></p>
+  </section>
+
+  <section>
+    <h2 class="say">AI 要闻：政策监管</h2>
+    <h3 class="say">新加坡起诉英伟达前客户 Megaspeed</h3>
+    <p class="say">新加坡周一控告英伟达前客户 Megaspeed 串谋转移576台服务器，价值约1.62亿美元，当局指称这些属于欺诈所得。两项指控分别涉及512台戴尔服务器和64台华硕服务器，搭载的都是英伟达 H800 芯片。公司此前否认转运指控。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html">原文链接</a></p>
+    <h3 class="say">芯片出口管制法案元旦生效，特朗普称更严限制可能引发战争</h3>
+    <p class="say">上期说过，特朗普不签字，这项法案也会自动成法；最新进展是法案将在1月1日生效，禁止向中国出售 Blackwell 等最先进的人工智能芯片。据 The Decoder 援引 Axios 报道，白宫发出的一份信息称，这类限制可能引发第三次世界大战，并使中国大陆攻台变得不可避免。法案还让国会对美国公司能向中国出售哪些芯片有了更大权力。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/">原文链接</a>；Yahoo Finance · <a href="https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html?.tsrc=rss">原文链接</a></p>
+    <h3 class="say">美国国防部把长鑫存储移出涉军企业清单</h3>
+    <p class="say">美国国防部在一份定于周二刊发的联邦公报文件中表示，把长鑫存储从涉军企业清单中移除。长鑫是中国最大的内存芯片厂商，与美光和 SK 海力士竞争，这两家公司周一股价都下跌约3%。市场上还传闻长鑫可能成为苹果的供应商，但目前只是传闻。</p>
+    <p class="src">来源：Yahoo Finance · <a href="https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html?.tsrc=rss">原文链接</a></p>
+  </section>
+
+  <section>
+    <h2 class="say">AI 要闻：研究进展</h2>
+    <h3 class="say">新测试：需求说得含糊时，编程代理表现明显变差</h3>
+    <p class="say">一项叫 Senior SWE-bench 的新测试，用资深开发者常见的简短需求来考编程代理，任务描述的中位长度只有另一项测试 SWE-Bench Pro 的26%。在一组实验里，补充软件设计和问题诊断提示后，功能正确率平均提高24.6个百分点，代码质量只提高2.3个百分点。单看功能正确率，超高推理设置下的 Claude Opus 5 最高，平均解出60.7%的任务。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/">原文链接</a></p>
+    <h3 class="say">研究：人工智能代理和审稿正让科研统计方法趋同</h3>
+    <p class="say">德国多家机构的团队分析了140万篇预印本和51.2万多条公开审稿意见，时间跨度从2022年到2026年11月。他们发现，2026年前11个月里，声称做过预注册的论文数量增加到16.2倍，一种叫 Holm 校正的统计方法使用量增加到11.7倍。团队还让6个模型处理200项研究的原始数据，它们平均在43.8%的情况下检查假设检验的前提，而人类作者只有3%。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/">原文链接</a></p>
+    <h3 class="say">Ramp 内部测试：同样花1000美元，DeepSeek 找出更多漏洞</h3>
+    <p class="say">Ramp 公司在一个内部代码仓库上，给 Mythos、Astra 和 DeepSeek 各花1000美元查找安全漏洞。公司经济学家称，DeepSeek 发现的漏洞数量是另两者的三倍，高危漏洞也更多，另两个顶级模型没做完任务就用完了预算。这只是公司内部的单次测试，未经第三方验证；受访者认为，看重成本的公司用便宜的开源模型更划算。</p>
+    <p class="src">来源：Yahoo Finance 视频 · <a href="https://finance.yahoo.com/video/deepseek-outperforms-mythos-and-astra-in-1000-cybersecurity-test-215139413.html?.tsrc=rss">原文链接</a></p>
+  </section>
+
+  <section>
+    <h2 class="say">美股 AI 与科技板块</h2>
+    <p class="say">美股周一收盘，纳斯达克综合指数收于25090.63点，下跌0.38%；标普500指数收于7418.97点，下跌0.16%。</p>
+    <p class="say">原因方面，据 The Motley Fool 报道，古巴的军事打击带来地缘不确定性，加上人工智能芯片出口新规，压制了成长股。同一报道还称，特朗普表示让出口管制法案生效，华尔街把它看作人工智能热潮的利空。</p>
+    <p class="src">来源：The Motley Fool · <a href="https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/?.tsrc=rss">原文链接</a></p>
+    <div class="tablewrap">
+<table class="quotes">
+<thead><tr><th>代码</th><th>名称</th><th>收盘日期</th><th>收盘价</th><th>涨跌幅</th><th>最新成交价</th><th>时段</th><th>成交时间（新加坡）</th><th>较收盘</th></tr></thead>
+<tbody>
+<tr data-symbol="^IXIC"><td>^IXIC</td><td>纳斯达克综合指数</td><td>2026-12-28</td><td>25,090.63</td><td>-0.38%</td><td>指数无延长交易</td><td>指数无延长交易</td><td>指数无延长交易</td><td>指数无延长交易</td></tr>
+<tr data-symbol="^GSPC"><td>^GSPC</td><td>标普500</td><td>2026-12-28</td><td>7,418.97</td><td>-0.16%</td><td>指数无延长交易</td><td>指数无延长交易</td><td>指数无延长交易</td><td>指数无延长交易</td></tr>
+<tr data-symbol="NVDA"><td>NVDA</td><td>英伟达</td><td>2026-12-28</td><td>141.85</td><td>+0.01%</td><td>141.35</td><td>盘后</td><td>2026-12-29 07:00</td><td>-0.35%</td></tr>
+<tr data-symbol="MSFT"><td>MSFT</td><td>微软</td><td>2026-12-28</td><td>463.73</td><td>-0.62%</td><td>464.70</td><td>盘后</td><td>2026-12-29 07:00</td><td>+0.21%</td></tr>
+<tr data-symbol="AAPL"><td>AAPL</td><td>苹果</td><td>2026-12-28</td><td>343.76</td><td>-0.55%</td><td>343.72</td><td>盘后</td><td>2026-12-29 07:01</td><td>-0.01%</td></tr>
+<tr data-symbol="GOOGL"><td>GOOGL</td><td>谷歌</td><td>2026-12-28</td><td>290.16</td><td>-0.94%</td><td>290.30</td><td>盘后</td><td>2026-12-29 07:00</td><td>+0.05%</td></tr>
+<tr data-symbol="META"><td>META</td><td>Meta</td><td>2026-12-28</td><td>729.11</td><td>-1.06%</td><td>728.00</td><td>盘后</td><td>2026-12-29 06:57</td><td>-0.15%</td></tr>
+<tr data-symbol="AMZN"><td>AMZN</td><td>亚马逊</td><td>2026-12-28</td><td>274.04</td><td>-0.06%</td><td>273.91</td><td>盘后</td><td>2026-12-29 07:01</td><td>-0.05%</td></tr>
+<tr data-symbol="TSLA"><td>TSLA</td><td>特斯拉</td><td>2026-12-28</td><td>385.83</td><td>-1.95%</td><td>384.82</td><td>盘后</td><td>2026-12-29 07:00</td><td>-0.26%</td></tr>
+<tr data-symbol="AVGO"><td>AVGO</td><td>博通</td><td>2026-12-28</td><td>404.12</td><td>+1.44%</td><td>404.00</td><td>盘后</td><td>2026-12-29 07:00</td><td>-0.03%</td></tr>
+<tr data-symbol="AMD"><td>AMD</td><td>AMD</td><td>2026-12-28</td><td>484.13</td><td>+0.63%</td><td>481.50</td><td>盘后</td><td>2026-12-29 07:01</td><td>-0.54%</td></tr>
+<tr data-symbol="TSM"><td>TSM</td><td>台积电</td><td>2026-12-28</td><td>348.03</td><td>-0.02%</td><td>347.69</td><td>盘后</td><td>2026-12-29 06:51</td><td>-0.10%</td></tr>
+<tr data-symbol="ORCL"><td>ORCL</td><td>甲骨文</td><td>2026-12-28</td><td>117.71</td><td>-1.94%</td><td>117.60</td><td>盘后</td><td>2026-12-29 07:00</td><td>-0.09%</td></tr>
+<tr data-symbol="CRM"><td>CRM</td><td>Salesforce</td><td>2026-12-28</td><td>156.03</td><td>-0.41%</td><td>155.86</td><td>盘后</td><td>2026-12-29 06:57</td><td>-0.11%</td></tr>
+<tr data-symbol="PLTR"><td>PLTR</td><td>Palantir</td><td>2026-12-28</td><td>206.82</td><td>-0.64%</td><td>206.45</td><td>盘后</td><td>2026-12-29 06:57</td><td>-0.18%</td></tr>
+<tr data-symbol="INTC"><td>INTC</td><td>英特尔</td><td>2026-12-28</td><td>58.44</td><td>+2.40%</td><td>58.19</td><td>盘后</td><td>2026-12-29 07:00</td><td>-0.43%</td></tr>
+<tr data-symbol="ANT"><td>ANT</td><td>Anthropic</td><td>2026-12-28</td><td>154.16</td><td>-1.84%</td><td>154.32</td><td>盘后</td><td>2026-12-29 07:01</td><td>+0.10%</td></tr>
+<tr data-symbol="SPCX"><td>SPCX</td><td>SpaceX</td><td>2026-12-28</td><td>154.47</td><td>-0.44%</td><td>154.30</td><td>盘后</td><td>2026-12-29 07:01</td><td>-0.11%</td></tr>
+</tbody>
+</table>
+    </div>
+    <h3 class="say">英伟达</h3>
+    <p class="say">英伟达收盘141.85美元，上涨0.01%。新加坡起诉了它的前客户 Megaspeed，详见要闻。另据 TIKR 报道，SpaceX 明年拟购买约2500亿美元英伟达芯片，这不是当天的新消息。</p>
+    <p class="src">来源：CNBC · <a href="https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html">原文链接</a>；TIKR · <a href="https://www.tikr.com/blog/musk-ais-intelligence-density-potential-is-vastly-greater-that-makes-spacexs-reported-250-billion-nvidia-order-go-further?ref=yahoofinance&amp;tlnk=yf-261228-79p8xjrp&amp;.tsrc=rss">原文链接</a></p>
+    <h3 class="say">微软</h3>
+    <p class="say">微软收盘463.73美元，下跌0.62%。首席执行官纳德拉发表长文，呼吁让人工智能改善当下人们的生活，详见要闻。</p>
+    <p class="src">来源：Yahoo Finance · <a href="https://finance.yahoo.com/technology/ai/articles/microsoft-satya-nadella-warns-ai-161108459.html?.tsrc=rss">原文链接</a></p>
+    <h3 class="say">苹果</h3>
+    <p class="say">苹果收盘343.76美元，下跌0.55%。长鑫存储被移出涉军企业清单，它曾被传可能成为苹果的供应商，但这只是传闻。</p>
+    <p class="src">来源：Yahoo Finance · <a href="https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html?.tsrc=rss">原文链接</a></p>
+    <h3 class="say">谷歌</h3>
+    <p class="say">谷歌收盘290.16美元，下跌0.94%。公司宣布从明年1月起，广告管理等平台禁止未经许可的智能代理访问，详见要闻。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/">原文链接</a></p>
+    <h3 class="say">Meta</h3>
+    <p class="say">Meta 收盘729.11美元，下跌1.06%。据报道，亚马逊正探索让 Meta 的代理接入购物服务。</p>
+    <p class="src">来源：PYMNTS · <a href="https://www.pymnts.com/news/retail/2026/amazon-and-walmart-prepare-for-a-world-where-shopping-starts-somewhere-else/">原文链接</a></p>
+    <h3 class="say">亚马逊</h3>
+    <p class="say">亚马逊收盘274.04美元，下跌0.06%。它从周五起可以动用最高800亿美元借款，详见要闻。卫星互联网方面，据《金融时报》报道，亚马逊2026年只完成了计划中20次发射的一半多一些，在轨卫星约451颗，远少于星链的1.118万多颗。</p>
+    <p class="src">来源：Investing.com / Yahoo Finance · <a href="https://finance.yahoo.com/technology/ai/articles/risky-business-amazon-purported-80b-224232958.html?.tsrc=rss">原文链接</a>；Yahoo Finance · <a href="https://finance.yahoo.com/technology/articles/amazon-trails-musks-starlink-satellite-203122570.html?.tsrc=rss">原文链接</a></p>
+    <h3 class="say">特斯拉</h3>
+    <p class="say">特斯拉收盘385.83美元，下跌1.95%。据 The Motley Fool 报道，这是在古巴军事行动和人工智能贸易政策不确定之下，科技股普遍下跌的一部分。自动驾驶的点哪开哪功能，公司只说会随 FSD 15.2版很快推送，没有给日期，已经超过马斯克11月27日所说的一两周。市场预期第四季度交付47.96万辆，数据将在几天内公布。另外，方舟投资在截至12月24日的一周卖出了340万美元特斯拉股票。</p>
+    <p class="src">来源：The Motley Fool · <a href="https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/?.tsrc=rss">原文链接</a>；TIKR · <a href="https://www.tikr.com/blog/tesla-says-tap-anywhere-fsd-is-rolling-out-shortly-with-v15-2-past-musks-window-owners-should-expect-more-slippage?ref=yahoofinance&amp;tlnk=yf-261228-rj572m4w&amp;.tsrc=rss">原文链接</a>；24/7 Wall St. · <a href="https://247wallst.com/investing/2026/12/28/rivian-and-nio-fall-5-as-ev-stocks-retreat-days-before-fourth-quarter-delivery-reports-and-chip-curbs-weigh-on-tech/?.tsrc=rss">原文链接</a>；Yahoo Finance · <a href="https://finance.yahoo.com/markets/stocks/articles/cathie-wood-buys-9-million-182942915.html?.tsrc=rss">原文链接</a></p>
+    <h3 class="say">博通</h3>
+    <p class="say">博通收盘404.12美元，上涨1.44%。公司加入了 Digital Infrastructure World 与开放计算项目基金会的合作，面向兆瓦级人工智能基础设施，贡献网络和连接技术。</p>
+    <p class="src">来源：Yahoo Finance · <a href="https://finance.yahoo.com/technology/ai/articles/does-broadcom-avgo-joining-ai-200740597.html?.tsrc=rss">原文链接</a></p>
+    <h3 class="say">超威半导体</h3>
+    <p class="say">超威半导体收盘484.13美元，上涨0.63%。出口新规将在1月1日生效，公司2025年对中国大陆和香港的账单销售额为77.5亿美元，占22%。不过财务负责人12月初表示，数据中心人工智能芯片对华销售无足轻重。</p>
+    <p class="src">来源：GuruFocus / Yahoo Finance · <a href="https://finance.yahoo.com/markets/stocks/articles/amds-17-billion-forecast-meets-203751369.html?.tsrc=rss">原文链接</a></p>
+    <h3 class="say">台积电</h3>
+    <p class="say">台积电收盘348.03美元，下跌0.02%。据雅虎财经报道，美国高官的表态和出口管制让台湾的风险更高，但台积电股价当天基本持平。</p>
+    <p class="src">来源：Yahoo Finance · <a href="https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html?.tsrc=rss">原文链接</a></p>
+    <h3 class="say">甲骨文</h3>
+    <p class="say">甲骨文收盘117.71美元，下跌1.94%。股价受到 OpenAI 业绩未达目标这一报道的拖累。公司还称，因美国关于芯片远程访问的新规，曾从积压订单中移除部分合同，当季已补回大部分，其余在12月初补齐。</p>
+    <p class="src">来源：TIKR · <a href="https://www.tikr.com/blog/bad-news-for-oracle-openai-must-go-public-next-year-and-it-reportedly-just-missed-its-q4-target?ref=yahoofinance&amp;tlnk=yf-261228-v2pjhpjq&amp;.tsrc=rss">原文链接</a>；Yahoo Finance · <a href="https://finance.yahoo.com/technology/article/anthropic-stock-has-been-soaring-while-openai-has-a-20-billion-problem-154436873.html?.tsrc=rss">原文链接</a>；GuruFocus / Yahoo Finance · <a href="https://finance.yahoo.com/markets/stocks/articles/oracle-says-replaced-contracts-chip-203804080.html?.tsrc=rss">原文链接</a></p>
+    <h3 class="say">Salesforce</h3>
+    <p class="say">Salesforce收盘156.03美元，下跌0.41%。未获取到经核实的公司重大消息。</p>
+    <h3 class="say">Palantir</h3>
+    <p class="say">Palantir 收盘206.82美元，下跌0.64%。方舟投资在截至12月24日的一周卖出了400万美元该公司股票。</p>
+    <p class="src">来源：Yahoo Finance · <a href="https://finance.yahoo.com/markets/stocks/articles/cathie-wood-buys-9-million-182942915.html?.tsrc=rss">原文链接</a></p>
+    <h3 class="say">英特尔</h3>
+    <p class="say">英特尔收盘58.44美元，上涨2.40%。出口新规给它增添了不确定性：公司2025年有24%的营收来自对华账单，但年报没有拆分其中多少是法案涵盖的人工智能芯片。</p>
+    <p class="src">来源：GuruFocus / Yahoo Finance · <a href="https://finance.yahoo.com/technology/articles/intels-data-center-sales-jumped-203727171.html?.tsrc=rss">原文链接</a></p>
+    <h3 class="say">Anthropic</h3>
+    <p class="say">Anthropic 收盘154.16美元，下跌1.84%。公司停用了桌面应用里一项未事先说明的设备验证功能，详见要闻。</p>
+    <p class="src">来源：The Decoder · <a href="https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/">原文链接</a></p>
+    <h3 class="say">SpaceX</h3>
+    <p class="say">SpaceX 收盘154.47美元，下跌0.44%。据报道，它在2026年已发射超过130次，近80%用于扩建星链，在轨活跃卫星超过1.118万颗。另据 TIKR 报道，公司明年拟购买约2500亿美元英伟达芯片，这不是当天的新消息。马斯克还自称，用22万块 GB300 芯片，约20天就能训练一个3.6万亿参数的模型。</p>
+    <p class="src">来源：Yahoo Finance · <a href="https://finance.yahoo.com/technology/articles/amazon-trails-musks-starlink-satellite-203122570.html?.tsrc=rss">原文链接</a>；TIKR · <a href="https://www.tikr.com/blog/musk-ais-intelligence-density-potential-is-vastly-greater-that-makes-spacexs-reported-250-billion-nvidia-order-go-further?ref=yahoofinance&amp;tlnk=yf-261228-79p8xjrp&amp;.tsrc=rss">原文链接</a></p>
+  </section>
+
+  <section>
+    <h2 class="say">接下来要关注</h2>
+    <p class="say">接下来的安排：周三，也就是12月30日，美联储公布12月会议纪要；周四12月31日是年内为抵税而卖出亏损股票的最后期限。1月1日周五是元旦，纽约证券交易所休市，芯片出口管制法案也在当天生效。另外可以留意特斯拉几天内公布的第四季度交付数据。以上内容仅供参考，不构成投资建议。</p>
+    <p class="src">来源：Trefis · <a href="https://www.trefis.com/stock/spy/articles/638899/3-things-to-watch-this-week-a-5-600-nvidia-tax-break-taiwan-and-the-fed/2026-12-28?.tsrc=rss">原文链接</a>；纽约证券交易所 · <a href="https://www.nyse.com/markets/hours-calendars">原文链接</a></p>
+  </section>
+
+  </article>
+
+  <footer>
+    资料来源：CNBC、The Decoder、Yahoo Finance、Investing.com、TIKR、PYMNTS、The Motley Fool、24/7 Wall St.、GuruFocus、Trefis、纽约证券交易所；行情来自 Yahoo Finance。资料整理于 2026年12月29日上午（新加坡时间）。
+  </footer>
+</main>
+<script id="player-js">
+(function () {
+  var audio = document.getElementById('audio');
+  var speed = document.getElementById('speed');
+  var btns = document.querySelectorAll('#player .voice button');
+  var src = { female: '/audio/2026-12-29-female.mp3', male: '/audio/2026-12-29-male.mp3' };
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b.getAttribute('aria-pressed') === 'true') return;
+      var wasPlaying = !audio.paused;
+      btns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      audio.src = src[b.dataset.voice];
+      audio.playbackRate = parseFloat(speed.value);
+      if (wasPlaying) audio.play();
+    });
+  });
+  speed.addEventListener('change', function () { audio.playbackRate = parseFloat(speed.value); });
+  audio.addEventListener('play', function () { audio.playbackRate = parseFloat(speed.value); });
+})();
+</script>
+</body>
+</html>
